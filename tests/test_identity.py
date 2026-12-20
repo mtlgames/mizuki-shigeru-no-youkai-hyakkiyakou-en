@@ -47,6 +47,17 @@ def test_directory_serializes_back_to_original_bytes():
     assert romimg.serialize_directory(entries) == orig[start:end]
 
 
+def test_skip_op_runs_to_the_next_asset():
+    """T=7 skips n destination words and decoding goes on (both decoders: $80:D397, $80:D584); hour banner
+    0x221 writes four 4-tile rows 0x100 bytes apart and its stream ends where asset 0x222 starts."""
+    orig = open(SRC, "rb").read()
+    entries, blocks = romimg.unpack(orig)
+    b = blocks[entries[0x221].addr]
+    assert len(b.data) > 0x300 and b.mask[:0x40] == b"\1" * 0x40 and not any(b.mask[0x40:0x100])
+    assert b.off + len(b.stream) <= blocks[entries[0x222].addr].off
+    assert kss.compress(bytes(4), b"\1\1\0\0") == bytes((0x61, 0x71, 0x00))
+
+
 def test_every_packed_block_recompresses_and_original_stream_decodes():
     orig = open(SRC, "rb").read()
     entries, blocks = romimg.unpack(orig)
@@ -61,6 +72,9 @@ def test_every_packed_block_recompresses_and_original_stream_decodes():
         data, used = kss.decompress(b.stream, 0)
         assert data == b.data
         assert used == len(b.stream)
+        # with the skip mask the recompressed stream leaves the same destination bytes untouched
+        stream = kss.compress(b.data, b.mask)
+        assert kss.decompress_mask(stream, 0) == (b.data, b.mask, len(stream))
     raw = [b for b in blocks.values() if b.raw]
     assert len(raw) == 1
     assert raw[0].data == orig[raw[0].off:raw[0].off + len(raw[0].data)]

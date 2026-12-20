@@ -35,3 +35,17 @@ byte $A000 in `work/qa/marker/ending_staff/panel.vram.bin`. The previous ending_
 stopped on the first staff page. Wait on the post-fade calls at $84:E2A4 (staff) and $84:E2D2 (results).
 The board location label is a variable (12E) fed by the $81 prefecture table. Check any other banners,
 including any game-over variant, in the final graphics tour.
+
+## Phase 6 redraw notes (2026-12-21; code and details in `tools/gfx.py`, status in `gfx/rows.tsv`)
+- G9: asset 0x213 is loaded only by the staff routine (`$84:E269`); rebuilt from blank with ten maps rewritten in place.
+- G10: the hour assets are 2D streams (T=7 skips, see `compression.md`): 0x221+h writes 4 rows of 4 tiles from
+  `$7E:8010`, 0x220 4 rows of 8 tiles from `$7E:8050`, rows $100 apart. The buffer `$7E:8000` (16 tiles per row)
+  shows in the 27x6 BG3 window (map `$7C00` words, tiles from VRAM `$C020`) at rows 1-4, columns 5-20.
+- G11: the label rows (decompressed $4000-$4FFF) are identical in 0xED/0xEF and 0xEE; the rest differs. No blank
+  unreferenced tile exists in the sheet. Price and Spirit Power plates live in the shop map `$82:CCAD` (copy at
+  file 0x5D5E1), Wares/Items are stamped from `$81:DBDB`. Element cells: table `$81:87D0` (2x2 words each), read by
+  four panel handlers at `$81:84FD/85C1/8681/8741` (object type 0x15, entry `$81:81E3`: four random yokai with lock
+  flags `$70A0`, panels 6x8 tiles); the screen was not reached by any warp (ev_yokai, ev_yokai_choice,
+  ev_ofuda_slot, slot, ev_battle_end, ending_yokai, opening, day_report watched). Find it in phase 8.
+- G13: map `$84:9BCD` is 32x28 raw words; the sign tiles are used once each. The same backdrop serves the
+  mid-game report (day_report state) and the ending results.

@@ -31,6 +31,7 @@ class Patch:
     assets: dict = field(default_factory=dict)   # asset index -> decoded bytes
     rom: list = field(default_factory=list)      # (file offset, bytes)
     previews: list = field(default_factory=list)  # (name, original canvas, english canvas, palette)
+    masks: dict = field(default_factory=dict)    # asset index -> new skip mask (kss.decompress_mask form)
 
 
 def text():
@@ -51,8 +52,8 @@ for _row in latin.GLYPHS.strip().splitlines():
     SMALL[latin.CODES[chr(96) if _ch == "grave" else _ch]] = bytes(v << (8 - _span) for v in _px)
 
 
-def render(s, small=False):
-    """Pixel rows (12 high, or 9 for small, 0/1) and width of s in the game's Latin font."""
+def render(s, small=False, scale=1):
+    """Pixel rows (12 high, or 9 for small, 0/1) and width of s in the game's Latin font, scaled up by scale."""
     codes = latin.encode(s)
     w = sum(latin.WIDTH[c] for c in codes)
     px = [[0] * w for _ in range(9 if small else 12)]
@@ -63,15 +64,17 @@ def render(s, small=False):
                 if bits & (0x80 >> b) and x + b < w:
                     px[y][x + b] = 1
         x += latin.WIDTH[c]
-    return px, w
+    if scale > 1:
+        px = [[v for v in row for _ in range(scale)] for row in px for _ in range(scale)]
+    return px, w * scale
 
 
 def canvas(w, h):
     return [[0] * w for _ in range(h)]
 
 
-def draw(cv, s, x, y, ink=3, shadow=1, center=False, small=False):
-    px, w = render(s, small)
+def draw(cv, s, x, y, ink=3, shadow=1, center=False, small=False, scale=1):
+    px, w = render(s, small, scale)
     if center:
         x = x - w // 2
     for dy, row in enumerate(px):
@@ -255,6 +258,289 @@ def title(rom, assets, t):
     return p
 
 
+STAFF4 = [(0, 0, 0), (240, 200, 200), (128, 128, 128), (0, 0, 0)]  # BG3 palette 0, ending_staff dump
+
+
+def staff(rom, assets, t):
+    """G9: ten staff-credit pages. BG3 2bpp asset 0x213 (a kana font loaded only by the staff routine, $84:E269)
+    and ten 32x28 maps listed at $84:E30C (long pointers, stride 4; $A5:9D5C.. stride $700), attr $2000.
+
+    The asset is rebuilt from blank: each page is lettered on a 256x224 canvas, its lines centred on the rows
+    the Japanese used (each line was a 16 px row pair), ink 1 with the shadow in index 2 like the original
+    glyphs, and every map rewritten in place.
+    """
+    p = Patch()
+    orig = assets[0x213]
+    sheet = Sheet(bytes(len(orig)), 2)
+    lst = lorom(0x84, 0xE30C)
+    for k in range(10):
+        lo, hi, bank = rom[lst + 4 * k:lst + 4 * k + 3]
+        off = lorom(bank, lo | hi << 8)
+        old = rom[off:off + 0x700]
+        jp = map_canvas(orig, old, 32, 28)
+        ink = [y for y in range(224) if any(jp[y])]
+        spans = []  # (first, last) pixel rows of each Japanese line; a gap of 3+ blank rows ends a line
+        for y in ink:
+            if spans and y - spans[-1][1] <= 3:
+                spans[-1][1] = y
+            else:
+                spans.append([y, y])
+        lines = t[("G9", f"p{k}")].split("/")
+        assert len(lines) == len(spans), f"G9 page {k}: {len(lines)} lines for {len(spans)} rows"
+        cv = canvas(256, 224)
+        for s, (y0, y1) in zip(lines, spans):
+            w = draw(cv, s, 128, (y0 + y1) // 2 - 5, ink=1, shadow=2, center=True)
+            assert w <= 240, f"G9 page {k}: {s!r} {w}px"
+        p.rom.append((off, sheet.map(cv, 0x2000)))
+        p.previews.append((f"G9_{k}", jp, cv, STAFF4))
+    p.assets[0x213] = sheet.data()
+    return p
+
+
+BANNER4 = [(0, 0, 0), (248, 208, 208), (136, 136, 136), (0, 0, 0)]  # BG3 palette 0, turn_start f2400 dump
+
+
+def wram_canvas(data, w=16):
+    """Canvas of a WRAM tile buffer laid out w tiles per 0x100-byte row (2bpp)."""
+    rows = (len(data) + w * 16 - 1) // (w * 16)
+    cv = canvas(w * 8, rows * 8)
+    data = data + bytes(rows * w * 16 - len(data))
+    for ty in range(rows):
+        for tx in range(w):
+            for r, row in enumerate(untile(data, ty * w + tx)):
+                cv[ty * 8 + r][tx * 8:tx * 8 + 8] = row
+    return cv
+
+
+def hours(rom, assets, t):
+    """G10: hour banner at the start of each turn (子ノ刻 .. 亥ノ刻), BG3 2bpp in a 27x6 window.
+
+    $82:905D decompresses asset 0x221 + hour ($7F:70F4) to $7E:8010, then $82:9076 the common 0x220 (ノ刻) to
+    $7E:8050. The buffer at $7E:8000 is 16 tiles per $100-byte row and shows in the window at tile rows 1-4,
+    columns 5-20; the streams write 4 rows of 4 (prefix) or 8 (suffix) tiles with T=7 skips between rows
+    (32x32 glyphs). English: "Hour of the" over the animal (small font at 2x), all 16 x 4 tiles in each hour asset, loaded
+    at $7E:8000 (operand patched); 0x220 becomes one skipped word, so it writes nothing.
+    """
+    p = Patch()
+    rom_masks = masks(rom)
+    lead = t[("G10", "lead")]
+    for h in range(12):
+        i = 0x221 + h
+        old = bytearray(0x400)
+        for idx, at in ((i, 0x10), (0x220, 0x50)):
+            for k, (v, m) in enumerate(zip(assets[idx], rom_masks[idx])):
+                if m and at + k < len(old):
+                    old[at + k] = v
+        cv = canvas(128, 32)
+        w = draw(cv, lead, 64, 1, ink=1, shadow=2, center=True)  # rows 1-10
+        name = t[("G10", f"h{h}")]
+        w2 = draw(cv, name, 64, 13, ink=1, shadow=2, center=True, small=True, scale=2)  # caps 13-26, tails to 30
+        assert w <= 126 and w2 <= 126, f"G10 {name}: {w2}px"
+        assert not any(any(row) for row in [r[:1] + r[127:] for r in cv]), f"G10 {name} touches the edge"
+        data = b"".join(tile(cv, tx, ty) for ty in range(4) for tx in range(16))
+        p.assets[i] = data
+        p.masks[i] = b"\1" * len(data)
+        p.previews.append((f"G10_{h:02d}", wram_canvas(bytes(old)), cv, BANNER4))
+    p.assets[0x220] = bytes(2)
+    p.masks[0x220] = bytes(2)
+    # LDA #$8010 at $82:905D (file 0x1105D): the hour asset now fills the whole buffer from $7E:8000
+    assert rom[0x1105D:0x11060] == bytes((0xA9, 0x10, 0x80))
+    p.rom.append((0x1105E, struct.pack("<H", 0x8000)))
+    return p
+
+
+SHOP16 = [(0, 0, 0), (0, 0, 0), (88, 48, 0), (168, 112, 40), (64, 56, 48), (112, 112, 96), (144, 152, 136),
+          (200, 200, 176), (0, 56, 0), (48, 24, 24), (16, 16, 0), (16, 16, 16), (48, 48, 56), (56, 56, 0),
+          (56, 0, 0), (248, 248, 248)]  # BG2 palette 7, ev_shop_buy dump
+ELEM16 = [(0, 0, 0), (248, 208, 208), (136, 136, 136), (0, 0, 0), (0, 0, 0), (64, 64, 64), (24, 24, 24),
+          (0, 0, 0), (0, 0, 0), (96, 72, 80), (112, 88, 96), (120, 96, 104), (128, 104, 112), (144, 120, 128),
+          (168, 144, 152), (192, 168, 176)]  # BG2 palette 0 (element cells use attr $22xx)
+
+# 16x16 element pictograms (地 earth: mountain, 水 water: drop, 風 wind: gusts, 火 fire: flame); '#' ink, '+' shade
+ELEMENTS = {
+    0x0C: ["................", "................", "................", ".......##.......", "......####......",
+           "......####......", ".....######.....", ".....##+###.....", "....##+#####....", "...###+######...",
+           "...##+########..", "..##+##########.", "..#############.", "................", "................",
+           "................"],
+    0x2C: ["................", ".......#........", ".......#........", "......###.......", "......###.......",
+           ".....#####......", ".....#####......", "....##+####.....", "....#+#####.....", "...##+######....",
+           "...##+######....", "...##+######....", "....##+####.....", ".....#####......", "................",
+           "................"],
+    0x4C: ["................", "................", "..########......", "..........##....", "...........#....",
+           "..#######..#....", "........##......", "................", "..###########...", "............##..",
+           ".............#..", "..########...#..", "..........##....", "................", "................",
+           "................"],
+    0x6C: ["................", ".......#........", "......##........", "......###.......", ".....####..#....",
+           ".....#####.##...", "....##+####.#...", "....#+######....", "...##+##++###...", "...#+##+..+##...",
+           "...##+#...+##...", "....##+...##....", ".....######.....", "................", "................",
+           "................"],
+}
+
+
+def shop(rom, assets, t):
+    """G11: shop label plates and element cells, BG2 4bpp tiles $200+ = decompressed byte $4000 of assets 0xED and
+    0xEF (one block, $93:9363) and 0xEE ($9C:9970; same tiles), 16 tiles per row.
+
+    Plates are 6x2 tiles: $200 所持霊力, $206 お品書き, $220 お値段, $226 持ち物 (+$10 second row). Caps carry no
+    text in English, so plates can share them: "Spirit Power" (63 px) gets a 10-tile plate in the shop map
+    ($82:CCAD and its copy at $8B:D5C9, rows 13-14, x=18-27: caps $206/$20B, middle $200-$205, $220, $225) and the
+    Price plate (rows 1-2) uses the shared caps, freeing $220/$225 (and $230/$235). Small 5x7 font, ink F, shadow 4.
+    Elements 地水風火 (2x2 at $20C/$22C/$24C/$26C, drawn from the table $81:87D0 into a 2x2 cell): pictograms,
+    since the cell is 16 px and its screen was not reached yet (see gfx/rows.tsv).
+    """
+    p = Patch()
+    sheets = {}
+    for i in (0xED, 0xEE):
+        sheets[i] = bytearray(assets[i])
+    base = sheets[0xED]
+    assert base[0x4000:0x5000] == assets[0xEE][0x4000:0x5000]  # the label rows match; the rest differs
+    orig = sprite_sheet(bytes(base[0x4000:0x5000]), 0, 16, 8)  # 128 x 64 px: tiles $200-$27F
+
+    def plate_from(x0):
+        return [row[x0:x0 + 48] for row in orig[:16]]
+
+    ref = plate_from(48)  # お品書き
+    fill = []
+    for row in ref:
+        vals = [v for v in row[3:45] if v not in (0xF, 0x7)]
+        fill.append(max(set(vals), key=vals.count) if vals else row[3])
+
+    def plate(cols, s):
+        w = cols * 8
+        cv = [ref[y][:3] + [fill[y]] * (w - 6) + ref[y][45:48] for y in range(16)]
+        txt = canvas(w, 16)
+        tw = draw(txt, s, w // 2, 3, ink=0xF, shadow=0x4, center=True, small=True)
+        assert tw <= w - 16, f"G11 {s!r}: {tw}px in a {cols}-tile plate"
+        for y in range(16):
+            for x in range(w):
+                if txt[y][x]:
+                    cv[y][x] = txt[y][x]
+        return cv
+
+    def put(cv, col, tile):
+        """Plate column col (8x16) -> sheet tiles tile (top) and tile+$10 (bottom)."""
+        for k in range(2):
+            t = tile - 0x200 + k * 0x10
+            ty, tx = divmod(t, 16)
+            for r in range(8):
+                orig_row = cv[k * 8 + r][col * 8:col * 8 + 8]
+                new[ty * 8 + r][tx * 8:tx * 8 + 8] = orig_row
+
+    new = [row[:] for row in orig]
+    labels = {k: t[("G11", k)] for k in ("power", "wares", "price", "items")}
+    sp = plate(10, labels["power"])
+    for col, tile in enumerate((0x206, 0x200, 0x201, 0x202, 0x203, 0x204, 0x205, 0x220, 0x225, 0x20B)):
+        put(sp, col, tile)
+    for s, tiles in ((labels["wares"], (0x206, 0x207, 0x208, 0x209, 0x20A, 0x20B)),
+                     (labels["price"], (0x206, 0x221, 0x222, 0x223, 0x224, 0x20B)),
+                     (labels["items"], (0x226, 0x227, 0x228, 0x229, 0x22A, 0x22B))):
+        cv = plate(6, s)
+        # shared caps must be pixel-identical in every plate (text never reaches them)
+        assert [r[:8] for r in cv] == [r[:8] for r in sp] and [r[40:] for r in cv] == [r[72:] for r in sp], s
+        for col, tile in enumerate(tiles):
+            put(cv, col, tile)
+    # element pictograms on the cell's own texture: kanji pixels (1, 9, A, E, F) become the texture's C
+    for t0, art in ELEMENTS.items():
+        ty, tx = divmod(t0, 16)
+        for y in range(16):
+            for x in range(16):
+                yy, xx = ty * 8 + y, tx * 8 + x
+                v = new[yy][xx]
+                if 1 <= y <= 13 and 1 <= x <= 13 and v in (0x1, 0x9, 0xA, 0xE, 0xF):
+                    new[yy][xx] = 0xC
+                c = art[y][x]
+                if c == "#":
+                    new[yy][xx] = 0x1
+                elif c == "+":
+                    new[yy][xx] = 0xF
+    data = unsprite(bytes(base[0x4000:0x5000]), new, 0)
+    for i in (0xED, 0xEE):
+        sheets[i][0x4000:0x5000] = data
+        p.assets[i] = bytes(sheets[i])
+    # maps: shop screen at $82:CCAD (file 0x14CAD) and its copy 0x48934 bytes later
+    for m in (0x14CAD, 0x14CAD + 0x48934):
+        row = lambda y, x: m + (y * 32 + x) * 2  # noqa: E731
+        assert struct.unpack_from("<6H", rom, row(13, 20)) == tuple(range(0x3E00, 0x3E06))
+        assert struct.unpack_from("<6H", rom, row(1, 20)) == tuple(range(0x3E20, 0x3E26))
+        top = (0x206, 0x200, 0x201, 0x202, 0x203, 0x204, 0x205, 0x220, 0x225, 0x20B)
+        p.rom.append((row(13, 18), struct.pack("<10H", *(0x3C00 | t for t in top))))
+        p.rom.append((row(14, 18), struct.pack("<10H", *(0x3C10 | t for t in top))))
+        price = (0x206, 0x221, 0x222, 0x223, 0x224, 0x20B)
+        p.rom.append((row(1, 20), struct.pack("<6H", *(0x3C00 | t for t in price))))
+        p.rom.append((row(2, 20), struct.pack("<6H", *(0x3C10 | t for t in price))))
+    p.previews.append(("G11", orig, new, SHOP16))
+    p.previews.append(("G11_elements", [r[96:112] for r in orig], [r[96:112] for r in new], ELEM16))
+    return p
+
+
+RESULTS16 = [(0, 0, 0), (0, 0, 0), (0, 8, 0), (16, 8, 8), (24, 24, 0), (32, 32, 0), (56, 48, 0), (64, 64, 0),
+             (96, 88, 24), (8, 16, 8), (16, 24, 16), (24, 32, 24), (40, 48, 40), (64, 80, 56), (104, 120, 96),
+             (176, 192, 176)]  # BG1 palette 1, results screen dump (day_report state, f450)
+
+
+def signs(rom, assets, t):
+    """G13: the two wooden signs behind the results scores (mid-game report and ending), 仲間 and 霊力.
+
+    BG1 4bpp tiles of asset 0x24B (32 KiB, loaded at $84:9982), map 32x28 at $84:9BCD (file 0x21BCD, raw words, attr
+    palette 1 for the signs). The signs sit in tiles x7-9 and x11-14, rows 5-12. Wood is indices 6-8, the kanji
+    ink 1 and 4. The kanji are painted out with a wood pattern and the English lettered as stacked capitals in
+    the small 5x7 font at an 8 px pitch: ALLIES on the left sign, SPIRIT | POWER in two columns on the right.
+    Every changed tile must be used once in the map.
+    """
+    p = Patch()
+    data = bytearray(assets[0x24B])
+    moff = 0x21BCD
+    words = struct.unpack_from("<896H", rom, moff)  # 32x28; the VRAM dump's second screen holds no 0x24B tiles
+    count = {}
+    for w in words:
+        count[w & 0x3FF] = count.get(w & 0x3FF, 0) + 1
+    X0, Y0, W, H = 6, 4, 10, 10
+    cv = canvas(W * 8, H * 8)
+    for ty in range(H):
+        for tx in range(W):
+            w = words[(Y0 + ty) * 32 + X0 + tx]
+            assert not w & 0xC000, "flipped tile in the sign area"
+            for r, row in enumerate(untile(data, w & 0x3FF, 4)):
+                cv[ty * 8 + r][tx * 8:tx * 8 + 8] = row
+    old = [row[:] for row in cv]
+    # sign interiors (canvas px, between the index-8 borders): left x 10-30, right x 49-71; erase ink 1/4 in wood
+    for x0, x1 in ((10, 30), (49, 71)):
+        for y in range(H * 8):
+            row = cv[y]
+            if not any(v in (6, 7, 8) for v in row[x0:x1 + 1]):
+                continue
+            for x in range(x0, x1 + 1):
+                near = old[y][max(x0, x - 2):x + 3]
+                if row[x] == 4 and any(v in (3, 5) for v in near):
+                    continue  # the floor (3, 4, 5) where it cuts the sign
+                if row[x] in (1, 4) and any(v in (6, 7, 8) for v in row[max(x0, x - 3):x + 4]):
+                    row[x] = 7 if (x * 3 + y * 5) % 4 else 6
+    txt = canvas(W * 8, H * 8)
+
+    def column(word, cx, y0, pitch=8):
+        for k, ch in enumerate(word):
+            draw(txt, ch, cx, y0 + pitch * k, ink=1, shadow=4, center=True, small=True)
+    # the floor cuts the left sign diagonally: at x 13-17 the wood runs rows 21-62, so 6 letters need a 7 px pitch
+    column(t[("G13", "allies")], 15, 21, pitch=7)
+    sp, pw = t[("G13", "power")].split()
+    column(sp.upper(), 55, 7)
+    column(pw.upper(), 64, 7)
+    for y in range(H * 8):
+        for x in range(W * 8):
+            if txt[y][x]:
+                cv[y][x] = txt[y][x]
+    for ty in range(H):
+        for tx in range(W):
+            tl = tile(cv, tx, ty, 4)
+            w = words[(Y0 + ty) * 32 + X0 + tx] & 0x3FF
+            if tl != bytes(data[w * 32:(w + 1) * 32]):
+                assert count[w] == 1, f"G13: tile {w:03X} at ({X0 + tx},{Y0 + ty}) is shared"
+                data[w * 32:(w + 1) * 32] = tl
+    p.assets[0x24B] = bytes(data)
+    p.previews.append(("G13", old, cv, RESULTS16))
+    return p
+
+
 def pad(cv, w, h, x, y):
     out = canvas(w, h)
     for r, row in enumerate(cv):
@@ -262,16 +548,22 @@ def pad(cv, w, h, x, y):
     return out
 
 
-ROWS = {"boot": boot, "title": title}
+ROWS = {"boot": boot, "title": title, "staff": staff, "hours": hours, "shop": shop, "signs": signs}
 
 
 # ---------- driver ----------
 
 def load():
+    """(rom, {asset index: decoded bytes}); skipped (T=7) bytes read as 0, see masks()."""
     rom = ROM.read_bytes()
     entries, blocks = romimg.unpack(rom)
     assets = {e.index: blocks[e.addr].data for e in entries if e.in_rom}
     return rom, assets
+
+
+def masks(rom):
+    entries, blocks = romimg.unpack(rom)
+    return {e.index: blocks[e.addr].mask for e in entries if e.in_rom}
 
 
 def patches(names=None):
@@ -293,7 +585,14 @@ def apply(rom, patch, relocate=None):
     entries, blocks = romimg.unpack(rom)
     for index, data in patch.assets.items():
         block = blocks[entries[index].addr]
-        stream = kss.compress(data)
+        # keep the original stream's T=7 skips (those destination bytes belong to other assets) unless the
+        # patch gives its own mask
+        if index in patch.masks:
+            mask = patch.masks[index]
+        else:
+            mask = block.mask if block.mask and b"\0" in block.mask else None
+            assert mask is None or len(mask) == len(data), f"asset {index:03X}: length changed under a skip mask"
+        stream = kss.compress(data, mask)
         if len(stream) <= len(block.stream):
             out[block.off:block.off + len(stream)] = stream
         elif relocate:
@@ -305,20 +604,21 @@ def apply(rom, patch, relocate=None):
     return bytes(out)
 
 
-GFX_POOL = (0x1F0000, 0x200000)  # banks $BE-$BF of the 2 MiB image (marker: B0-B1 text pools, B4-BB font)
+# banks $B2-$B3 and $BE-$BF of the 2 MiB image (marker: B0-B1 text pools, B4-BB:8000-BFFF font, BC-BD VWF)
+GFX_POOL = ((0x190000, 0x1A0000), (0x1F0000, 0x200000))
 
 
-def pool_relocator(start=GFX_POOL[0], end=GFX_POOL[1]):
-    """relocate() for apply(): bump-allocate streams in GFX_POOL (no bank crossing) and repoint the directory."""
-    state = {"at": start}
+def pool_relocator(pool=GFX_POOL):
+    """relocate() for apply(): first-fit streams into the pool's banks (no bank crossing), repoint the directory."""
+    free = [[b, b + 0x8000] for lo, hi in pool for b in range(lo, hi, 0x8000)]  # [next, end] per bank
+    end = max(hi for _, hi in pool)
 
     def relocate(rom, index, stream):
         out = bytearray(rom) + bytes(max(0, end - len(rom)))
-        at = state["at"]
-        if (at & 0x7FFF) + len(stream) > 0x8000:
-            at = (at | 0x7FFF) + 1
-        if at + len(stream) > end:
+        bank = next((f for f in free if f[0] + len(stream) <= f[1]), None)
+        if bank is None:
             raise ValueError("graphics pool full")
+        at = bank[0]
         out[at:at + len(stream)] = stream
         entries = romimg.directory(rom)
         old = entries[index].addr
@@ -327,7 +627,7 @@ def pool_relocator(start=GFX_POOL[0], end=GFX_POOL[1]):
             if e.in_rom and e.addr == old:
                 struct.pack_into("<HH", out, e.entry_off, addr & 0xFFFF, e.w2)
                 struct.pack_into("<H", out, e.entry_off + 6, (e.bank & 0xFF00) | addr >> 16)
-        state["at"] = at + len(stream)
+        bank[0] = at + len(stream)
         import kss
         assert kss.decompress(out, at)[0] == kss.decompress(stream, 0)[0]
         return bytes(out)

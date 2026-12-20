@@ -5,3 +5,32 @@ G4	title	―閻魔―	- Enma -
 G4	line1	こよい集まってもらったのは	The reason I have gathered you here tonight
 G4	line2	ほかでもない	is none other than this...
 G6	rest	水木プロ/KSS	Mizuki Pro/KSS
+G9	p0	エグゼクティブプロデューサー/つみた　みつお	Executive Producer/Mitsuo Tsumita
+G9	p1	プロデューサー/たかの　ひでお	Producer/Hideo Takano
+G9	p2	ディレクター/かとう　いさお/えのもと　じゅん	Directors/Isao Kato/Jun Enomoto
+G9	p3	メインプログラマー/やぎ　かずお	Main Programmer/Kazuo Yagi
+G9	p4	サブプログラマー/しんどう　たかし/きくち　こうじ/たけむら　まさひこ/たにだ　みつはる	Sub-Programmers/Takashi Shindo/Koji Kikuchi/Masahiko Takemura/Mitsuharu Tanida
+G9	p5	デザイナー/ささがわ　よしひで/うちやま　しんすけ/せがわ　としひこ/なかむら　たかこ	Designers/Yoshihide Sasagawa/Shinsuke Uchiyama/Toshihiko Segawa/Takako Nakamura
+G9	p6	サウンド/くすのき　まさはる	Sound/Masaharu Kusunoki
+G9	p7	おてつだい/さとじ　ごいち/のぶ　のぶを/すぎもと　ともあき/いそべ　カツオ/しめの　ゆきお/いわさき　かつのり/しいな　こうじっぐ	Assistance/Goichi Satoji/Nobuwo Nobu/Tomoaki Sugimoto/Katsuo Isobe/Yukio Shimeno/Katsunori Iwasaki/Kojiggu Shiina
+G9	p8	スペシャル　サンクス/たけだ　あきひろ/たなか　ひろし/とだ　じゅんいち	Special Thanks/Akihiro Takeda/Hiroshi Tanaka/Junichi Toda
+G9	p9	おしまい	The End
+G10	lead	ノ刻	Hour of the
+G10	h0	子	Rat
+G10	h1	丑	Ox
+G10	h2	寅	Tiger
+G10	h3	卯	Rabbit
+G10	h4	辰	Dragon
+G10	h5	巳	Snake
+G10	h6	午	Horse
+G10	h7	未	Sheep
+G10	h8	申	Monkey
+G10	h9	酉	Rooster
+G10	h10	戌	Dog
+G10	h11	亥	Boar
+G11	power	所持霊力	Spirit Power
+G11	wares	お品書き	Wares
+G11	price	お値段	Price
+G11	items	持ち物	Items
+G13	allies	仲間	ALLIES
+G13	power	霊力	Spirit Power

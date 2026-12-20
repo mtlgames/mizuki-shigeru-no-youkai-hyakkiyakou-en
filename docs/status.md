@@ -2,8 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate — in progress. Check `python -X utf8 tools/phase6_check.py` (lint, story gate, batch
-  review reports, graphics rows; exits 1 now only on graphics rows G9 G10 G11 G13).
+- **Phase:** 7. Insert, fit, check — not started. Phase 6 passed 2026-12-21 (check
+  `python -X utf8 tools/phase6_check.py`: lint, story gate, batch review reports, graphics rows, previews).
   - Text DONE: all 970 entries translated (wave 0 + b001-b006 by translator agents), `batches.py lint` 0 problems.
     Batch reviews by codex (`tools/review.py batch work/review/bNNN.txt --out work/review/bNNN.md`): all
     Critical/Important fixed (work/review/fix1-3.tsv) or waived (docs/polish.md, D10 abbreviations). Story pass
@@ -11,12 +11,19 @@ Updated at the end of every session. Keep it to what the next session needs; his
     Re-run `sh tools/story_pass.sh` after any script edit (a changed chapter loses its verdict).
   - Graphics: `tools/gfx.py` (rows -> Patch: asset replacements + ROM writes; `preview` -> gfx/out/Gn.png,
     `rom` -> build/hyakkiyakou_gfx.sfc = original JP text + graphics, assets recompressed in place or into the
-    pool $BE-$BF with the directory repointed). English in `gfx/text.tsv`, per-row status in `gfx/rows.tsv`.
-    Done and checked in a cold boot: G2/G3 credits, G4 prologue, G6 copyright plate. Left: G9 staff credits,
-    G10 hour banners, G11 shop/element labels, G13 results signs (notes in gfx/rows.tsv). Then phase 6 passes.
+    pool $B2-$B3 + $BE-$BF, first fit, directory repointed). English in `gfx/text.tsv`, status in `gfx/rows.tsv`.
+    All rows DONE, each checked in a cold boot of the graphics ROM: G2/G3 credits, G4 prologue, G6 copyright
+    plate, G9 staff pages (page 1 in game, all previewed), G10 hour banners (Hour of the Rat in game), G11 shop
+    plates (ev_shop_buy), G13 results signs (ending_results). Layout choices: D11.
+  - Decoder fix: KSS op T=7 is "skip n words", not "end" (`docs/re/compression.md`); `kss.decompress_mask`,
+    `romimg.Block.mask`, `kss.compress(data, mask)`. Identity build and marker gate re-run green after it.
   - Phase 7 must: insert the English script (marker.insert pipeline with real text), apply `gfx.patches()` via
-    `gfx.apply(rom, p, relocator)` (pool shared with nothing else: B0-B1 text, B4-BB font), try widening the
-    D10 cells, and treat vars.tsv kind D (2-digit ally uses count, 82:01427E) as a QA watch item.
+    `gfx.apply(rom, p, gfx.pool_relocator())` (pool: B2-B3, BE-BF; B0-B1 text, B4-BB:8000-BFFF font, BC-BD VWF),
+    try widening the D10 cells, and treat vars.tsv kind D (2-digit ally uses count, 82:01427E) as a QA watch item.
+    Note G10 writes the whole `$7E:8000-$83FF` buffer (the WRAM font area): the text box after the banner was
+    unchanged in the JP gfx ROM; recheck once the VWF build is in.
+  - Phase 8 watch items: G11 element pictograms (find the screen that reads `$81:87D0`, docs/re/graphics.md),
+    G11 Items plate (shop sell with something to sell), G9 pages 2-10 and the other eleven hour banners in game.
 - **Done:** Phase 0 setup (check `python -X utf8 tools/doctor_check.py`). Phase 1 recon (check `python -X utf8 tools/recon_check.py`):
   encoding + `tbl/jp.tbl`, control codes, main 519-message table (roundtrip), the other text blocks and their 16-bit
   pointer tables (`docs/re/text.md`), asset directory `$8C:8000` and the compression format with a verified
@@ -52,15 +59,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
   pools in B0/B1, three Latin input grids, and per-slot tags. Layouts, hooks and exceptions in
   `docs/re/marker.md`. Ten extra debug scenes (78 now), corrected staff/results warps. The marker tour
   stores cold-boot proofs and measured lines under `work/qa/marker/`. The old phase 2 states aren't updated.
-- **Next (phase 6):** finish graphics rows G9, G10, G11, G13 in `tools/gfx.py` (one function per row, add to
-  ROWS, English in gfx/text.tsv, set gfx/rows.tsv to `redrawn` only after a cold-boot shot via
-  `python -X utf8 tools/gfx.py rom` + warp: `ending_staff`, `turn_start`, `ev_shop_buy`, `ending_results`).
-  Include all ten staff maps, all twelve hour banners and both copies of the shop sheet (0xED/0xEF block and
-  0xEE). Then `python -X utf8 tools/phase6_check.py` exits 0 -> flip phase 6.
+- **Next (phase 7):** set phase 7's check in docs/status.json (one command: build with English script + gfx
+  patches, `batches.py lint`, control codes, `romdiff.py` allowed ranges incl. the gfx pool and the gfx ROM
+  writes listed by `python -X utf8 tools/gfx.py list`), then build and smoke. See the phase-7 bullet above.
   Earlier guidance still holds for phase 7: preserve four-cell name slots, byte 3 in type lines,
   day/movement formatting, copy bounds, menu bearings and level divider; allow an extra page in 14F.
 - **Coverage:** The width gate covers the exported marker groups. The later translated build needs
   dynamic variable expansion and full text coverage, graphics re-import, visual QA and playtesting.
 - **Open bugs:** none.
 - **Waiting on the user:** keyboard input in the Mesen GUI not confirmed (unattended run; headless input works via
-  selfcheck). Not blocking.
+  selfcheck). Not blocking. D11 graphics layout defaults (hour banners, wide Spirit Power plate, element
+  pictograms, stacked sign capitals) are agent choices; say if you want any of them done differently.

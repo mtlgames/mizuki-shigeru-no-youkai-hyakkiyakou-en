@@ -27,7 +27,14 @@ to the same bytes)
 | 4 | one byte repeated 2n times | 1 |
 | 5 | unused (jump table points into a BRK) | - |
 | 6 | n zero words | 0 |
-| 7 | end | - |
+| 7 | skip n words: the destination advances, nothing is written (`$80:D397` VRAM, `$80:D584` WRAM) | 0 |
+
+  Corrected 2026-12-21 (phase 6, hour banners): T=7 is not an end. After every op both decoders test the next
+  header byte `& $8F` and stop only on a 1-byte header with count 0. 508 of the 619 streams use skips (sprite
+  sheets and 2D blocks such as the hour banners, 4 rows of 4 tiles $100 bytes apart); the old decoder stopped at
+  the first one. `kss.decompress_mask()` returns the written-bytes mask, `romimg.Block.mask` keeps it and
+  `kss.compress(data, mask)` re-emits the skips, so an edited asset leaves the same destination bytes untouched.
+  Each stream now runs exactly to the next asset (`tests/test_identity.py`).
 
   A 1-byte header with count 0 (`00`-`70` with low nibble 0) also ends the block.
 - `tools/kss.py compress()` is a greedy encoder (zero/word/byte runs, else literals). It is not byte-identical to the

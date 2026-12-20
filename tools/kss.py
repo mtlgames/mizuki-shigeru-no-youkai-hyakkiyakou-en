@@ -4,7 +4,8 @@ Stream of ops. Header: 1 byte 0TTTCCCC, or 2 bytes 1TTTCCCC CCCCCCCC (12-bit cou
   T=0 literal: n words follow          T=1 n words, low byte = one fixed byte, high bytes literal (1+n bytes)
   T=2 one word repeated n times        T=3 n words, high byte fixed, low bytes literal (1+n bytes)
   T=4 one byte repeated 2n times       T=6 n zero words (no data)
-  T=5 unused (table points at a BRK)   T=7 or a 1-byte header with count 0: end
+  T=5 unused (table points at a BRK)   T=7 skip n words: the destination address advances, nothing is written
+  A 1-byte header with count 0 ends the block (both decoders test the next header byte & $8F after every op).
 The first byte of a block is also read as a "compressed" flag (nonzero), so a block never starts with 00.
 
     python -X utf8 tools/kss.py dump OFF OUT.bin        decompress the block at file offset OFF
@@ -22,8 +23,16 @@ class BadStream(Exception):
 
 
 def decompress(rom, off, limit=0x20000):
-    """Return (data, consumed bytes). Raises BadStream on mode 5 or overrun."""
+    """Return (data, consumed bytes); skipped words (T=7) read as zeros. Raises BadStream on mode 5 or overrun."""
+    data, _mask, used = decompress_mask(rom, off, limit)
+    return data, used
+
+
+def decompress_mask(rom, off, limit=0x20000):
+    """Return (data, mask, consumed bytes). mask[i] is 1 where the stream writes byte i, 0 where a T=7 op skips
+    it (the destination keeps whatever was there; data holds 0)."""
     out = bytearray()
+    mask = bytearray()
     p = off
     while True:
         b0 = rom[p]
@@ -35,11 +44,12 @@ def decompress(rom, off, limit=0x20000):
             t = b0 >> 4
             n = b0 & 0x0F
             if n == 0:
-                return bytes(out), p + 1 - off
+                return bytes(out), bytes(mask), p + 1 - off
             p += 1
+        start = len(out)
         if t == 7:
-            return bytes(out), p - off
-        if t == 0:
+            out += bytes(2 * n)
+        elif t == 0:
             out += rom[p:p + 2 * n]
             p += 2 * n
         elif t == 1:
@@ -62,14 +72,28 @@ def decompress(rom, off, limit=0x20000):
             out += bytes(2 * n)
         else:
             raise BadStream(f"mode {t} at {p:06X}")
+        mask += (b"\0" if t == 7 else b"\1") * (len(out) - start)
         if len(out) > limit or p >= len(rom):
             raise BadStream("overrun")
 
 
-def compress(data):
-    """Greedy encoder: zero runs, word runs, byte runs, else literal. Output decodes back to data."""
+def compress(data, mask=None):
+    """Greedy encoder: zero runs, word runs, byte runs, else literal. Output decodes back to data.
+
+    mask (from decompress_mask): words whose mask is 0 are emitted as T=7 skips, so the destination there is left
+    alone as in the original stream; they must be zero in data (decompress reads skips as zeros).
+    """
     assert len(data) % 2 == 0, "word stream"
     w = [data[i:i + 2] for i in range(0, len(data), 2)]
+    skip = [False] * len(w)
+    if mask is not None:
+        assert len(mask) == len(data), "mask length"
+        for k in range(len(w)):
+            m = mask[2 * k:2 * k + 2]
+            assert m[0] == m[1], f"word {k} half skipped"
+            skip[k] = not m[0]
+            if skip[k] and w[k] != b"\0\0":
+                raise ValueError(f"byte {2 * k:#x} is skipped by the original stream but holds data")
     out = bytearray()
 
     def head(t, n):
@@ -89,8 +113,16 @@ def compress(data):
             out.extend(b"".join(chunk))
 
     while i < len(w):
+        if skip[i]:
+            flush()
+            j = i
+            while j < len(w) and skip[j] and j - i < 0xFFF:
+                j += 1
+            head(7, j - i)
+            i = j
+            continue
         j = i
-        while j < len(w) and w[j] == w[i] and j - i < 0xFFF:
+        while j < len(w) and w[j] == w[i] and not skip[j] and j - i < 0xFFF:
             j += 1
         run = j - i
         if run >= 2 or (w[i] == b"\0\0"):

@@ -104,6 +104,8 @@ Widths: pixels in the phase-5 font (`python -X utf8 tools/batches.py fit "text" 
 |---|---|---|---|---|
 | 妖怪 | yokai | | plural yokai (no -s) | youkai, monster, demon |
 | 霊力 | Spirit Power | | the points/currency; 霊力値 -> Spirit Power | SP, Reiryoku, spirit points |
+| 子ノ刻 .. 亥ノ刻 | Hour of the Rat, Ox, Tiger, Rabbit, Dragon, Snake, Horse, Sheep, Monkey, Rooster, Dog, Boar | | turn banners (gfx G10), zodiac hours | Rat Hour, hour 1 |
+| お品書き / お値段 / 持ち物 | Wares / Price / Items | | shop label plates (gfx G11) | Menu |
 | 仲間 / なかま | ally / allies / recruit / join | | 仲間にする -> recruit, make an ally; 仲間妖怪 -> ally yokai | partner, friend |
 | 協力 | assist | | how many times an ally can help (協力回数) | |
 | おふだ | talisman | | the usable items (ofuda) | ofuda, card |

@@ -32,3 +32,6 @@
 - emulator-qa.md: the status port hit by the name keyboard also polls during transitions. Wait for the page to settle before sending Select.
 - graphics.md: the survey row named the wrong source for the boot credits (BG3 asset 0x238; really BG1 4bpp 0x237, shared with the logo). Before redrawing, render the map with the tiles it actually uses from a VRAM dump at that frame.
 - graphics.md: a fixed-width OBJ plate can grow without code: a sprite list's unused records (blank tiles) can be moved onto the plate row.
+- graphics.md: a compression op the decoder treated as "end" was really "skip n words of output" (KSS T=7); 508 of 619 assets were silently truncated, and the identity build still passed because unchanged streams are re-emitted raw. Check that every decoded stream ends exactly where the next asset starts, and keep a written-bytes mask so an edited asset re-emits its skips.
+- graphics.md: a tile sheet that fills the whole BG character range has no free slots; to grow a label plate, make its end caps text-free so plates share caps, and spend the freed cap tiles on the wider plate.
+- emulator-qa.md: Mesen on_read hooks on ROM work across bank mirrors; prove a hook with a known read (an asset directory entry) before trusting a silent watch.

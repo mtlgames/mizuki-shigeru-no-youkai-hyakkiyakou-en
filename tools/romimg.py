@@ -61,6 +61,7 @@ class Block:
     raw: bool
     stream: bytes | None
     data: bytes
+    mask: bytes | None = None  # packed: 1 per byte the stream writes, 0 where a T=7 op skips (kss.decompress_mask)
 
 
 def directory(rom):
@@ -100,7 +101,7 @@ def unpack(rom):
             end = off + e.w4
         else:
             try:
-                data, used = kss.decompress(rom, off)
+                data, mask, used = kss.decompress_mask(rom, off)
             except (kss.BadStream, IndexError) as exc:
                 raise RomError(f"asset {e.index:03X}: {e.addr:06X} at {off:06X}: {exc}") from exc
             if used > bank_end - off:
@@ -108,7 +109,7 @@ def unpack(rom):
             if not data:
                 raise RomError(f"asset {e.index:03X}: packed block at {off:06X} decodes to 0 bytes")
             stream = bytes(rom[off:off + used])
-            block = Block(e.addr, off, False, stream, data)
+            block = Block(e.addr, off, False, stream, data, mask)
             end = off + used
         blocks[e.addr] = block
         spans.append((off, end, e.index))
