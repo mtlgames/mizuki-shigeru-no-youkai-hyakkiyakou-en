@@ -14,3 +14,8 @@
 - platform-snes.md: KSS games (this one) keep a 0x2B5-entry asset directory at `$8C:8000` (ptr, VRAM dest, raw length
   or 0 = compressed, bank) and a word-oriented RLE (`docs/re/compression.md`); text pages are raw tile maps in their
   own bank.
+- compression.md: gaps between packed KSS streams in this ROM (0x3BC59 bytes: padding, small 4-byte words, the raw
+  asset F1 at file 0xB53C9, tile-like data) are not free space; repack starts from the base ROM and rewrites only
+  streams it changes.
+- compression.md: `kss.compress()` matches none of the 619 original streams byte for byte (original encoder unknown),
+  so the identity repack copies unchanged streams after decoding them; edits recompress only the changed block.

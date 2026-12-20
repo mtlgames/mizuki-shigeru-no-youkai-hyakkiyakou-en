@@ -31,6 +31,19 @@ to the same bytes)
 
   A 1-byte header with count 0 (`00`-`70` with low nibble 0) also ends the block.
 - `tools/kss.py compress()` is a greedy encoder (zero/word/byte runs, else literals). It is not byte-identical to the
-  original encoder; the identity build must copy original blocks unchanged and only re-encode edited ones.
+  original encoder, so unchanged blocks are re-emitted from their original stream bytes and only edited blocks are
+  recompressed.
 - Edited blocks that grow go to free space (`docs/re/freespace.md`) with the directory entry repointed; never cross
   a bank (16-bit pointer + bank word).
+
+## Repack and identity build (phase 3, 2026-12-21; verified: `python -X utf8 tools/identity_check.py`)
+- Model: `tools/romimg.py` (tests `tests/test_identity.py`). `unpack()` parses all 693 directory entries (639 packed
+  over 619 unique streams, 1 raw asset: entry `F1`, 0x1000 bytes at file 0xB53C9, 53 WRAM entries) and decodes every
+  unique ROM block; it rejects any block crossing a LoROM bank boundary or overlapping another.
+- `repack()` re-emits each unchanged packed block's original stream bytes, rewrites the whole directory from the
+  parsed entries, and decodes every block from the output again. Unchanged output is byte-identical to
+  `rom/hyakkiyakou.sfc` (SHA-1 a8f5a561072f4f5913dc001877863656ecd09f11); `kss.compress()` round-trips all 619
+  decoded blocks (independently checked in `identity_check.py`). `build.py` runs this pipeline; later edit phases
+  recompress changed blocks and repoint their entries here.
+- The gaps between packed streams (0x3BC59 bytes total: padding, the raw asset, and tile-like data) hold data and
+  are preserved from the base ROM; they are not free space.

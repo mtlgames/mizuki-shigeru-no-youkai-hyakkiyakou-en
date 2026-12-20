@@ -4,8 +4,9 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 
 ## Commands (run from repo root)
 - Setup:    `git config core.hooksPath tools/hooks` (once per clone; the pre-commit hook runs the check)
-- Build:    `python -X utf8 build.py`        -> build/hyakkiyakou_en.sfc (checks the dump against `rom.sha1` first)
+- Build:    `python -X utf8 build.py`        -> build/hyakkiyakou_en.sfc (checks the dump against `rom.sha1` first; unpacks/repacks assets)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
+- Identity: `python -X utf8 tools/identity_check.py` (phase-3 check: rebuilt ROM is byte-identical to the dump; tests in `tests/test_identity.py`)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/hyakkiyakou_en.sfc --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/hyakkiyakou_en.sfc --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames <budget> --sheet` (scenes and frame budgets: `tools/debug/scenes.tsv`; the run stops itself once there; never ask the user to play to a scene)
 - States:   `python -X utf8 tools/debug_check.py` (phase-2 check: `scene_states.py regen tools/debug/scenes.tsv --rom rom/hyakkiyakou.sfc --warp tools/debug/warp.lua --out work/states --jobs 4 --frames 4000 --sav-cases "work/saves/*.srm" --sav-flag 7E1FFC=01`, after making the game-written base save and the edited saves; states + proof shots in `work/states/`)
