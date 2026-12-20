@@ -1,0 +1,46 @@
+# Scene list for scene_states.py regen: scene<TAB>flag<TAB>frames. The flag is warp.lua's MARK byte ($7E:1FFC,
+# never written by the game: docs/re/debug.md), set when the scene's last step (its message, code address or
+# screen) has been reached; the proof is that step plus the proof shot. Frames: the cold-boot budget (warp.lua
+# stops HOLD frames after the scene is reached, so a budget is a ceiling, not the run length).
+boot_kss	7E1FFC=01	300
+boot_credit_kss	7E1FFC=01	600
+boot_credit_mizuki	7E1FFC=01	900
+boot_prologue	7E1FFC=01	1300
+title	7E1FFC=01	900
+title_menu	7E1FFC=01	1500
+highscore	7E1FFC=01	2000
+continue_empty	7E1FFC=01	2000
+beginner	7E1FFC=01	2000
+player_count	7E1FFC=01	2000
+char_select	7E1FFC=01	2000
+human_cpu	7E1FFC=01	2500
+cpu_level	7E1FFC=01	2500
+name_entry	7E1FFC=01	3000
+name_entry_kata	7E1FFC=01	3000
+name_entry_daku	7E1FFC=01	3000
+char_select_p2	7E1FFC=01	3500
+play_days	7E1FFC=01	4000
+file_select	7E1FFC=01	4000
+confirm	7E1FFC=01	4500
+opening	7E1FFC=01	6000
+turn_start	7E1FFC=01	8000
+board_menu	7E1FFC=01	8000
+move_menu	7E1FFC=01	8000
+slot	7E1FFC=01	8000
+party_menu	7E1FFC=01	8000
+ofuda_menu	7E1FFC=01	8000
+look_around	7E1FFC=01	8000
+settings	7E1FFC=01	8000
+ev_yokai	7E1FFC=01	10000
+ev_yokai_choice	7E1FFC=01	10000
+ev_battle	7E1FFC=01	10000
+ev_shop	7E1FFC=01	10000
+ev_pit	7E1FFC=01	10000
+ev_sleep	7E1FFC=01	10000
+ev_poison	7E1FFC=01	10000
+ev_ofuda_slot	7E1FFC=01	10000
+ev_power_down	7E1FFC=01	10000
+ev_power_up	7E1FFC=01	10000
+ending	7E1FFC=01	14000
+ending_crowd	7E1FFC=01	16000
+ending_results	7E1FFC=01	20000
