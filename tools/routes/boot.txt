@@ -1,0 +1,6 @@
+# Cold boot: KSS logo, vertical credit text, title screen, then Start twice to the file menu.
+1200 -
+4 start
+200 -
+4 start
+400 -

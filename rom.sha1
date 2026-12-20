@@ -1,2 +1,2 @@
 # SHA-1 of the supported dump, in sha1sum format (`sha1sum -c rom.sha1` works too). One line per file for discs.
-<sha1>  rom/<file>
+a8f5a561072f4f5913dc001877863656ecd09f11  rom/hyakkiyakou.sfc
