@@ -2,11 +2,21 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build — PASSED 2026-12-21. Next is phase 6, Translate.
-  `python -X utf8 tools/marker_check.py` exited 0. Smoke passed, 38 cold-boot scenes reached,
-  53 groups matched in-game, 95 printable ASCII characters verified and boxes.py found 0 problems.
-  Marker ROM `build/hyakkiyakou_marker.sfc` (2 MiB, SHA-1 9f9c7cf93854f192cb4cb49a80ddf8f3037b7e1d).
-  `python -X utf8 build.py --marker` builds the stress ROM. The default build still gives the original bytes.
+- **Phase:** 6. Translate — in progress. Check `python -X utf8 tools/phase6_check.py` (lint, story gate, batch
+  review reports, graphics rows; exits 1 now only on graphics rows G9 G10 G11 G13).
+  - Text DONE: all 970 entries translated (wave 0 + b001-b006 by translator agents), `batches.py lint` 0 problems.
+    Batch reviews by codex (`tools/review.py batch work/review/bNNN.txt --out work/review/bNNN.md`): all
+    Critical/Important fixed (work/review/fix1-3.tsv) or waived (docs/polish.md, D10 abbreviations). Story pass
+    (`sh tools/story_pass.sh`): 10/10 chapters `ok`. Minors wait in docs/polish.md for the polish pass.
+    Re-run `sh tools/story_pass.sh` after any script edit (a changed chapter loses its verdict).
+  - Graphics: `tools/gfx.py` (rows -> Patch: asset replacements + ROM writes; `preview` -> gfx/out/Gn.png,
+    `rom` -> build/hyakkiyakou_gfx.sfc = original JP text + graphics, assets recompressed in place or into the
+    pool $BE-$BF with the directory repointed). English in `gfx/text.tsv`, per-row status in `gfx/rows.tsv`.
+    Done and checked in a cold boot: G2/G3 credits, G4 prologue, G6 copyright plate. Left: G9 staff credits,
+    G10 hour banners, G11 shop/element labels, G13 results signs (notes in gfx/rows.tsv). Then phase 6 passes.
+  - Phase 7 must: insert the English script (marker.insert pipeline with real text), apply `gfx.patches()` via
+    `gfx.apply(rom, p, relocator)` (pool shared with nothing else: B0-B1 text, B4-BB font), try widening the
+    D10 cells, and treat vars.tsv kind D (2-digit ally uses count, 82:01427E) as a QA watch item.
 - **Done:** Phase 0 setup (check `python -X utf8 tools/doctor_check.py`). Phase 1 recon (check `python -X utf8 tools/recon_check.py`):
   encoding + `tbl/jp.tbl`, control codes, main 519-message table (roundtrip), the other text blocks and their 16-bit
   pointer tables (`docs/re/text.md`), asset directory `$8C:8000` and the compression format with a verified
@@ -42,11 +52,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
   pools in B0/B1, three Latin input grids, and per-slot tags. Layouts, hooks and exceptions in
   `docs/re/marker.md`. Ten extra debug scenes (78 now), corrected staff/results warps. The marker tour
   stores cold-boot proofs and measured lines under `work/qa/marker/`. The old phase 2 states aren't updated.
-- **Next (phase 6):** Translate batches using the measured `docs/boxes.tsv` and `tools/latin.py` metrics.
-  Use `tools/marker.py` group and exclusion rules. Preserve four-cell name slots, byte 3 in type lines,
-  day/movement formatting, copy bounds, menu bearings and level divider. Allow an extra page in 14F.
-  Use the harness review setting (D9). Redraw graphics per `docs/re/graphics.md`, including all ten staff
-  maps, all twelve hour banners, both copies of the shop sheet and the newly seen G13 result signs.
+- **Next (phase 6):** finish graphics rows G9, G10, G11, G13 in `tools/gfx.py` (one function per row, add to
+  ROWS, English in gfx/text.tsv, set gfx/rows.tsv to `redrawn` only after a cold-boot shot via
+  `python -X utf8 tools/gfx.py rom` + warp: `ending_staff`, `turn_start`, `ev_shop_buy`, `ending_results`).
+  Include all ten staff maps, all twelve hour banners and both copies of the shop sheet (0xED/0xEF block and
+  0xEE). Then `python -X utf8 tools/phase6_check.py` exits 0 -> flip phase 6.
+  Earlier guidance still holds for phase 7: preserve four-cell name slots, byte 3 in type lines,
+  day/movement formatting, copy bounds, menu bearings and level divider; allow an extra page in 14F.
 - **Coverage:** The width gate covers the exported marker groups. The later translated build needs
   dynamic variable expansion and full text coverage, graphics re-import, visual QA and playtesting.
 - **Open bugs:** none.

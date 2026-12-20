@@ -1,0 +1,14 @@
+row	status	tools/gfx.py	note
+G1	kept	-	KSS logo is already Latin letters
+G2	redrawn	boot	BG1 4bpp asset 0x237 slots not used by the logo; 32x2 map; cold boot f450 checked
+G3	redrawn	boot	same as G2; cold boot f700 checked
+G4	redrawn	boot	BG3 2bpp asset 0x238 + 32x28 map; fades in (not typed); cold boot f960-1100 checked
+G5	kept	-	title logo stays Japanese: D5 (no official English logo)
+G6	redrawn	title	plate widened to 8 sprites via the sprite list at 0x10682; asset 0x23A relocated (pool); title warp checked
+G7	script	-	marker/phase 5: Latin keys and Select hint in the name-entry grid
+G8	script	-	one-cell kanji icons are replaced by words in the translated script
+G9	todo	-	10 staff pages: asset 0x213 font + ten 32x28 maps $A5:9D5C stride $700 (list $84:E30C); read each page from a map render, translate (D3 English), letter monospaced
+G10	todo	-	hour banners: assets 0x221+hour (prefix, 0x40) then 0x220 (suffix, 0x80) decompressed to $7E:8010/$7E:8050 at $82:9067-9087, then drawn into the window canvas; trace how the canvas gets them before redrawing
+G11	todo	-	shop labels 6x2 tiles and element labels 2x2 in assets 0xED/0xEF (same block $93:9363) and 0xEE; sheet offsets in docs/re/graphics.md
+G12	script	-	battle and results text comes from the script and player names
+G13	todo	-	results backdrop signs: BG1 asset 0x24B (+0x24C), map $84:9BCD x7-9 / x11-14 near y6-12
