@@ -11,8 +11,8 @@ uncompressed glyph graphics: every graphics-text source is a compressed asset (`
 | # | Screen | Element | Layer | Source (verified how) | Plan |
 |---|---|---|---|---|---|
 | G1 | boot | KSS logo | BG | already Latin letters | keep |
-| G2 | boot, f300-560 | vertical credit 株式会社ケイエスエス | BG3 2bpp | glyphs asset 0x238 (`$9F:8000`), map `$A6:81D4` 4x28 (maplog.lua + VRAM dump) | English page in new tiles + map |
-| G3 | boot, f560-820 | vertical credit 株式会社水木プロ | BG3 2bpp | asset 0x238, map `$A6:82B4` 4x28 (maplog.lua) | same |
+| G2 | boot, f300-560 | vertical credit 株式会社ケイエスエス | BG1 4bpp, palette 6 | glyphs in asset 0x237, shared with the KSS logo (map `$A6:8000`, its tiles must be kept); map `$A6:81D4` 4x28 set up at `$80:AAE7` (corrected in phase 6: the phase-1 survey said BG3 asset 0x238, which only the G4 prologue uses) | English in the logo's unused 0x237 slots + 32x2 map (`tools/gfx.py boot`) |
+| G3 | boot, f560-820 | vertical credit 株式会社水木プロ | BG1 4bpp, palette 6 | asset 0x237 as G2, map `$A6:82B4` 4x28 set up at `$80:AB31` | same |
 | G4 | boot, f830-1140 | prologue ―閻魔― こよい集まってもらったのは ほかでもない (typed in) | BG3 2bpp | asset 0x238, map `$A6:8394` 32x28 (VRAM dump f960, BG3 render) | same; check the type-in reveal order with English |
 | G5 | title | logo 水木しげるの 妖怪百鬼夜行 | BG1 4bpp | tiles asset 0x239 (`$9F:9771`, VRAM word `$2000`), maps `$A6:EC94`/`$A6:F394`/`$A6:FA94` (maplog.lua; BG1 render f1380) | keep Japanese (D5: no official English logo exists); optional English subtitle is a phase-6 call |
 | G6 | title | ©1995 水木プロ/KSS | OBJ 16x16, tiles 0xA0-0xAC, 0xC0-0xCC | asset 0x23A (`$9F:D9A2`) bytes 0x1400-0x17BF (`vramfind.py` on the f1380 VRAM dump) | redraw "©1995 Mizuki Pro/KSS" |

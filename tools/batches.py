@@ -128,9 +128,11 @@ def _main_slots(entry):
 
 
 def needs_english(entry):
-    """Only JP holding Japanese that the game shows: entries with no pointer slot (unreferenced pieces) are never
-    drawn, the keyboards and battle nameplates are generated (GENERATED)."""
-    if not JAPANESE.search(TOKEN.sub("", entry.get("jp") or "")) or entry.get("en"):
+    """Only JP the game shows with printable content left once control codes, placeholders and blanks are stripped
+    (kana and kanji, and also fullwidth letters and marks like ＨＰ／ or ？？？, which have no glyph in the Latin font):
+    entries with no pointer slot (unreferenced pieces) are never drawn, the keyboards and battle nameplates are
+    generated (GENERATED); a variable-only or padding-only wrapper strips to nothing."""
+    if not TOKEN.sub("", entry.get("jp") or "").strip(BLANK) or entry.get("en"):
         return False
     if entry.get("status") == "fixed":  # 80: default high-score names
         return True

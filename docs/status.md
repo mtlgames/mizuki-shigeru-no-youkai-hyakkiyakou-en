@@ -3,12 +3,21 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 7. Insert, fit, check — not started. Phase 6 passed 2026-12-21 (check
-  `python -X utf8 tools/phase6_check.py`: lint, story gate, batch review reports, graphics rows, previews).
+  `python -X utf8 tools/phase6_check.py`: lint, story chapters regenerated and matched to the reviewed manifest,
+  story gate, batch review coverage of every batch id + a disposition for every Critical/Important, graphics row
+  statuses, previews). Phase-6 review fixes (2026-12-21): lint now requires English for any shown entry with
+  printable content (fullwidth ＨＰ／？ＢＧＭ too), which caught 5 empty entries (fix4.tsv: HP counters, ?????,
+  Music/Effects); story re-review of the 3 changed chapters, 82:013FB7 fixed (fix5.tsv); 10/10 ok again.
   - Text DONE: all 970 entries translated (wave 0 + b001-b006 by translator agents), `batches.py lint` 0 problems.
     Batch reviews by codex (`tools/review.py batch work/review/bNNN.txt --out work/review/bNNN.md`): all
-    Critical/Important fixed (work/review/fix1-3.tsv) or waived (docs/polish.md, D10 abbreviations). Story pass
+    Critical/Important fixed (work/review/fix1-5.tsv) or waived (docs/polish.md, D10 abbreviations). Story pass
     (`sh tools/story_pass.sh`): 10/10 chapters `ok`. Minors wait in docs/polish.md for the polish pass.
-    Re-run `sh tools/story_pass.sh` after any script edit (a changed chapter loses its verdict).
+    Re-run `sh tools/story_pass.sh` after any script edit (a changed chapter loses its verdict and phase6_check
+    fails until it is reviewed). work/tl/b002/b006.out.tsv are historical: `batches.py check b001..b006` fails on 5
+    rows that fix2.tsv later corrected; the merged script is the truth.
+  - Open from the phase-6 review (Minor): 82:014886 charm legend reading (docs/polish.md, trace slot 1EF in
+    phase 8); graphics rows have no clear-rectangle/boundary check yet (rectcover.py per redrawn row; do it with
+    the phase-8 graphics tour).
   - Graphics: `tools/gfx.py` (rows -> Patch: asset replacements + ROM writes; `preview` -> gfx/out/Gn.png,
     `rom` -> build/hyakkiyakou_gfx.sfc = original JP text + graphics, assets recompressed in place or into the
     pool $B2-$B3 + $BE-$BF, first fit, directory repointed). English in `gfx/text.tsv`, status in `gfx/rows.tsv`.

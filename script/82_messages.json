@@ -5635,7 +5635,7 @@
    "off": "013CA1",
    "len": 7,
    "jp": "ＨＰ {str_9E28}／{str_9E14}{end}",
-   "en": "",
+   "en": "HP {str_9E28}/{str_9E14}{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5643,7 +5643,7 @@
      "cell": "012A02"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": "overlaps 82:013C9E"
   },
   {
@@ -6213,7 +6213,7 @@
    "off": "013FB7",
    "len": 63,
    "jp": "やったね！{nl}君主のざはけっていか！？{wait}はやるキモチは{nl}おさえておさえて。{wait}つぎは{str_9E28}の{nl}「{str_9E14}」を{nl}仲間にしてください！{end}",
-   "en": "You did it!{nl}Is the ruler's throne yours!?{wait}Easy now, keep that{nl}eagerness in check.{wait}Next, go to {str_9E28}{nl}and recruit{nl}\"{str_9E14}\"!{end}",
+   "en": "You did it!{nl}Is the ruler's throne yours!?{wait}Easy, easy!{nl}Don't get carried away!{wait}Next, go to {str_9E28}{nl}and recruit{nl}\"{str_9E14}\"!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6655,7 +6655,7 @@
    "off": "014278",
    "len": 6,
    "jp": "ＨＰ{str_9E14}／{str_9E28}{end}",
-   "en": "",
+   "en": "HP {str_9E14}/{str_9E28}{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6663,7 +6663,7 @@
      "cell": "012A7A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8508,7 +8508,7 @@
    "off": "014717",
    "len": 6,
    "jp": "？？？？？{end}",
-   "en": "",
+   "en": "?????{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8516,7 +8516,7 @@
      "cell": "012B54"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8882,7 +8882,7 @@
    "off": "014826",
    "len": 4,
    "jp": "ＢＧＭ{end}",
-   "en": "",
+   "en": "Music{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8890,7 +8890,7 @@
      "cell": "012B80"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8899,7 +8899,7 @@
    "off": "01482A",
    "len": 3,
    "jp": "ＳＥ{end}",
-   "en": "",
+   "en": "Effects{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8907,7 +8907,7 @@
      "cell": "012B82"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
