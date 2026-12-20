@@ -74,7 +74,7 @@ local function stage_steps(name, o)
   elseif name == "p2char" then return cat({ { "msg", 0x004 } }, P("right", "a"))
   elseif name == "p2type" then return P("down", "a")
   elseif name == "p2level" then return P("a")
-  elseif name == "days" then return cat({ { "msg", 0x008 } }, P("a"))          -- 01
+  elseif name == "days" then return cat({ { "msg", 0x008 } }, o.days == 2 and P("up", "a") or P("a"))  -- 01/02
   elseif name == "file" then return cat({ { "msg", 0x073 } }, o.save and P("a") or P("down", "down", "a"))
   elseif name == "confirm" then return cat({ { "msg", 0x00F } }, P("a"))       -- はい
   end
@@ -93,9 +93,31 @@ local function NEWGAME(o) return AT("game", o) end
 -- After NEWGAME with a human p1: A through the opening dialogue to p1's board menu (いどう なかま おふだ まわり せってい)
 local BOARD = { { "until", "a", { msg = 0x00A } }, { "exec", 0x84DA59 } }
 
+-- A human-p1 new game with p1 moved to (area, x, y) as soon as the game's player init ($84:A9B4-AA29: hour 0,
+-- everyone in hell at fixed squares) has run, before the first board loads.
+local function PLACED(area, x, y, o)
+  o = o or { p1 = "human" }
+  return cat(NEWGAME(o), { { "until", "a", 0x84AA29 }, { "place", 0, area, x, y } })
+end
+
 local function H(steps, hold) return { steps = steps, hold = hold or 90 } end
-local function event(kind, msgid, extra)  -- landing event on the first landing (a CPU turn), then a person
-  return H(cat(NEWGAME(), { { "land", LAND[kind] }, { "msg", msgid }, { "human" } }, extra or {}))
+
+-- the shop's 買う/売る/やめる menu: the greeting (0x0F1) stops at two {wait}s (tools/probes/textwait.lua), each
+-- taking A; then the menu comes up with its cursor on 買う
+local SHOP_MENU = { { "msg", 0x0F1 }, { "twait" }, { "wait", 20 }, { "tap", "a" },
+                    { "twait" }, { "wait", 20 }, { "tap", "a" }, { "wait", 90 } }
+-- Landing event on the first landing (a CPU turn); the players become people as the landing code starts
+-- ($81:CD95), so the event's own prompts wait for a button. extra: more steps (presses inside the event).
+local function event(kind, msgid, extra, hold)
+  local force = kind == "shop" and { "square", 7, 4 } or { "land", LAND[kind] }  -- hell's shop at (7, 4)
+  return H(cat(NEWGAME(), { force, { "exec", 0x81CD95 }, { "human" } }, extra or {},
+    msgid and { { "msg", msgid } } or {}), hold)
+end
+
+-- The same event left to the CPU until message msgid, then the players become people: for screens that come
+-- after a prompt the CPU answers (battle after 0x155, slot result after 0x0CC, power change after 0x018/0x019).
+local function cpu_event(kind, msgid)
+  return H(cat(NEWGAME(), { { "land", LAND[kind] }, { "msg", msgid }, { "human" } }))
 end
 
 -- PROJECT 2: scenes -------------------------------------------------------------------------------------------
@@ -108,6 +130,10 @@ local SCENES = {
   title_menu       = H(TITLE_MENU, 60),
   highscore        = H(cat(TITLE_MENU, P("down", "down", "down", "a")), 120),
   continue_empty   = H(cat(TITLE_MENU, P("down", "a")), 120),
+  -- a battery save (emu.py --sav): title > つづきから > ファイル1 until the board's first message (0x0CF). A slot
+  -- whose checksum fails is wiped at boot ($84:C9AC), shows ---- and never gets there.
+  continue_file1   = H(cat(TITLE_MENU, P("down", "a"), { { "msg", 0x072 } }, P("a"), { { "msg", 0x0CF } }), 60),
+  continue_file2   = H(cat(TITLE_MENU, P("down", "a"), { { "msg", 0x072 } }, P("down", "a"), { { "msg", 0x0CF } }), 60),
   beginner         = H(cat(TITLE_MENU, P("down", "down", "a")), 200),
   player_count     = H(cat(AT("count"), { { "msg", 0x001 } }), 60),
   char_select      = H(cat(AT("p1char"), { { "msg", 0x003 } }), 60),
@@ -119,6 +145,8 @@ local SCENES = {
   char_select_p2   = H(cat(AT("p2char"), { { "msg", 0x004 } }), 60),
   play_days        = H(cat(AT("days"), { { "msg", 0x008 } }), 60),
   file_select      = H(cat(AT("file"), { { "msg", 0x073 } }), 60),
+  -- all-CPU game on file 1: the game writes the battery save as it plays (run with NOSTOP=1 to let it go on)
+  saved_game       = H(cat(NEWGAME({ save = true }), { { "msg", 0x0CF } }), 60),
   confirm          = H(cat(AT("confirm"), { { "msg", 0x00F } }), 60),
   opening          = H(cat(NEWGAME({ p1 = "human" }), { { "msg", 0x14B } }), 120),
   turn_start       = H(cat(NEWGAME({ p1 = "human" }), { { "until", "a", { msg = 0x0CF } } }), 60),
@@ -131,21 +159,62 @@ local SCENES = {
   settings         = H(cat(NEWGAME({ p1 = "human" }), BOARD, P("down", "down", "down", "down", "a")), 60),
   ev_yokai         = event("yokai", 0x137),
   ev_yokai_choice  = event("yokai", 0x155),
-  ev_battle        = event("yokai", 0x0E8),
+  ev_battle        = cpu_event("yokai", 0x0E8),
   ev_shop          = event("shop", 0x0F1),
   ev_pit           = event("pit", 0x10C),
   ev_sleep         = event("sleep", 0x1E3),
   ev_poison        = event("poison", 0x1E2),
-  ev_ofuda_slot    = event("ofuda", 0x114),
-  ev_power_down    = event("power_down", 0x116),
-  ev_power_up      = event("power_up", 0x115),
+  ev_ofuda_slot    = cpu_event("ofuda", 0x114),
+  ev_power_down    = cpu_event("power_down", 0x116),
+  ev_power_up      = cpu_event("power_up", 0x115),
+  -- Japan: p1 placed on a square of area 0-5 right after the new game's player init, before the board loads
+  japan_area0      = H(cat(PLACED(0, 5, 3), BOARD), 60),
+  japan_area1      = H(cat(PLACED(1, 8, 1), BOARD), 60),
+  japan_area2      = H(cat(PLACED(2, 14, 5), BOARD), 60),
+  japan_area3      = H(cat(PLACED(3, 5, 1), BOARD), 60),
+  japan_area4      = H(cat(PLACED(4, 10, 2), BOARD), 60),
+  japan_area5      = H(cat(PLACED(5, 3, 3), BOARD), 60),
   -- the last hour of the last day: the round ends into the ending (Enma's speech, the crowd, staff, results)
   ending           = H(cat(NEWGAME(), { { "msg", 0x0CF }, { "poke", HOUR, 11 }, { "msg", 0x202 } }), 120),
   ending_crowd     = H(cat(NEWGAME(), { { "msg", 0x0CF }, { "poke", HOUR, 11 }, { "msg", 0x128 } }), 120),
-  ending_results   = H(cat(NEWGAME(), { { "msg", 0x0CF }, { "poke", HOUR, 11 }, { "msg", 0x129 }, { "wait", 1500 } }), 1),
+  ending_yokai     = H(cat(NEWGAME(), { { "msg", 0x0CF }, { "poke", HOUR, 11 }, { "msg", 0x129 }, { "wait", 400 } }), 1),
+  ending_staff     = H(cat(NEWGAME(), { { "msg", 0x0CF }, { "poke", HOUR, 11 }, { "msg", 0x129 }, { "wait", 1050 } }), 1),
+  ending_results   = H(cat(NEWGAME(), { { "msg", 0x0CF }, { "poke", HOUR, 11 }, { "msg", 0x129 }, { "wait", 2300 } }), 1),
+  -- a 2-day game: the end of day 1 gives the mid-game report (0x11B)
+  day_report       = H(cat(NEWGAME({ days = 2 }), { { "msg", 0x0CF }, { "poke", HOUR, 11 }, { "msg", 0x11B } }), 90),
+  -- sub-screens
+  -- Event screens print through the message printer's own {wait} (not a WAIT_PCS loop), so their presses repeat
+  -- until the next message id shows (tools/probes/textwait.lua + msglog.lua): shop menu labels 0x12F-0x131,
+  -- buy 0x0F4; battle 0x0E8 > attack 0x0EF > result 0x0F0 > 0x1FB; greeting 0x0EB > 0x1F5.
+  ev_shop_menu     = event("shop", nil, SHOP_MENU),
+  ev_shop_buy      = event("shop", nil, cat(SHOP_MENU, { { "until", "a", { msg = 0x0F4 } }, { "wait", 40 } })),
+  ev_shop_sell     = event("shop", nil, cat(SHOP_MENU, P("down", "a"), { { "wait", 90 } })),
+  ev_battle_attack = event("yokai", nil, { { "msg", 0x155 }, { "until", "a", { msg = 0x0EF } }, { "wait", 60 } }),
+  ev_battle_end    = event("yokai", nil, { { "msg", 0x155 }, { "until", "a", { msg = 0x1FB } }, { "wait", 30 } }),
+  ev_greet_pay     = event("yokai", nil, { { "msg", 0x155 }, { "wait", 60 }, { "tap", "down" }, { "wait", 20 },
+                       { "until", "a", { msg = 0x0EB } }, { "wait", 60 } }),
+  ev_greet_result  = event("yokai", nil, { { "msg", 0x155 }, { "wait", 60 }, { "tap", "down" }, { "wait", 20 },
+                       { "until", "a", { msg = 0x0EB } }, { "until", "a", { msg = 0x1F5 } }, { "wait", 30 } }),
+  party_use        = H(cat(NEWGAME({ p1 = "human" }), BOARD, P("down", "a"), { { "exec", 0x84DA59 } }, P("a")), 60),
+  party_view       = H(cat(NEWGAME({ p1 = "human" }), BOARD, P("down", "a"), { { "exec", 0x84DA59 } }, P("down", "a")), 60),
+  party_part       = H(cat(NEWGAME({ p1 = "human" }), BOARD, P("down", "a"), { { "exec", 0x84DA59 } },
+                       P("down", "down", "a")), 60),
+  ofuda_use        = H(cat(NEWGAME({ p1 = "human" }), BOARD, P("down", "down", "a"), { { "exec", 0x84DA59 } }, P("a")), 60),
+  ofuda_discard    = H(cat(NEWGAME({ p1 = "human" }), BOARD, P("down", "down", "a"), { { "exec", 0x84DA59 } },
+                       P("down", "a")), 60),
+  settings_move    = H(cat(NEWGAME({ p1 = "human" }), BOARD, P("down", "down", "down", "down", "a"),
+                       { { "exec", 0x84DA59 } }, P("a")), 60),
+  settings_display = H(cat(NEWGAME({ p1 = "human" }), BOARD, P("down", "down", "down", "down", "a"),
+                       { { "exec", 0x84DA59 } }, P("down", "a")), 60),
+  settings_time    = H(cat(NEWGAME({ p1 = "human" }), BOARD, P("down", "down", "down", "down", "a"),
+                       { { "exec", 0x84DA59 } }, P("down", "down", "a")), 60),
+  settings_control = H(cat(NEWGAME({ p1 = "human" }), BOARD, P("down", "down", "down", "down", "a"),
+                       { { "exec", 0x84DA59 } }, P("down", "down", "down", "a")), 60),
 }
 
 -- Engine ------------------------------------------------------------------------------------------------------
+-- scene_states.py --sav-cases boots each save with only SCENE_FLAG set: prove it loads by continuing file 1
+if (not SCENE or SCENE == "") and SCENE_FLAG then SCENE = "continue_file1" end
 if SCENE and SCENE ~= "" and not SCENES[SCENE] then error("warp.lua: no scene " .. tostring(SCENE)) end
 local scene = SCENES[SCENE or ""]
 local steps = scene and scene.steps or {}
@@ -162,6 +231,8 @@ for _, pc in ipairs(WAIT_PCS) do
 end
 local function on_msg() lastMsg = emu.getState()["cpu.a"] & 0xFFFF; msgSeen[lastMsg] = L.frame end
 L.on_exec(0x82A34D, 0x82A34D, on_msg)
+local textWait = -1  -- last frame the message printer reached a {wait} code ($82:A3A5)
+L.on_exec(0x82A3A5, 0x82A3A5, function() textWait = L.frame end)
 L.on_exec(0x829DB2, 0x829DB2, on_msg)
 local execHooks = {}
 local function want_exec(a)
@@ -199,10 +270,27 @@ local function run_step(n)
     readyAt = n + GAP
   elseif k == "wait" then if n - stepStart < s[2] then return false end
   elseif k == "msg" then if not (msgSeen[s[2]] and msgSeen[s[2]] >= stepStart) then return false end
+  elseif k == "twait" then if textWait < stepStart or n - textWait < 4 then return false end  -- text waits for a button
   elseif k == "exec" then if not (execSeen[s[2]] and execSeen[s[2]] >= stepStart) then return false end
   elseif k == "poke" then if s[4] then poke16(s[2], s[3]) else poke(s[2], s[3]) end
   elseif k == "human" then for _, a in ipairs(CPU_FLAG) do poke16(a, 0) end
+  elseif k == "place" then
+    -- {"place", player, area, x, y}: the player's board area and square (object slot x = 2 * player):
+    -- $7F:8300,x area (0-5 Japan regions, 6 hell; copy at $7F:8760,x), $7F:8B80,x / $7F:8C00,x square
+    local o = 2 * s[2]
+    poke16(0x7F8300 + o, s[3]); poke16(0x7F8760 + o, s[3]); poke16(0x7F8B80 + o, s[4]); poke16(0x7F8C00 + o, s[5])
   elseif k == "land" then patch(0x81CD95, { 0x4C, s[2] & 0xFF, s[2] >> 8 })
+  elseif k == "square" then
+    -- {"square", x, y}: as the landing code starts ($81:CD95, X = the player's object slot), put the player on
+    -- board square (x, y) ($7F:8B80,x / $7F:8C00,x), so the game reads that square's own type and data. A shop
+    -- forced by a jump instead had no shop data and blacked out (tools/boardmap.py lists the squares).
+    local sx, sy, done = s[2], s[3], false
+    L.on_exec(0x81CD95, 0x81CD95, function()
+      if done then return end
+      done = true
+      local x = emu.getState()["cpu.x"] & 0xFFFF
+      poke16(0x7F8B80 + x, sx); poke16(0x7F8C00 + x, sy)
+    end)
   else error("warp.lua: bad step " .. tostring(k)) end
   L.log(string.format("step %d %s %s frame %d", i, k, tostring(s[2] or ""), n))
   i = i + 1

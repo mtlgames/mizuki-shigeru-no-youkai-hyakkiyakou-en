@@ -20,8 +20,13 @@ uncompressed glyph graphics: every graphics-text source is a compressed asset (`
 | G8 | menus, board, status | one-cell kanji icons 罠 HP 進 鵺 食 眠 毒 引 → 番 後 別 探 的 and E6-EF (雨 死 骨 災 吸 血 進 命..) | text font cells 01-0F, E6-EF | asset 0x058 (fontsheet; codes in `tbl/jp.tbl`) | English icons or short labels in the new font (phase 5 font plan) |
 | G9 | not yet seen | 8x16 copy of the text font | ? | asset 0x213 (`$A3:AEA7`, fontsheet: same glyph order, 32 bytes a glyph) | find its screen with the debug tool; replace with the English font |
 
+| G10 | board, start of each hour | hour banner (子ノ刻 ... 亥ノ刻) | ? | source not found yet; seen in phase 2 runs (`turn_start`, cpu2 game) | find the source in phase 5; redraw |
+| G11 | shop (`ev_shop*`) | window labels お品書き / お値段 / 所持霊力 | ? | guess: tiles (framed label style like G10); not checked against msglog | find the source in phase 5; redraw if tiles |
+| G12 | battle (`ev_battle*`), results (`ending_results`) | battle panels; results "PLAYER 1-4" (already Latin) | ? | seen in phase 2 proof shots | check in phase 5 which parts are Japanese tiles |
+
 ## Not yet reached (add rows when the debug tool / marker tour shows them)
-Battle screen, Japan map and prefecture banners, item and party screens, status/ending screens, high-score screen,
-staff credits, game over. The static sweep found no other Japanese glyph sheets in any asset, so text on those screens
-is expected to come from the font (strings) or from G2-G9 sources; confirm on each screen in phase 5's marker tour
-(`jp_left.py` can't see tiles).
+Phase 2 reached the battle screen, Japan areas 0-5, the shop, party/ofuda/settings menus, the ending and results
+screens and the high-score screen (states in `work/states/`, list in `tools/debug/scenes.tsv`): G10-G12 above came
+from them. Still to check tile by tile in phase 5's marker tour (`jp_left.py` can't see tiles): prefecture banners,
+staff credits page (`ending_staff`), game over. The static sweep found no other Japanese glyph sheets in any asset, so
+text on those screens is expected to come from the font (strings) or from G2-G12 sources.

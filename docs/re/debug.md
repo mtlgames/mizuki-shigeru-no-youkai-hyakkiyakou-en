@@ -25,7 +25,28 @@ so an absolute `$7006` in a listing is `$7F:7006`, while direct-page `$48` is `$
 | `$7F:7B8A` | preset menu choice for CPU menus (menu `$84:D9C6` walks the cursor to it) | code |
 | `$7F:00E4,x` / `$00:00E4,x` | joypad copy per player (code reads it both ways) | `tools/probes/padread.lua` |
 | `$7E:0048` | landing square type (low 5 bits) after `JSL $81F35B` | code `$81:C706`, `$81:CD95` |
-| `$7E:1FFC` | **warp marker** (warp.lua's MARK): no game code writes it | `watch.lua` on `$7E:1FF0-1FFF` over a whole 1-day CPU game from a cold boot: no writes (see status) |
+| `$7E:1FFC` | **warp marker** (warp.lua's MARK): no game code writes it | `watch.lua` on `$7E:1FF0-1FFF` over 65000 frames of a 1-day CPU game from a cold boot (`--mash 40`): one write only, the reset RAM clear at frame 1 (`$80:8029`, value 0) |
+| `$7F:8300,x` | player x/2's board area: 0-5 Japan regions, 6 hell (copy at `$7F:8760,x`) | ramsearch over a CPU game (6,6,6,5,5 as player 1 left hell); new-game init `$84:A9C3` sets all to 6; `japan_area*` scenes poke it |
+| `$7F:8B80,x` / `$7F:8C00,x` | player x/2's square (x, y) on that area's map | init `$84:A9DB-AA08` (hell squares 2,2 / 9,9 / ...); `$81:F35B` reads the square through them; `japan_area*`, `ev_shop` |
+| `$7F:9C04` | the area being shown (indexes the area table `$8B:801C`) | code `$81:F35C` |
+| `$7F:0202` (`$00:0202`) | file in use, 0 or 1 (indexes the save-slot table `$84:BD5D`) | code `$84:BB33` |
+
+## Board maps (verified: `tools/boardmap.py` grids match the screens)
+Area table `$8B:801C`, 4 bytes per area (0-6): `[ptr+2]` is a 16-bit pointer (same bank) to the map, `map[0]` = width,
+square (x, y) = `map[2 + y*width + x]`, low 5 bits = square type (0x10-0x15 shops, 0x16-0x1F markers/paths).
+`python -X utf8 tools/boardmap.py 6` prints hell's grid; `--find 0x10-0x15` lists shop squares (hell: (6,1), (7,4),
+(4,7)). Forcing a shop by jumping to `$81:D5F8` gave a shop with no data that blacked out: `ev_shop` instead moves the
+landing player onto hell's real shop square (7,4) as the landing code starts (`{"square", 7, 4}`).
+
+## Battery save (verified: `tools/debug/save.py`, `tools/debug/save_layout.py`)
+8 KiB SRAM at `$70:0000`. Header "YOKAI J2" (`$80:833A`; a mismatch wipes all of SRAM). File 1 slot at `$70:0008`,
+file 2 at `$70:0FC8`; a high-score table at `$70:1F88` (0x50 bytes, sum at `$70:1FD8`). A slot is written by
+`$84:BB31` at the start of a game and after each hour: used flag, `$7F:70EA` x 0xA9A, names `$7F:9F48` x 0x30, 4 player
+records x 15 words, `$7F:9E44` x 0x38, then a 16-bit byte sum of +0..+0xFBD at +0xFBE. Boot (`$84:C9AC`) zeroes any
+slot whose sum fails; its file then shows "----" and Continue starts a new game instead. The base save
+`work/saves/base_file1.srm` is game-written (`saved_game` scene); `tools/debug_check.py` makes the edited saves and
+boots each with `--sav-cases` (warp.lua `continue_file1`: title > つづきから > ファイル1 until the board's 0x0CF).
+A save with one byte changed and no checksum fix fails that check (it falls through to a new game).
 
 ## Text output (verified: `tools/probes/msglog.lua` logs each message id with its caller)
 - Main-table messages print through `$82:A34D` (A = id; boxes, menus, dialogue) and `$82:9DB2` (window labels
@@ -54,6 +75,13 @@ drawn) and then presses on a timeout.
 Hour 11 on the last day: the round ends into Enma's throne room (0x202, 0x1FF-0x1FC), the yokai crowd (0x128,
 0x129), a staff/credits text page, then the results screen (PLAYER 1-4 bars, scores), then the boot sequence again.
 
+## Event screens: text waits, not WAIT_PCS
+Shop, battle and greeting text stops at the printer's `{wait}` without a WAIT_PCS loop, so warp.lua's gated `press`
+falls back to its timeout and can land while text still prints. Those scenes wait on message ids with `until`
+(battle 0x0E8 > 0x0EF > 0x0F0 > 0x1FB; greeting 0x0EB > 0x1F5; shop buy 0x0F4) or on the `{wait}` itself (`twait`
+step, hook `$82:A3A5`; `tools/probes/textwait.lua` logs it): the shop greeting 0x0F1 stops at two `{wait}`s before
+the 買う/売る/やめる menu. 0x12F-0x131 are the buy screen's labels, not the menu's.
+
 ## Not mapped yet
-Save layout and checksum (the つづき path), the Japan map areas and how players leave hell, player record layout
-(position, spirit power, party), the beginner mode flow. Add them here when a scene needs them.
+How players leave hell in play (the scenes place them with `place`), the meaning of most player-record words
+(spirit power, party; `save.py show` prints them raw), the beginner mode flow. Add them here when a scene needs them.

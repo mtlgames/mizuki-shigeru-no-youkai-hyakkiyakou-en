@@ -7,7 +7,10 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Build:    `python -X utf8 build.py`        -> build/hyakkiyakou_en.sfc (checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/hyakkiyakou_en.sfc --out work/qa/smoke --route tools/routes/boot.txt --smoke`
-- Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/hyakkiyakou_en.sfc --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 900 --sheet` (scenes: `tools/debug/scenes.tsv`; never ask the user to play to a scene)
+- Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/hyakkiyakou_en.sfc --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames <budget> --sheet` (scenes and frame budgets: `tools/debug/scenes.tsv`; the run stops itself once there; never ask the user to play to a scene)
+- States:   `python -X utf8 tools/debug_check.py` (phase-2 check: `scene_states.py regen tools/debug/scenes.tsv --rom rom/hyakkiyakou.sfc --warp tools/debug/warp.lua --out work/states --jobs 4 --frames 4000 --sav-cases "work/saves/*.srm" --sav-flag 7E1FFC=01`, after making the game-written base save and the edited saves; states + proof shots in `work/states/`)
+- Viewer:   `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" <rom> --out work/qa/view --script tools/debug/warp.lua --script tools/debug/viewer.lua --var "SCENE='opening'" --var NOSTOP=1 --var FAST=1 --var VIEW_FROM=0x0F0 --var VIEW_TO=0x0FF --frames 20000` (each main-table id in the advisor box: `view_<id>_p<n>.png` per page)
+- Save:     `python -X utf8 tools/debug/save.py show|edit|check ...` (battery save editor; layout `tools/debug/save_layout.py`; start from `work/saves/base_file1.srm`)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 
