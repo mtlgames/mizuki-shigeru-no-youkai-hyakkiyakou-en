@@ -1,6 +1,6 @@
 # What each {str_...} variable draws, per entry (read from context; batches.py VAR_PX gives the widest value).
 # Kinds: P player name 24px (4 keys), Y yokai name 88px, I item/charm name with icon 96px, L place 54px,
-# N number 36px (6 digits), A attack name 180px. A variable not listed here counts 96px.
+# N number 36px (6 digits), D count 12px (2 digits: ally uses), A attack name 180px. A variable not listed here counts 96px.
 # id	variables	main id / note
 82:0173FF	{str_7028}=Y	V0C who recovered
 82:017412	{str_7028}=Y	V0D
@@ -93,7 +93,7 @@
 82:014160	{str_9E28}=L {str_9E14}=Y	153
 82:014255	{str_A36A}=N	165
 82:014278	{str_9E14}=N {str_9E28}=N	167
-82:01427E	{str_9E14}=N {str_9E28}=N	168
+82:01427E	{str_9E14}=D {str_9E28}=D	168
 82:014286	{str_9E14}=L	169 region
 82:01428D	{str_9E14}=N {str_9E28}=N	16A
 82:01429E	{str_9E14}=N {str_9E28}=N	16B

@@ -100,7 +100,7 @@
    "off": "12E3EC",
    "len": 24,
    "jp": "せんとう ：ごう雷{nl}フィールド：ななのおふだ{end}",
-   "en": "",
+   "en": "Battle: Thunderclap{nl}Field:  Talisman of 7{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -108,7 +108,7 @@
      "cell": "12E35C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -117,7 +117,7 @@
    "off": "12E404",
    "len": 24,
    "jp": "せんとう ：しんきろう{nl}フィールド：みつめいし{end}",
-   "en": "",
+   "en": "Battle: Mirage{nl}Field:  Three-Eye Stone{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -125,7 +125,7 @@
      "cell": "12E35E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -134,7 +134,7 @@
    "off": "12E41C",
    "len": 26,
    "jp": "せんとう ：子牛鬼{nl}フィールド：いつつめいし{end}",
-   "en": "",
+   "en": "Battle: Little Gyuki{nl}Field:  Five-Eye Stone{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -142,7 +142,7 @@
      "cell": "12E360"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -151,7 +151,7 @@
    "off": "12E436",
    "len": 26,
    "jp": "せんとう ：骨かなづち{nl}フィールド：じごくのきっぷ{end}",
-   "en": "",
+   "en": "Battle: Bone Hammer{nl}Field:  Ticket to Hell{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -159,7 +159,7 @@
      "cell": "12E362"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -168,7 +168,7 @@
    "off": "12E450",
    "len": 23,
    "jp": "せんとう ：骨なげ{nl}フィールド：ひとつめいし{end}",
-   "en": "",
+   "en": "Battle: Bone Toss{nl}Field:  One-Eye Stone{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -176,7 +176,7 @@
      "cell": "12E364"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -185,7 +185,7 @@
    "off": "12E467",
    "len": 25,
    "jp": "せんとう ：大あらし{nl}フィールド：ひきよせあみ{end}",
-   "en": "",
+   "en": "Battle: Great Storm{nl}Field:  Pull-In Net{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -193,7 +193,7 @@
      "cell": "12E366"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -202,7 +202,7 @@
    "off": "12E480",
    "len": 26,
    "jp": "せんとう ：しばりつける{nl}フィールド：ななのおふだ{end}",
-   "en": "",
+   "en": "Battle: Bind{nl}Field:  Talisman of 7{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -210,7 +210,7 @@
      "cell": "12E368"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -219,7 +219,7 @@
    "off": "12E49A",
    "len": 25,
    "jp": "せんとう ：おしつぶす{nl}フィールド：ねむりきのこ{end}",
-   "en": "",
+   "en": "Battle: Crush{nl}Field:  Sleep Mushroom{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -227,7 +227,7 @@
      "cell": "12E36A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -236,7 +236,7 @@
    "off": "12E4B3",
    "len": 28,
    "jp": "せんとう ：天災せんこく{nl}フィールド：やみのかたまり{end}",
-   "en": "",
+   "en": "Battle: Doom Decree{nl}Field:  Lump of Darkness{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -244,7 +244,7 @@
      "cell": "12E36C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,7 +253,7 @@
    "off": "12E4CF",
    "len": 26,
    "jp": "せんとう ：炎のおたけび{nl}フィールド：ちからふだ{end}",
-   "en": "",
+   "en": "Battle: Fire Roar{nl}Field:  Power Talisman{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -261,7 +261,7 @@
      "cell": "12E36E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -270,7 +270,7 @@
    "off": "12E4E9",
    "len": 24,
    "jp": "せんとう ：かみつく{nl}フィールド：ななのおふだ{end}",
-   "en": "",
+   "en": "Battle: Bite{nl}Field:  Talisman of 7{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -278,7 +278,7 @@
      "cell": "12E370"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -287,7 +287,7 @@
    "off": "12E501",
    "len": 24,
    "jp": "せんとう ：暴風{nl}フィールド：てんそうのいん{end}",
-   "en": "",
+   "en": "Battle: Gale{nl}Field:  Transfer Seal{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -295,7 +295,7 @@
      "cell": "12E372"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -304,7 +304,7 @@
    "off": "12E519",
    "len": 22,
    "jp": "せんとう ：吸血{nl}フィールド：ろくのおふだ{end}",
-   "en": "",
+   "en": "Battle: Bloodsuck{nl}Field:  Talisman of 6{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -312,7 +312,7 @@
      "cell": "12E374"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,7 +321,7 @@
    "off": "12E52F",
    "len": 23,
    "jp": "せんとう ：しっぽ{nl}フィールド：めざめのはり{end}",
-   "en": "",
+   "en": "Battle: Tail Whip{nl}Field:  Waking Needle{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -329,7 +329,7 @@
      "cell": "12E376"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -338,7 +338,7 @@
    "off": "12E546",
    "len": 25,
    "jp": "せんとう ：こいの炎{nl}フィールド：しんぴのふだ{end}",
-   "en": "",
+   "en": "Battle: Flame of Love{nl}Field:  Mystic Talisman{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -346,7 +346,7 @@
      "cell": "12E378"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -355,7 +355,7 @@
    "off": "12E55F",
    "len": 26,
    "jp": "せんとう ：森のいかり{nl}フィールド：みがわりふだ{end}",
-   "en": "",
+   "en": "Battle: Forest's Wrath{nl}Field:  Proxy Talisman{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -363,7 +363,7 @@
      "cell": "12E37A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -372,7 +372,7 @@
    "off": "12E579",
    "len": 24,
    "jp": "せんとう ：カキつぶて{nl}フィールド：とりかぶと{end}",
-   "en": "",
+   "en": "Battle: Persimmon Pelt{nl}Field:  Wolfsbane{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -380,7 +380,7 @@
      "cell": "12E37C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -389,7 +389,7 @@
    "off": "12E591",
    "len": 23,
    "jp": "せんとう ：ふみつけ{nl}フィールド：かくれみの{end}",
-   "en": "",
+   "en": "Battle: Stomp{nl}Field:  Hiding Cloak{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -397,7 +397,7 @@
      "cell": "12E37E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -406,7 +406,7 @@
    "off": "12E5A8",
    "len": 30,
    "jp": "せんとう ：仲間にならんか{nl}フィールド：ばけひるのふだ{end}",
-   "en": "",
+   "en": "Battle: Join Us!{nl}Field:  Leech Talisman{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -414,7 +414,7 @@
      "cell": "12E380"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -423,7 +423,7 @@
    "off": "12E5C6",
    "len": 21,
    "jp": "せんとう ：吸血{nl}フィールド：かくれみの{end}",
-   "en": "",
+   "en": "Battle: Bloodsuck{nl}Field:  Hiding Cloak{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -431,7 +431,7 @@
      "cell": "12E382"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -440,7 +440,7 @@
    "off": "12E5DB",
    "len": 25,
    "jp": "せんとう ：石になれ{nl}フィールド：いつつめいし{end}",
-   "en": "",
+   "en": "Battle: Turn to Stone!{nl}Field:  Five-Eye Stone{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -448,7 +448,7 @@
      "cell": "12E384"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -457,7 +457,7 @@
    "off": "12E5F4",
    "len": 25,
    "jp": "せんとう ：大ばさみ{nl}フィールド：ようきのこな{end}",
-   "en": "",
+   "en": "Battle: Giant Pincers{nl}Field:  Aura Powder{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -465,7 +465,7 @@
      "cell": "12E386"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -474,7 +474,7 @@
    "off": "12E60D",
    "len": 24,
    "jp": "せんとう ：ほえる{nl}フィールド：とびうめのえだ{end}",
-   "en": "",
+   "en": "Battle: Howl{nl}Field:  Flying Plum Twig{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -482,7 +482,7 @@
      "cell": "12E388"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -491,7 +491,7 @@
    "off": "12E625",
    "len": 26,
    "jp": "せんとう ：まっ赤な泥{nl}フィールド：かくれみの{end}",
-   "en": "",
+   "en": "Battle: Crimson Mud{nl}Field:  Hiding Cloak{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -499,7 +499,7 @@
      "cell": "12E38A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -508,7 +508,7 @@
    "off": "12E63F",
    "len": 24,
    "jp": "せんとう ：怪力{nl}フィールド：ひとつめいし{end}",
-   "en": "",
+   "en": "Battle: Brute Force{nl}Field:  One-Eye Stone{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -516,7 +516,7 @@
      "cell": "12E38C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -525,7 +525,7 @@
    "off": "12E657",
    "len": 26,
    "jp": "せんとう ：くさったにおい{nl}フィールド：ごのおふだ{end}",
-   "en": "",
+   "en": "Battle: Rotten Stench{nl}Field:  Talisman of 5{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -533,7 +533,7 @@
      "cell": "12E38E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -542,7 +542,7 @@
    "off": "12E671",
    "len": 26,
    "jp": "せんとう ：百目とばし{nl}フィールド：ごのおふだ{end}",
-   "en": "",
+   "en": "Battle: Hyakume Volley{nl}Field:  Talisman of 5{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -550,7 +550,7 @@
      "cell": "12E390"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -559,7 +559,7 @@
    "off": "12E68B",
    "len": 25,
    "jp": "せんとう ：かみつく{nl}フィールド：てんそうのいん{end}",
-   "en": "",
+   "en": "Battle: Bite{nl}Field:  Transfer Seal{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -567,7 +567,7 @@
      "cell": "12E392"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -576,7 +576,7 @@
    "off": "12E6A4",
    "len": 24,
    "jp": "せんとう ：はさみ{nl}フィールド：とびうめのえだ{end}",
-   "en": "",
+   "en": "Battle: Snip{nl}Field:  Flying Plum Twig{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -584,7 +584,7 @@
      "cell": "12E394"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -593,7 +593,7 @@
    "off": "12E6BC",
    "len": 26,
    "jp": "せんとう ：ゆめを食うぞ{nl}フィールド：めざめのはり{end}",
-   "en": "",
+   "en": "Battle: I Eat Dreams!{nl}Field:  Waking Needle{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -601,7 +601,7 @@
      "cell": "12E396"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -610,7 +610,7 @@
    "off": "12E6D6",
    "len": 23,
    "jp": "せんとう ：ひき逃げ{nl}フィールド：よつめいし{end}",
-   "en": "",
+   "en": "Battle: Hit and Run{nl}Field:  Four-Eye Stone{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -618,7 +618,7 @@
      "cell": "12E398"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -627,7 +627,7 @@
    "off": "12E6ED",
    "len": 26,
    "jp": "せんとう ：フウコン鏡{nl}フィールド：ようきのたま{end}",
-   "en": "",
+   "en": "Battle: Soul Mirror{nl}Field:  Aura Orb{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -635,7 +635,7 @@
      "cell": "12E39A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -644,7 +644,7 @@
    "off": "12E707",
    "len": 24,
    "jp": "せんとう ：ぬりこむ{nl}フィールド：しんぴのふだ{end}",
-   "en": "",
+   "en": "Battle: Wall In{nl}Field:  Mystic Talisman{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -652,7 +652,7 @@
      "cell": "12E39C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -661,7 +661,7 @@
    "off": "12E71F",
    "len": 25,
    "jp": "せんとう ：キュウセイ{nl}フィールド：ようきのこな{end}",
-   "en": "",
+   "en": "Battle: Life Drain{nl}Field:  Aura Powder{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -669,7 +669,7 @@
      "cell": "12E39E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -678,7 +678,7 @@
    "off": "12E738",
    "len": 25,
    "jp": "せんとう ：てっぽう水{nl}フィールド：どくけしこ{end}",
-   "en": "",
+   "en": "Battle: Flash Flood{nl}Field:  Antidote{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -686,7 +686,7 @@
      "cell": "12E3A0"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -695,7 +695,7 @@
    "off": "12E751",
    "len": 23,
    "jp": "せんとう ：まきつく{nl}フィールド：よつめいし{end}",
-   "en": "",
+   "en": "Battle: Coil{nl}Field:  Four-Eye Stone{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -703,7 +703,7 @@
      "cell": "12E3A2"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -712,7 +712,7 @@
    "off": "12E768",
    "len": 22,
    "jp": "せんとう ：はさみ{nl}フィールド：みつめいし{end}",
-   "en": "",
+   "en": "Battle: Snip{nl}Field:  Three-Eye Stone{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -720,7 +720,7 @@
      "cell": "12E3A4"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -729,7 +729,7 @@
    "off": "12E77E",
    "len": 26,
    "jp": "せんとう ：命をください{nl}フィールド：ようきのたま{end}",
-   "en": "",
+   "en": "Battle: Give Me Life{nl}Field:  Aura Orb{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -737,7 +737,7 @@
      "cell": "12E3A6"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -746,7 +746,7 @@
    "off": "12E798",
    "len": 23,
    "jp": "せんとう ：大鎌{nl}フィールド：どくけしこ{end}",
-   "en": "",
+   "en": "Battle: Great Sickle{nl}Field:  Antidote{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -754,7 +754,7 @@
      "cell": "12E3A8"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -763,7 +763,7 @@
    "off": "12E7AF",
    "len": 26,
    "jp": "せんとう ：かまいたち{nl}フィールド：ばけひるのふだ{end}",
-   "en": "",
+   "en": "Battle: Kamaitachi{nl}Field:  Leech Talisman{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -771,7 +771,7 @@
      "cell": "12E3AA"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -780,7 +780,7 @@
    "off": "12E7C9",
    "len": 27,
    "jp": "せんとう ：こんなかおかい？{nl}フィールド：とりかぶと{end}",
-   "en": "",
+   "en": "Battle: This Face?{nl}Field:  Wolfsbane{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -788,7 +788,7 @@
      "cell": "12E3AC"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -797,7 +797,7 @@
    "off": "12E7E4",
    "len": 24,
    "jp": "せんとう ：肉つぶて{nl}フィールド：みがわりふだ{end}",
-   "en": "",
+   "en": "Battle: Flesh Pelt{nl}Field:  Proxy Talisman{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -805,7 +805,7 @@
      "cell": "12E3AE"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -814,7 +814,7 @@
    "off": "12E7FC",
    "len": 23,
    "jp": "せんとう ：火炎{nl}フィールド：みつめいし{end}",
-   "en": "",
+   "en": "Battle: Flame{nl}Field:  Three-Eye Stone{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -822,7 +822,7 @@
      "cell": "12E3B0"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -831,7 +831,7 @@
    "off": "12E813",
    "len": 24,
    "jp": "せんとう ：火炎{nl}フィールド：ろくのおふだ{end}",
-   "en": "",
+   "en": "Battle: Flame{nl}Field:  Talisman of 6{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -839,7 +839,7 @@
      "cell": "12E3B2"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -848,7 +848,7 @@
    "off": "12E82B",
    "len": 27,
    "jp": "せんとう ：バリバリ食う{nl}フィールド：やみのかたまり{end}",
-   "en": "",
+   "en": "Battle: Crunch Munch{nl}Field:  Lump of Darkness{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -856,7 +856,7 @@
      "cell": "12E3B4"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -865,7 +865,7 @@
    "off": "12E846",
    "len": 25,
    "jp": "せんとう ：くちばし{nl}フィールド：とびうめのえだ{end}",
-   "en": "",
+   "en": "Battle: Beak{nl}Field:  Flying Plum Twig{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -873,7 +873,7 @@
      "cell": "12E3B6"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -882,7 +882,7 @@
    "off": "12E85F",
    "len": 25,
    "jp": "せんとう ：ねむり砂{nl}フィールド：ねむりきのこ{end}",
-   "en": "",
+   "en": "Battle: Sleep Sand{nl}Field:  Sleep Mushroom{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -890,7 +890,7 @@
      "cell": "12E3B8"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -899,7 +899,7 @@
    "off": "12E878",
    "len": 28,
    "jp": "せんとう ：あたまわるぞ！{nl}フィールド：じごくのきっぷ{end}",
-   "en": "",
+   "en": "Battle: I'll Split Ya!{nl}Field:  Ticket to Hell{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -907,7 +907,7 @@
      "cell": "12E3BA"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -916,7 +916,7 @@
    "off": "12E894",
    "len": 24,
    "jp": "せんとう ：怪力{nl}フィールド：ひきよせあみ{end}",
-   "en": "",
+   "en": "Battle: Brute Force{nl}Field:  Pull-In Net{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -924,7 +924,7 @@
      "cell": "12E3BC"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -933,7 +933,7 @@
    "off": "12E8AC",
    "len": 23,
    "jp": "せんとう ：石なげ{nl}フィールド：とりかぶと{end}",
-   "en": "",
+   "en": "Battle: Stone Toss{nl}Field:  Wolfsbane{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -941,7 +941,7 @@
      "cell": "12E3BE"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -950,7 +950,7 @@
    "off": "12E8C3",
    "len": 26,
    "jp": "せんとう ：ひとりズモウ{nl}フィールド：めざめのはり{end}",
-   "en": "",
+   "en": "Battle: Solo Sumo{nl}Field:  Waking Needle{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -958,7 +958,7 @@
      "cell": "12E3C0"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -967,7 +967,7 @@
    "off": "12E8DD",
    "len": 26,
    "jp": "せんとう ：死へのさそい{nl}フィールド：ひきよせあみ{end}",
-   "en": "",
+   "en": "Battle: Call of Death{nl}Field:  Pull-In Net{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -975,7 +975,7 @@
      "cell": "12E3C2"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -984,7 +984,7 @@
    "off": "12E8F7",
    "len": 24,
    "jp": "せんとう ：むさぼる{nl}フィールド：ろくのおふだ{end}",
-   "en": "",
+   "en": "Battle: Devour{nl}Field:  Talisman of 6{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -992,7 +992,7 @@
      "cell": "12E3C4"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1001,7 +1001,7 @@
    "off": "12E90F",
    "len": 25,
    "jp": "せんとう ：かっぱらい{nl}フィールド：ひとつめいし{end}",
-   "en": "",
+   "en": "Battle: Snatch{nl}Field:  One-Eye Stone{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -1009,7 +1009,7 @@
      "cell": "12E3C6"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1018,7 +1018,7 @@
    "off": "12E928",
    "len": 24,
    "jp": "せんとう ：ゼニなげ{nl}フィールド：ようきのこな{end}",
-   "en": "",
+   "en": "Battle: Coin Toss{nl}Field:  Aura Powder{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -1026,7 +1026,7 @@
      "cell": "12E3C8"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1035,7 +1035,7 @@
    "off": "12E940",
    "len": 26,
    "jp": "せんとう ：手をいただく{nl}フィールド：ごのおふだ{end}",
-   "en": "",
+   "en": "Battle: A Hand, Please!{nl}Field:  Talisman of 5{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -1043,7 +1043,7 @@
      "cell": "12E3CA"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1052,7 +1052,7 @@
    "off": "12E95A",
    "len": 24,
    "jp": "せんとう ：砂かけ{nl}フィールド：ねむりきのこ{end}",
-   "en": "",
+   "en": "Battle: Sand Toss{nl}Field:  Sleep Mushroom{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -1060,7 +1060,7 @@
      "cell": "12E3CC"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1069,7 +1069,7 @@
    "off": "12E972",
    "len": 26,
    "jp": "せんとう ：ツナミせんこく{nl}フィールド：よつめいし{end}",
-   "en": "",
+   "en": "Battle: Tsunami Warning{nl}Field:  Four-Eye Stone{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -1077,7 +1077,7 @@
      "cell": "12E3CE"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1086,7 +1086,7 @@
    "off": "12E98C",
    "len": 25,
    "jp": "せんとう ：だきつく{nl}フィールド：てんそうのいん{end}",
-   "en": "",
+   "en": "Battle: Cling{nl}Field:  Transfer Seal{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -1094,7 +1094,7 @@
      "cell": "12E3D0"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1103,7 +1103,7 @@
    "off": "12E9A5",
    "len": 25,
    "jp": "せんとう ：せっぽう{nl}フィールド：とびうめのえだ{end}",
-   "en": "",
+   "en": "Battle: Sermon{nl}Field:  Flying Plum Twig{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -1111,7 +1111,7 @@
      "cell": "12E3D2"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1120,7 +1120,7 @@
    "off": "12E9BE",
    "len": 25,
    "jp": "せんとう ：小豆なげ{nl}フィールド：ごのおふだ{end}",
-   "en": "",
+   "en": "Battle: Bean Toss{nl}Field:  Talisman of 5{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -1128,7 +1128,7 @@
      "cell": "12E3D4"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1137,7 +1137,7 @@
    "off": "12E9D7",
    "len": 25,
    "jp": "せんとう ：すべり油{nl}フィールド：いつつめいし{end}",
-   "en": "",
+   "en": "Battle: Slick Oil{nl}Field:  Five-Eye Stone{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -1145,7 +1145,7 @@
      "cell": "12E3D6"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1154,7 +1154,7 @@
    "off": "12E9F0",
    "len": 23,
    "jp": "せんとう ：ごう雨{nl}フィールド：みがわりふだ{end}",
-   "en": "",
+   "en": "Battle: Downpour{nl}Field:  Proxy Talisman{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -1162,7 +1162,7 @@
      "cell": "12E3D8"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1171,7 +1171,7 @@
    "off": "12EA07",
    "len": 26,
    "jp": "せんとう ：あたしキレイ？{nl}フィールド：よつめいし{end}",
-   "en": "",
+   "en": "Battle: Am I Pretty?{nl}Field:  Four-Eye Stone{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -1179,7 +1179,7 @@
      "cell": "12E3DA"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1188,7 +1188,7 @@
    "off": "12EA21",
    "len": 25,
    "jp": "せんとう ：ほうちょう{nl}フィールド：しんぴのふだ{end}",
-   "en": "",
+   "en": "Battle: Kitchen Knife{nl}Field:  Mystic Talisman{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -1196,7 +1196,7 @@
      "cell": "12E3DC"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1205,7 +1205,7 @@
    "off": "12EA3A",
    "len": 25,
    "jp": "せんとう ：オゴメわらい{nl}フィールド：どくけしこ{end}",
-   "en": "",
+   "en": "Battle: Ogome Cackle{nl}Field:  Antidote{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -1213,7 +1213,7 @@
      "cell": "12E3DE"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1222,7 +1222,7 @@
    "off": "12EA53",
    "len": 27,
    "jp": "せんとう ：ゆかいなおどり{nl}フィールド：ねむりきのこ{end}",
-   "en": "",
+   "en": "Battle: Merry Dance{nl}Field:  Sleep Mushroom{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -1230,7 +1230,7 @@
      "cell": "12E3E0"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1239,7 +1239,7 @@
    "off": "12EA6E",
    "len": 29,
    "jp": "せんとう ：あそんでくれよう{nl}フィールド：やみのかたまり{end}",
-   "en": "",
+   "en": "Battle: Play With Me!{nl}Field:  Lump of Darkness{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -1247,7 +1247,7 @@
      "cell": "12E3E2"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1256,7 +1256,7 @@
    "off": "12EA8B",
    "len": 26,
    "jp": "せんとう ：やめてくれよぉ{nl}フィールド：ちからふだ{end}",
-   "en": "",
+   "en": "Battle: Pleeease Stop!{nl}Field:  Power Talisman{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -1264,7 +1264,7 @@
      "cell": "12E3E4"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1273,7 +1273,7 @@
    "off": "12EAA5",
    "len": 24,
    "jp": "せんとう ：からみつく{nl}フィールド：みつめいし{end}",
-   "en": "",
+   "en": "Battle: Entangle{nl}Field:  Three-Eye Stone{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -1281,7 +1281,7 @@
      "cell": "12E3E6"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1290,7 +1290,7 @@
    "off": "12EABD",
    "len": 24,
    "jp": "せんとう ：火炎{nl}フィールド：ようきのこな{end}",
-   "en": "",
+   "en": "Battle: Flame{nl}Field:  Aura Powder{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -1298,7 +1298,7 @@
      "cell": "12E3E8"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1307,7 +1307,7 @@
    "off": "12EAD5",
    "len": 24,
    "jp": "せんとう ：ねんえき{nl}フィールド：ようきのたま{end}",
-   "en": "",
+   "en": "Battle: Slime{nl}Field:  Aura Orb{end}",
    "slots": [
     {
      "table": "A5:E35C",
@@ -1315,7 +1315,7 @@
      "cell": "12E3EA"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   }
  ]

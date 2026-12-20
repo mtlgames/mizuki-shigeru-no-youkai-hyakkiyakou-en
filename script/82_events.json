@@ -116,7 +116,7 @@
    "off": "017349",
    "len": 12,
    "jp": "ドラムが３つになった！{end}",
-   "en": "",
+   "en": "Now you have 3 reels!{end}",
    "slots": [
     {
      "table": "82:F311",
@@ -129,7 +129,7 @@
      "cell": "017313"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -138,7 +138,7 @@
    "off": "017355",
    "len": 12,
    "jp": "ドラムが４つになった！{end}",
-   "en": "",
+   "en": "Now you have 4 reels!{end}",
    "slots": [
     {
      "table": "82:F311",
@@ -146,7 +146,7 @@
      "cell": "017315"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -155,7 +155,7 @@
    "off": "017361",
    "len": 12,
    "jp": "ドラムが５つになった！{end}",
-   "en": "",
+   "en": "Now you have 5 reels!{end}",
    "slots": [
     {
      "table": "82:F311",
@@ -163,7 +163,7 @@
      "cell": "017317"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -172,7 +172,7 @@
    "off": "01736D",
    "len": 15,
    "jp": "いどうりょくが５までふえた！{end}",
-   "en": "",
+   "en": "Movement went up to 5!{end}",
    "slots": [
     {
      "table": "82:F311",
@@ -180,7 +180,7 @@
      "cell": "017319"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -189,7 +189,7 @@
    "off": "01737C",
    "len": 15,
    "jp": "いどうりょくが６までふえた！{end}",
-   "en": "",
+   "en": "Movement went up to 6!{end}",
    "slots": [
     {
      "table": "82:F311",
@@ -197,7 +197,7 @@
      "cell": "01731B"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -206,7 +206,7 @@
    "off": "01738B",
    "len": 15,
    "jp": "いどうりょくが７までふえた！{end}",
-   "en": "",
+   "en": "Movement went up to 7!{end}",
    "slots": [
     {
      "table": "82:F311",
@@ -214,7 +214,7 @@
      "cell": "01731D"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -223,7 +223,7 @@
    "off": "01739A",
    "len": 21,
    "jp": "さて、どこにワープするか？{wait}わーーぷぅ！{end}",
-   "en": "",
+   "en": "Now, where shall we warp to?{wait}Waaarp!{end}",
    "slots": [
     {
      "table": "82:F311",
@@ -231,7 +231,7 @@
      "cell": "01731F"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -240,7 +240,7 @@
    "off": "0173AF",
    "len": 25,
    "jp": "だれかのスロットを{nl}１こにしちゃえ！{wait}それは…{end}",
-   "en": "",
+   "en": "Cut someone's slots{nl}down to 1 reel!{wait}And it's...{end}",
    "slots": [
     {
      "table": "82:F311",
@@ -248,7 +248,7 @@
      "cell": "017321"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -257,7 +257,7 @@
    "off": "0173C8",
    "len": 15,
    "jp": "ライバルといちをかえちゃえ！{end}",
-   "en": "",
+   "en": "Swap places with a rival!{end}",
    "slots": [
     {
      "table": "82:F311",
@@ -265,7 +265,7 @@
      "cell": "017323"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -274,7 +274,7 @@
    "off": "0173D7",
    "len": 20,
    "jp": "なんかさみしいな。{wait}みんな、おいでー！{end}",
-   "en": "",
+   "en": "It's kind of lonely here.{wait}Everybody, come on over!{end}",
    "slots": [
     {
      "table": "82:F311",
@@ -282,7 +282,7 @@
      "cell": "017325"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -291,7 +291,7 @@
    "off": "0173EB",
    "len": 20,
    "jp": "だれかが地獄おくりだ！{wait}それは…{end}",
-   "en": "",
+   "en": "Someone's off to Hell!{wait}And it's...{end}",
    "slots": [
     {
      "table": "82:F311",
@@ -299,7 +299,7 @@
      "cell": "017327"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,7 +308,7 @@
    "off": "0173FF",
    "len": 19,
    "jp": "{str_7028}は{nl}体力がすこしかいふくした！{end}",
-   "en": "",
+   "en": "{str_7028}{nl}recovered a little HP!{end}",
    "slots": [
     {
      "table": "82:F311",
@@ -316,7 +316,7 @@
      "cell": "017329"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -325,7 +325,7 @@
    "off": "017412",
    "len": 19,
    "jp": "{str_7028}は{nl}体力がすごくかいふくした！{end}",
-   "en": "",
+   "en": "{str_7028}{nl}recovered a lot of HP!{end}",
    "slots": [
     {
      "table": "82:F311",
@@ -333,7 +333,7 @@
      "cell": "01732B"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -342,7 +342,7 @@
    "off": "017425",
    "len": 12,
    "jp": "別に  していますね。{end}",
-   "en": "",
+   "en": "That's handled  separately, I see.{end}",
    "slots": [
     {
      "table": "82:F311",
@@ -350,7 +350,7 @@
      "cell": "01732D"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -359,7 +359,7 @@
    "off": "017431",
    "len": 12,
    "jp": "別に  していますね。{end}",
-   "en": "",
+   "en": "That's handled  separately, I see.{end}",
    "slots": [
     {
      "table": "82:F311",
@@ -367,7 +367,7 @@
      "cell": "01732F"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -376,7 +376,7 @@
    "off": "01743D",
    "len": 12,
    "jp": "別に  していますね。{end}",
-   "en": "",
+   "en": "That's handled  separately, I see.{end}",
    "slots": [
     {
      "table": "82:F311",
@@ -384,7 +384,7 @@
      "cell": "017331"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -393,7 +393,7 @@
    "off": "017449",
    "len": 13,
    "jp": "{str_7028}はきけんをまぬがれた！{end}",
-   "en": "",
+   "en": "{str_7028} escaped danger!{end}",
    "slots": [
     {
      "table": "82:F311",
@@ -401,7 +401,7 @@
      "cell": "017333"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -410,7 +410,7 @@
    "off": "017456",
    "len": 17,
    "jp": "{str_9E14}との{nl}ゆうじょうがふかまった！{end}",
-   "en": "",
+   "en": "Your bond with {str_9E14}{nl}grew stronger!{end}",
    "slots": [
     {
      "table": "82:F311",
@@ -418,7 +418,7 @@
      "cell": "017335"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -427,7 +427,7 @@
    "off": "017467",
    "len": 16,
    "jp": "{str_7028}と{str_9E14}は{nl}なかがわるくなった！{end}",
-   "en": "",
+   "en": "{str_7028}{nl}and {str_9E14}{nl}had a falling-out!{end}",
    "slots": [
     {
      "table": "82:F311",
@@ -435,7 +435,7 @@
      "cell": "017337"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -444,7 +444,7 @@
    "off": "017477",
    "len": 36,
    "jp": "{str_9E14}は{nl}{str_7028}のもとをさってしまった！{nl}でも、いまはこのアイテムはないんだ。{end}",
-   "en": "",
+   "en": "{str_9E14} left{nl}{str_7028} behind!{nl}But this item doesn't exist yet.{end}",
    "slots": [
     {
      "table": "82:F311",
@@ -452,7 +452,7 @@
      "cell": "017339"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -461,7 +461,7 @@
    "off": "01749B",
    "len": 35,
    "jp": "{str_7028}は、{str_9E14}のところにねがえった！{nl}でも、いまはこのアイテムはないんだ。{end}",
-   "en": "",
+   "en": "{str_7028} defected to{nl}{str_9E14}'s side!{nl}But this item doesn't exist yet.{end}",
    "slots": [
     {
      "table": "82:F311",
@@ -469,7 +469,7 @@
      "cell": "01733B"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -478,7 +478,7 @@
    "off": "0174BE",
    "len": 27,
    "jp": "だれかの攻撃を{nl}つかえなくしちゃえ！{wait}それは…{end}",
-   "en": "",
+   "en": "Stop someone from{nl}using their attack!{wait}And it's...{end}",
    "slots": [
     {
      "table": "82:F311",
@@ -486,7 +486,7 @@
      "cell": "01733D"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -512,7 +512,7 @@
    "off": "0174DA",
    "len": 17,
    "jp": "{str_7028}は、{str_9E14}に{nl}毒のこうげきをした！{end}",
-   "en": "",
+   "en": "{str_7028} hit{nl}{str_9E14}{nl}with a poison attack!{end}",
    "slots": [
     {
      "table": "82:F311",
@@ -520,7 +520,7 @@
      "cell": "017341"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -529,7 +529,7 @@
    "off": "0174EB",
    "len": 18,
    "jp": "{str_7028}は、{str_9E14}に{nl}眠りのこうげきをした！{end}",
-   "en": "",
+   "en": "{str_7028} hit{nl}{str_9E14}{nl}with a sleep attack!{end}",
    "slots": [
     {
      "table": "82:F311",
@@ -537,7 +537,7 @@
      "cell": "017343"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -546,7 +546,7 @@
    "off": "0174FD",
    "len": 20,
    "jp": "エンカウント妖怪が{nl}でなくなった！{end}",
-   "en": "",
+   "en": "Wild yokai{nl}stopped appearing!{end}",
    "slots": [
     {
      "table": "82:F311",
@@ -554,7 +554,7 @@
      "cell": "017345"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -563,7 +563,7 @@
    "off": "017511",
    "len": 45,
    "jp": "スロットのすうじが大きいほうが{nl}たくさん霊力をもらえるぞ！{nl}スロット・スタート！！{end}",
-   "en": "",
+   "en": "The bigger your slots number,{nl}the more Spirit Power you get!{nl}Slots, start!!{end}",
    "slots": [
     {
      "table": "82:F311",
@@ -571,7 +571,7 @@
      "cell": "017347"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -580,7 +580,7 @@
    "off": "01759C",
    "len": 36,
    "jp": "おまもりはそうびです。{nl}攻撃が２防御が２{nl}ＨＰが２あがります。{end}",
-   "en": "",
+   "en": "Charms are equipment.{nl}Attack +2, Defense +2,{nl}HP +2.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -588,7 +588,7 @@
      "cell": "01753E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -597,7 +597,7 @@
    "off": "0175C0",
    "len": 36,
    "jp": "おまもりはそうびです。{nl}攻撃が２防御が１{nl}ＨＰが４あがります。{end}",
-   "en": "",
+   "en": "Charms are equipment.{nl}Attack +2, Defense +1,{nl}HP +4.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -605,7 +605,7 @@
      "cell": "017540"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -614,7 +614,7 @@
    "off": "0175E4",
    "len": 36,
    "jp": "おまもりはそうびです。{nl}攻撃が５防御が１{nl}ＨＰが１あがります。{end}",
-   "en": "",
+   "en": "Charms are equipment.{nl}Attack +5, Defense +1,{nl}HP +1.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -622,7 +622,7 @@
      "cell": "017542"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -631,7 +631,7 @@
    "off": "017608",
    "len": 36,
    "jp": "おまもりはそうびです。{nl}攻撃が１防御が３{nl}ＨＰが３あがります。{end}",
-   "en": "",
+   "en": "Charms are equipment.{nl}Attack +1, Defense +3,{nl}HP +3.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -639,7 +639,7 @@
      "cell": "017544"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -648,7 +648,7 @@
    "off": "01762C",
    "len": 36,
    "jp": "おまもりはそうびです。{nl}攻撃が１防御が５{nl}ＨＰが１あがります。{end}",
-   "en": "",
+   "en": "Charms are equipment.{nl}Attack +1, Defense +5,{nl}HP +1.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -656,7 +656,7 @@
      "cell": "017546"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -665,7 +665,7 @@
    "off": "017650",
    "len": 36,
    "jp": "おまもりはそうびです。{nl}攻撃が３防御が１{nl}ＨＰが３あがります。{end}",
-   "en": "",
+   "en": "Charms are equipment.{nl}Attack +3, Defense +1,{nl}HP +3.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -673,7 +673,7 @@
      "cell": "017548"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -682,7 +682,7 @@
    "off": "017674",
    "len": 36,
    "jp": "おまもりはそうびです。{nl}攻撃が４防御が４{nl}ＨＰが４あがります。{end}",
-   "en": "",
+   "en": "Charms are equipment.{nl}Attack +4, Defense +4,{nl}HP +4.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -690,7 +690,7 @@
      "cell": "01754A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -699,7 +699,7 @@
    "off": "017698",
    "len": 36,
    "jp": "おまもりはそうびです。{nl}攻撃が６防御が２{nl}ＨＰが６あがります。{end}",
-   "en": "",
+   "en": "Charms are equipment.{nl}Attack +6, Defense +2,{nl}HP +6.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -707,7 +707,7 @@
      "cell": "01754C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -716,7 +716,7 @@
    "off": "0176BC",
    "len": 36,
    "jp": "おまもりはそうびです。{nl}攻撃が４防御が２{nl}ＨＰが８あがります。{end}",
-   "en": "",
+   "en": "Charms are equipment.{nl}Attack +4, Defense +2,{nl}HP +8.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -724,7 +724,7 @@
      "cell": "01754E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -733,7 +733,7 @@
    "off": "0176E0",
    "len": 36,
    "jp": "おまもりはそうびです。{nl}攻撃が２防御が６{nl}ＨＰが６あがります。{end}",
-   "en": "",
+   "en": "Charms are equipment.{nl}Attack +2, Defense +6,{nl}HP +6.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -741,7 +741,7 @@
      "cell": "017550"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -750,7 +750,7 @@
    "off": "017704",
    "len": 37,
    "jp": "おまもりはそうびです。{nl}攻撃が１０防御が２{nl}ＨＰが２あがります。{end}",
-   "en": "",
+   "en": "Charms are equipment.{nl}Attack +10, Defense +2,{nl}HP +2.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -758,7 +758,7 @@
      "cell": "017552"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -767,7 +767,7 @@
    "off": "017729",
    "len": 37,
    "jp": "おまもりはそうびです。{nl}攻撃が２防御が１０{nl}ＨＰが２あがります。{end}",
-   "en": "",
+   "en": "Charms are equipment.{nl}Attack +2, Defense +10,{nl}HP +2.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -775,7 +775,7 @@
      "cell": "017554"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -784,7 +784,7 @@
    "off": "01774E",
    "len": 36,
    "jp": "おまもりはそうびです。{nl}攻撃が７防御が７{nl}ＨＰが７あがります。{end}",
-   "en": "",
+   "en": "Charms are equipment.{nl}Attack +7, Defense +7,{nl}HP +7.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -792,7 +792,7 @@
      "cell": "017556"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -801,7 +801,7 @@
    "off": "017772",
    "len": 36,
    "jp": "おまもりはそうびです。{nl}攻撃が９防御が３{nl}ＨＰが９あがります。{end}",
-   "en": "",
+   "en": "Charms are equipment.{nl}Attack +9, Defense +3,{nl}HP +9.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -809,7 +809,7 @@
      "cell": "017558"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -818,7 +818,7 @@
    "off": "017796",
    "len": 36,
    "jp": "おまもりはそうびです。{nl}攻撃が３防御が９{nl}ＨＰが９あがります。{end}",
-   "en": "",
+   "en": "Charms are equipment.{nl}Attack +3, Defense +9,{nl}HP +9.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -826,7 +826,7 @@
      "cell": "01755A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -835,7 +835,7 @@
    "off": "0177BA",
    "len": 37,
    "jp": "おまもりはそうびです。{nl}攻撃が７防御が３{nl}ＨＰが１４あがります。{end}",
-   "en": "",
+   "en": "Charms are equipment.{nl}Attack +7, Defense +3,{nl}HP +14.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -843,7 +843,7 @@
      "cell": "01755C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -852,7 +852,7 @@
    "off": "0177DF",
    "len": 37,
    "jp": "おまもりはそうびです。{nl}攻撃が１５防御が３{nl}ＨＰが３あがります。{end}",
-   "en": "",
+   "en": "Charms are equipment.{nl}Attack +15, Defense +3,{nl}HP +3.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -860,7 +860,7 @@
      "cell": "01755E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -869,7 +869,7 @@
    "off": "017804",
    "len": 37,
    "jp": "おまもりはそうびです。{nl}攻撃が３防御が１５{nl}ＨＰが３あがります。{end}",
-   "en": "",
+   "en": "Charms are equipment.{nl}Attack +3, Defense +15,{nl}HP +3.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -877,7 +877,7 @@
      "cell": "017560"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -886,7 +886,7 @@
    "off": "017829",
    "len": 37,
    "jp": "おまもりはそうびです。{nl}攻撃が５防御が２５{nl}ＨＰが５あがります。{end}",
-   "en": "",
+   "en": "Charms are equipment.{nl}Attack +5, Defense +25,{nl}HP +5.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -894,7 +894,7 @@
      "cell": "017562"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -903,7 +903,7 @@
    "off": "01784E",
    "len": 37,
    "jp": "おまもりはそうびです。{nl}攻撃が２５防御が５{nl}ＨＰが５あがります。{end}",
-   "en": "",
+   "en": "Charms are equipment.{nl}Attack +25, Defense +5,{nl}HP +5.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -911,7 +911,7 @@
      "cell": "017564"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -920,7 +920,7 @@
    "off": "017873",
    "len": 39,
    "jp": "おまもりはそうびです。{nl}攻撃が１０防御が１０{nl}ＨＰが１０あがります。{end}",
-   "en": "",
+   "en": "Charms are equipment.{nl}Attack +10, Defense +10,{nl}HP +10.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -928,7 +928,7 @@
      "cell": "017566"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -937,7 +937,7 @@
    "off": "01789A",
    "len": 38,
    "jp": "おまもりはそうびです。{nl}攻撃が１１防御が５{nl}ＨＰが２１あがります。{end}",
-   "en": "",
+   "en": "Charms are equipment.{nl}Attack +11, Defense +5,{nl}HP +21.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -945,7 +945,7 @@
      "cell": "017568"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -954,7 +954,7 @@
    "off": "0178C0",
    "len": 38,
    "jp": "おまもりはそうびです。{nl}攻撃が１５防御が５{nl}ＨＰが１５あがります。{end}",
-   "en": "",
+   "en": "Charms are equipment.{nl}Attack +15, Defense +5,{nl}HP +15.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -962,7 +962,7 @@
      "cell": "01756A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -971,7 +971,7 @@
    "off": "0178E6",
    "len": 38,
    "jp": "おまもりはそうびです。{nl}攻撃が５防御が１５{nl}ＨＰが１５あがります。{end}",
-   "en": "",
+   "en": "Charms are equipment.{nl}Attack +5, Defense +15,{nl}HP +15.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -979,7 +979,7 @@
      "cell": "01756C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -988,7 +988,7 @@
    "off": "01790C",
    "len": 38,
    "jp": "おまもりはそうびです。{nl}攻撃が８防御が２４{nl}ＨＰが２４あがります。{end}",
-   "en": "",
+   "en": "Charms are equipment.{nl}Attack +8, Defense +24,{nl}HP +24.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -996,7 +996,7 @@
      "cell": "01756E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1005,7 +1005,7 @@
    "off": "017932",
    "len": 37,
    "jp": "おまもりはそうびです。{nl}攻撃が８防御が４０{nl}ＨＰが８あがります。{end}",
-   "en": "",
+   "en": "Charms are equipment.{nl}Attack +8, Defense +40,{nl}HP +8.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -1013,7 +1013,7 @@
      "cell": "017570"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1022,7 +1022,7 @@
    "off": "017957",
    "len": 37,
    "jp": "おまもりはそうびです。{nl}攻撃が４０防御が８{nl}ＨＰが８あがります。{end}",
-   "en": "",
+   "en": "Charms are equipment.{nl}Attack +40, Defense +8,{nl}HP +8.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -1030,7 +1030,7 @@
      "cell": "017572"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1039,7 +1039,7 @@
    "off": "01797C",
    "len": 38,
    "jp": "おまもりはそうびです。{nl}攻撃が１６防御が８{nl}ＨＰが３２あがります。{end}",
-   "en": "",
+   "en": "Charms are equipment.{nl}Attack +16, Defense +8,{nl}HP +32.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -1047,7 +1047,7 @@
      "cell": "017574"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1056,7 +1056,7 @@
    "off": "0179A2",
    "len": 38,
    "jp": "おまもりはそうびです。{nl}攻撃が２４防御が８{nl}ＨＰが２４あがります。{end}",
-   "en": "",
+   "en": "Charms are equipment.{nl}Attack +24, Defense +8,{nl}HP +24.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -1064,7 +1064,7 @@
      "cell": "017576"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1073,7 +1073,7 @@
    "off": "0179C8",
    "len": 39,
    "jp": "おまもりはそうびです。{nl}攻撃が１６防御が１６{nl}ＨＰが１６あがります。{end}",
-   "en": "",
+   "en": "Charms are equipment.{nl}Attack +16, Defense +16,{nl}HP +16.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -1081,7 +1081,7 @@
      "cell": "017578"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1090,7 +1090,7 @@
    "off": "0179EF",
    "len": 39,
    "jp": "おまもりはそうびです。{nl}攻撃が２２防御が２２{nl}ＨＰが２２あがります。{end}",
-   "en": "",
+   "en": "Charms are equipment.{nl}Attack +22, Defense +22,{nl}HP +22.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -1098,7 +1098,7 @@
      "cell": "01757A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1107,7 +1107,7 @@
    "off": "017A16",
    "len": 39,
    "jp": "おまもりはそうびです。{nl}攻撃が３３防御が１１{nl}ＨＰが３３あがります。{end}",
-   "en": "",
+   "en": "Charms are equipment.{nl}Attack +33, Defense +11,{nl}HP +33.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -1115,7 +1115,7 @@
      "cell": "01757C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1124,7 +1124,7 @@
    "off": "017A3D",
    "len": 39,
    "jp": "おまもりはそうびです。{nl}攻撃が２２防御が１１{nl}ＨＰが４４あがります。{end}",
-   "en": "",
+   "en": "Charms are equipment.{nl}Attack +22, Defense +11,{nl}HP +44.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -1132,7 +1132,7 @@
      "cell": "01757E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1141,7 +1141,7 @@
    "off": "017A64",
    "len": 39,
    "jp": "おまもりはそうびです。{nl}攻撃が１１防御が３３{nl}ＨＰが３３あがります。{end}",
-   "en": "",
+   "en": "Charms are equipment.{nl}Attack +11, Defense +33,{nl}HP +33.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -1149,7 +1149,7 @@
      "cell": "017580"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1158,7 +1158,7 @@
    "off": "017A8B",
    "len": 39,
    "jp": "おまもりはそうびです。{nl}攻撃が１１防御が５５{nl}ＨＰが１１あがります。{end}",
-   "en": "",
+   "en": "Charms are equipment.{nl}Attack +11, Defense +55,{nl}HP +11.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -1166,7 +1166,7 @@
      "cell": "017582"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1175,7 +1175,7 @@
    "off": "017AB2",
    "len": 39,
    "jp": "おまもりはそうびです。{nl}攻撃が５５防御が１１{nl}ＨＰが１１あがります。{end}",
-   "en": "",
+   "en": "Charms are equipment.{nl}Attack +55, Defense +11,{nl}HP +11.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -1183,7 +1183,7 @@
      "cell": "017584"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1192,7 +1192,7 @@
    "off": "017AD9",
    "len": 39,
    "jp": "おまもりはそうびです。{nl}攻撃が４２防御が１４{nl}ＨＰが４２あがります。{end}",
-   "en": "",
+   "en": "Charms are equipment.{nl}Attack +42, Defense +14,{nl}HP +42.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -1200,7 +1200,7 @@
      "cell": "017586"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1209,7 +1209,7 @@
    "off": "017B00",
    "len": 39,
    "jp": "おまもりはそうびです。{nl}攻撃が２９防御が１４{nl}ＨＰが５８あがります。{end}",
-   "en": "",
+   "en": "Charms are equipment.{nl}Attack +29, Defense +14,{nl}HP +58.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -1217,7 +1217,7 @@
      "cell": "017588"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1226,7 +1226,7 @@
    "off": "017B27",
    "len": 39,
    "jp": "おまもりはそうびです。{nl}攻撃が７０防御が１４{nl}ＨＰが１４あがります。{end}",
-   "en": "",
+   "en": "Charms are equipment.{nl}Attack +70, Defense +14,{nl}HP +14.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -1234,7 +1234,7 @@
      "cell": "01758A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1243,7 +1243,7 @@
    "off": "017B4E",
    "len": 39,
    "jp": "おまもりはそうびです。{nl}攻撃が２９防御が２９{nl}ＨＰが２９あがります。{end}",
-   "en": "",
+   "en": "Charms are equipment.{nl}Attack +29, Defense +29,{nl}HP +29.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -1251,7 +1251,7 @@
      "cell": "01758C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1260,7 +1260,7 @@
    "off": "017B75",
    "len": 39,
    "jp": "おまもりはそうびです。{nl}攻撃が１４防御が７０{nl}ＨＰが１４あがります。{end}",
-   "en": "",
+   "en": "Charms are equipment.{nl}Attack +14, Defense +70,{nl}HP +14.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -1268,7 +1268,7 @@
      "cell": "01758E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1277,7 +1277,7 @@
    "off": "017B9C",
    "len": 39,
    "jp": "おまもりはそうびです。{nl}攻撃が１４防御が４２{nl}ＨＰが４２あがります。{end}",
-   "en": "",
+   "en": "Charms are equipment.{nl}Attack +14, Defense +42,{nl}HP +42.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -1285,7 +1285,7 @@
      "cell": "017590"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1294,7 +1294,7 @@
    "off": "017BC3",
    "len": 39,
    "jp": "おまもりはそうびです。{nl}攻撃が７５防御が７５{nl}ＨＰが７５あがります。{end}",
-   "en": "",
+   "en": "Charms are equipment.{nl}Attack +75, Defense +75,{nl}HP +75.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -1302,7 +1302,7 @@
      "cell": "017592"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1311,7 +1311,7 @@
    "off": "017BEA",
    "len": 25,
    "jp": "おまもりはそうびです。{nl}攻撃が２あがります。{end}",
-   "en": "",
+   "en": "Charms are equipment.{nl}Attack +2.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -1319,7 +1319,7 @@
      "cell": "017594"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1328,7 +1328,7 @@
    "off": "017C03",
    "len": 23,
    "jp": "おまもりはそうびです。{nl}ＨＰが２あがります。{end}",
-   "en": "",
+   "en": "Charms are equipment.{nl}HP +2.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -1336,7 +1336,7 @@
      "cell": "017596"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1345,7 +1345,7 @@
    "off": "017C1A",
    "len": 12,
    "jp": "おまもりはそうびです。{end}",
-   "en": "",
+   "en": "Charms are equipment.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -1353,7 +1353,7 @@
      "cell": "017598"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1362,7 +1362,7 @@
    "off": "017C26",
    "len": 25,
    "jp": "おまもりはそうびです。{nl}防御が２あがります。{end}",
-   "en": "",
+   "en": "Charms are equipment.{nl}Defense +2.{end}",
    "slots": [
     {
      "table": "82:F53E",
@@ -1370,7 +1370,7 @@
      "cell": "01759A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   }
  ]

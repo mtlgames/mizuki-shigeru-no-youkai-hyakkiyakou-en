@@ -119,7 +119,7 @@ MAIN_TABLE = "82:A7AC"
 GENERATED = {0x74, 0x75, 0x76, *range(0x82, 0xCA)}
 _INFO = {}
 _VARS = None
-VAR_PX = {"P": 24, "Y": 88, "I": 96, "L": 54, "N": 36, "A": 180}  # tools/vars.tsv kinds; widest runtime value
+VAR_PX = {"P": 24, "Y": 88, "I": 96, "L": 54, "N": 36, "A": 180, "D": 12}  # tools/vars.tsv kinds; widest value
 VAR_DEFAULT = 96
 
 
@@ -241,7 +241,7 @@ def limit_label(entry):
 
 
 VAR_NAMES = {"P": "player name (4 letters)", "Y": "yokai name", "I": "item/charm name with icon", "L": "place name",
-             "N": "number", "A": "attack name"}
+             "N": "number", "A": "attack name", "D": "two-digit count"}
 
 
 def context(entry):

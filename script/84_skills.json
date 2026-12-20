@@ -600,7 +600,7 @@
    "off": "025884",
    "len": 7,
    "jp": "ゆめを食うぞ{end}",
-   "en": "Dream Eater!{end}",
+   "en": "I Eat Dreams!{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -906,7 +906,7 @@
    "off": "0258EE",
    "len": 8,
    "jp": "あたまわるぞ！{end}",
-   "en": "Skull Crack!{end}",
+   "en": "I'll Split Ya!{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -1042,7 +1042,7 @@
    "off": "02591E",
    "len": 8,
    "jp": "手をいただく{end}",
-   "en": "Take a Hand{end}",
+   "en": "A Hand, Please!{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -1263,7 +1263,7 @@
    "off": "025974",
    "len": 8,
    "jp": "やめてくれよぉ{end}",
-   "en": "Please Stop!{end}",
+   "en": "Pleeease Stop!{end}",
    "slots": [
     {
      "table": "84:D73A",

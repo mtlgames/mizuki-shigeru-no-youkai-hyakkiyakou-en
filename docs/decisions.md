@@ -17,3 +17,4 @@ Source of D1-D8: the owner's standing answers injected by the unattended harness
 | D7 | 2026-12-20 | Existing saves / savestates | user provides, none | None provided; build the debug tool as usual. |
 | D8 | 2026-12-20 | Review agent for independent reviews | this agent, other | `antigravity:gemini-4-neon-high` (replaced by D9). |
 | D9 | 2026-12-21 | Review agent for independent reviews | harness setting, D8 | Current harness specifies `codex` via `scripts/review_agent.py`. Follow any newer harness setting. |
+| D10 | 2026-12-21 | Three cells too narrow for the full term (reviewer flagged as D4 abbreviations) | widen in phase 7, abbreviate | Agent default under D4 "last resort": ship `2P/3P/4P` (82:012BBA, 24px cells), `Atk/Def` (82:012BE9, 112px row; the JP is 攻/防, one kanji each) and `Yokai` for 他の妖怪 (82:013413, 48px); phase 7 tries widening those cells first and restores the full text if it fits. |

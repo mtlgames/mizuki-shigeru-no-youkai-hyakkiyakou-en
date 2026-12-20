@@ -123,6 +123,16 @@ Widths: pixels in the phase-5 font (`python -X utf8 tools/batches.py fit "text" 
 | 結果発表 | final results | | | |
 | エンカウント妖怪 | wild yokai | | | |
 | 攻撃力 | Attack | | also 攻 in stat rows | |
+| 戦闘力 | battle power | | prose | |
+| 力くらべ | showdown | | "Have a showdown?" | |
+| あいさつ | Greet | | encounter menu | |
+| まわり | Look | | board menu | |
+| いどう / ひょうじ / じかん / そうさ | Move / Display / Time / Controls | | options menu | |
+| じょうれん / つづき / しょしんしゃ | Veteran / Continue / Beginner | | file menu | |
+| セーブしない | Don't Save | | | |
+| わかれる | Release | | menu; "part ways" in prose | |
+| 販売品目 | Items for Sale | | | |
+| 体力 | HP | | prose and labels | |
 | 防御力 | Defense | | | |
 | 地の妖怪 / 地妖怪 | Earth yokai | | type label: LV:0{nl}Earth | |
 | 水の妖怪 / 水妖怪 | Water yokai | | | |
@@ -343,7 +353,7 @@ Widths: pixels in the phase-5 font (`python -X utf8 tools/batches.py fit "text" 
 | くさったにおい | Rotten Stench | | | |
 | 百目とばし | Hyakume Volley | | | |
 | はさみ | Snip | | | |
-| ゆめを食うぞ | Dream Eater! | | | |
+| ゆめを食うぞ | I Eat Dreams! | | | |
 | ひき逃げ | Hit and Run | | | |
 | フウコン鏡 | Soul Mirror | | | |
 | ぬりこむ | Wall In | | | |
@@ -358,7 +368,7 @@ Widths: pixels in the phase-5 font (`python -X utf8 tools/batches.py fit "text" 
 | バリバリ食う | Crunch Munch | | | |
 | くちばし | Beak | | | |
 | ねむり砂 | Sleep Sand | | | |
-| あたまわるぞ！ | Skull Crack! | | | |
+| あたまわるぞ！ | I'll Split Ya! | | | |
 | いしなげ / 石なげ | Stone Toss | | | |
 | 石をなげる | Throw Stones | | | |
 | ひとりズモウ | Solo Sumo | | | |
@@ -366,7 +376,7 @@ Widths: pixels in the phase-5 font (`python -X utf8 tools/batches.py fit "text" 
 | むさぼる | Devour | | | |
 | かっぱらい | Snatch | | | |
 | ゼニなげ | Coin Toss | | | |
-| 手をいただく | Take a Hand | | | |
+| 手をいただく | A Hand, Please! | | | |
 | 砂かけ | Sand Toss | | | |
 | ツナミせんこく | Tsunami Warning | | | |
 | だきつく | Cling | | | |
@@ -379,7 +389,7 @@ Widths: pixels in the phase-5 font (`python -X utf8 tools/batches.py fit "text" 
 | オゴメわらい | Ogome Cackle | | | |
 | ゆかいなおどり | Merry Dance | | | |
 | あそんでくれよう | Play With Me! | | | |
-| やめてくれよぉ | Please Stop! | | | |
+| やめてくれよぉ | Pleeease Stop! | | | |
 | からみつく | Entangle | | | |
 | ねんえき | Slime | | | |
 | ふぶき | Blizzard | | | |

@@ -552,7 +552,7 @@
    "off": "012BBA",
    "len": 12,
    "jp": "２人{nl}３人{nl}４人{end}",
-   "en": "",
+   "en": "2P{nl}3P{nl}4P{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -560,7 +560,7 @@
      "cell": "0127AC"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -569,7 +569,7 @@
    "off": "012BC6",
    "len": 13,
    "jp": "なん人であそびますか？{end}",
-   "en": "",
+   "en": "How many players?{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -577,7 +577,7 @@
      "cell": "0127AE"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -603,7 +603,7 @@
    "off": "012BD5",
    "len": 5,
    "jp": "１人め{end}",
-   "en": "",
+   "en": "Player 1{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -611,7 +611,7 @@
      "cell": "0127B2"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -620,7 +620,7 @@
    "off": "012BDA",
    "len": 5,
    "jp": "２人め{end}",
-   "en": "",
+   "en": "Player 2{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -628,7 +628,7 @@
      "cell": "0127B4"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -637,7 +637,7 @@
    "off": "012BDF",
    "len": 5,
    "jp": "３人め{end}",
-   "en": "",
+   "en": "Player 3{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -645,7 +645,7 @@
      "cell": "0127B6"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -654,7 +654,7 @@
    "off": "012BE4",
    "len": 5,
    "jp": "４人め{end}",
-   "en": "",
+   "en": "Player 4{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -662,7 +662,7 @@
      "cell": "0127B8"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -671,7 +671,7 @@
    "off": "012BE9",
    "len": 8,
    "jp": "攻{str_9E14} 防{str_9E28}{end}",
-   "en": "",
+   "en": "Atk{str_9E14} Def{str_9E28}{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -679,7 +679,7 @@
      "cell": "0127BA"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -688,7 +688,7 @@
    "off": "012BF1",
    "len": 17,
    "jp": "プレイ日数をきめてください。{end}",
-   "en": "",
+   "en": "Choose how many days to play.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -696,7 +696,7 @@
      "cell": "0127BC"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -705,7 +705,7 @@
    "off": "012C02",
    "len": 19,
    "jp": "ファイル１{nl}ファイル２{nl}セーブしない{end}",
-   "en": "",
+   "en": "File 1{nl}File 2{nl}Don't Save{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -713,7 +713,7 @@
      "cell": "0127BE"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -722,7 +722,7 @@
    "off": "012C15",
    "len": 21,
    "jp": "いどう{nl}なかま{nl}おふだ{nl}まわり{nl}せってい{end}",
-   "en": "",
+   "en": "Move{nl}Allies{nl}Talismans{nl}Look{nl}Settings{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -730,7 +730,7 @@
      "cell": "0127C0"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -739,7 +739,7 @@
    "off": "012C2A",
    "len": 12,
    "jp": "つかう{nl}みる{nl}わかれる{end}",
-   "en": "",
+   "en": "Use{nl}View{nl}Release{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -747,7 +747,7 @@
      "cell": "0127C2"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -756,7 +756,7 @@
    "off": "012C36",
    "len": 8,
    "jp": "つかう{nl}すてる{end}",
-   "en": "",
+   "en": "Use{nl}Discard{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -764,7 +764,7 @@
      "cell": "0127C4"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -773,7 +773,7 @@
    "off": "012C3E",
    "len": 16,
    "jp": "「{str_9E28}」が{nl}すがたをけしました。{end}",
-   "en": "",
+   "en": "\"{str_9E28}\"{nl}vanished!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -781,7 +781,7 @@
      "cell": "0127C6"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -790,7 +790,7 @@
    "off": "012C4E",
    "len": 40,
    "jp": "<icon_BE>じごくのきっぷ{nl}<icon_BE>ななのおふだ{nl}<icon_BE>ようきのこな{nl}<icon_BE>みつめいし{nl}<icon_BE>ようきのつぶ{end}",
-   "en": "",
+   "en": "<icon_BE>Ticket to Hell{nl}<icon_BE>Talisman of 7{nl}<icon_BE>Aura Powder{nl}<icon_BE>Three-Eye Stone{nl}<icon_BE>Aura Grain{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -798,7 +798,7 @@
      "cell": "0127C8"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -807,7 +807,7 @@
    "off": "012C76",
    "len": 27,
    "jp": "このせっていでよろしいですか？{nl}  はい{nl}  いいえ{end}",
-   "en": "",
+   "en": "Are these settings okay?{nl}      Yes{nl}      No{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -815,7 +815,7 @@
      "cell": "0127CA"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -858,7 +858,7 @@
    "off": "012C95",
    "len": 15,
    "jp": "ＬＶ：{str_9E28}  協力：{str_9E14}回{end}",
-   "en": "",
+   "en": "LV:{str_9E28}  Assist{str_9E14}{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -866,7 +866,7 @@
      "cell": "0127D0"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -892,7 +892,7 @@
    "off": "012CA8",
    "len": 6,
    "jp": "ファイル１{end}",
-   "en": "",
+   "en": "File 1{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -900,7 +900,7 @@
      "cell": "0127D4"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -909,7 +909,7 @@
    "off": "012CAE",
    "len": 6,
    "jp": "ファイル２{end}",
-   "en": "",
+   "en": "File 2{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -917,7 +917,7 @@
      "cell": "0127D6"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -926,7 +926,7 @@
    "off": "012CB4",
    "len": 7,
    "jp": "セーブしない{end}",
-   "en": "",
+   "en": "Don't Save{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -934,7 +934,7 @@
      "cell": "0127D8"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -943,7 +943,7 @@
    "off": "012CBB",
    "len": 17,
    "jp": "いどう{nl}ひょうじ{nl}じかん{nl}そうさ{end}",
-   "en": "",
+   "en": "Move{nl}Display{nl}Time{nl}Controls{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -951,7 +951,7 @@
      "cell": "0127DA"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -960,7 +960,7 @@
    "off": "012CCC",
    "len": 8,
    "jp": "霊力ダウン{end}",
-   "en": "",
+   "en": "Spirit Power Down{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -968,7 +968,7 @@
      "cell": "0127DC"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -977,7 +977,7 @@
    "off": "012CD4",
    "len": 8,
    "jp": "霊力アップ{end}",
-   "en": "",
+   "en": "Spirit Power Up{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -985,7 +985,7 @@
      "cell": "0127DE"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -994,7 +994,7 @@
    "off": "012CDC",
    "len": 13,
    "jp": "妖怪があらわれた！！{end}",
-   "en": "",
+   "en": "A yokai appeared!!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1002,7 +1002,7 @@
      "cell": "0127E0"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1011,7 +1011,7 @@
    "off": "012CE9",
    "len": 7,
    "jp": "ワナだ！！！{end}",
-   "en": "",
+   "en": "A trap!!!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1019,7 +1019,7 @@
      "cell": "0127E2"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2405,7 +2405,7 @@
    "off": "012ECC",
    "len": 45,
    "jp": "！！！！！けいこく！！！！！{nl}マルチプレイヤー５に、マウスなどを{nl}つながないでください。{end}",
-   "en": "",
+   "en": "!!!!! WARNING !!!!!{nl}Do not connect a mouse or the like{nl}to the Multiplayer 5.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2413,7 +2413,7 @@
      "cell": "012886"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2422,7 +2422,7 @@
    "off": "012EF9",
    "len": 27,
    "jp": "   攻撃１{nl}   攻撃２{nl}   攻撃３{end}",
-   "en": "",
+   "en": "      Attack 1{nl}      Attack 2{nl}      Attack 3{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2430,7 +2430,7 @@
      "cell": "012888"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2456,7 +2456,7 @@
    "off": "012F1B",
    "len": 10,
    "jp": "にんげん{nl}おまかせ{end}",
-   "en": "",
+   "en": "Human{nl}CPU{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2464,7 +2464,7 @@
      "cell": "01288C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2473,7 +2473,7 @@
    "off": "012F25",
    "len": 23,
    "jp": "じょうれん{nl}つづき{nl}しょしんしゃ{nl}ハイスコア{end}",
-   "en": "",
+   "en": "Veteran{nl}Continue{nl}Beginner{nl}High Scores{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2481,7 +2481,7 @@
      "cell": "01288E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2490,7 +2490,7 @@
    "off": "012F3C",
    "len": 24,
    "jp": "ファイル１ {str8:00} {str8:01}{nl}ファイル２ {str8:02} {str8:03}{end}",
-   "en": "",
+   "en": "File 1 {str8:00} {str8:01}{nl}File 2 {str8:02} {str8:03}{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2498,7 +2498,7 @@
      "cell": "012890"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2507,7 +2507,7 @@
    "off": "012F54",
    "len": 15,
    "jp": "ファイルをえらんでください。{end}",
-   "en": "",
+   "en": "Choose a file.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2515,7 +2515,7 @@
      "cell": "012892"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2575,7 +2575,7 @@
    "off": "0130FB",
    "len": 14,
    "jp": "名前を入れてください{end}",
-   "en": "",
+   "en": "Enter a name.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2583,7 +2583,7 @@
      "cell": "01289A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2592,7 +2592,7 @@
    "off": "013109",
    "len": 8,
    "jp": "{str8:00}{nl}にんげん{end}",
-   "en": "",
+   "en": "{str8:00}{nl}Human{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2600,7 +2600,7 @@
      "cell": "01289C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2609,7 +2609,7 @@
    "off": "013111",
    "len": 8,
    "jp": "{str8:00}{nl}おまかせ{end}",
-   "en": "",
+   "en": "{str8:00}{nl}CPU{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2617,7 +2617,7 @@
      "cell": "01289E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2626,7 +2626,7 @@
    "off": "013119",
    "len": 8,
    "jp": "{str8:01}{nl}にんげん{end}",
-   "en": "",
+   "en": "{str8:01}{nl}Human{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2634,7 +2634,7 @@
      "cell": "0128A0"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2643,7 +2643,7 @@
    "off": "013121",
    "len": 8,
    "jp": "{str8:01}{nl}おまかせ{end}",
-   "en": "",
+   "en": "{str8:01}{nl}CPU{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2651,7 +2651,7 @@
      "cell": "0128A2"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2660,7 +2660,7 @@
    "off": "013129",
    "len": 8,
    "jp": "{str8:02}{nl}にんげん{end}",
-   "en": "",
+   "en": "{str8:02}{nl}Human{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2668,7 +2668,7 @@
      "cell": "0128A4"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2677,7 +2677,7 @@
    "off": "013131",
    "len": 8,
    "jp": "{str8:02}{nl}おまかせ{end}",
-   "en": "",
+   "en": "{str8:02}{nl}CPU{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2685,7 +2685,7 @@
      "cell": "0128A6"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2694,7 +2694,7 @@
    "off": "013139",
    "len": 8,
    "jp": "{str8:03}{nl}にんげん{end}",
-   "en": "",
+   "en": "{str8:03}{nl}Human{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2702,7 +2702,7 @@
      "cell": "0128A8"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2711,7 +2711,7 @@
    "off": "013141",
    "len": 8,
    "jp": "{str8:03}{nl}おまかせ{end}",
-   "en": "",
+   "en": "{str8:03}{nl}CPU{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2719,7 +2719,7 @@
      "cell": "0128AA"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2728,7 +2728,7 @@
    "off": "013149",
    "len": 12,
    "jp": "はやい{nl}ふつう{nl}おそい{end}",
-   "en": "",
+   "en": "Fast{nl}Normal{nl}Slow{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2736,7 +2736,7 @@
      "cell": "0128AC"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2745,7 +2745,7 @@
    "off": "013155",
    "len": 25,
    "jp": "ハイパーじょうたいだ！{nl}力がみなぎってくる！！{end}",
-   "en": "",
+   "en": "Hyper mode!{nl}Power is surging through you!!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2753,7 +2753,7 @@
      "cell": "0128AE"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3986,7 +3986,7 @@
    "off": "013405",
    "len": 14,
    "jp": "売るものがないみたいだぜ{end}",
-   "en": "",
+   "en": "Seems you got nothing to sell, pal!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3994,7 +3994,7 @@
      "cell": "012940"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4003,7 +4003,7 @@
    "off": "013413",
    "len": 12,
    "jp": "他の妖怪{nl}もどる{end}",
-   "en": "",
+   "en": "Yokai{nl}Back{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4011,7 +4011,7 @@
      "cell": "012942"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4020,7 +4020,7 @@
    "off": "01341F",
    "len": 11,
    "jp": "おふだ スロット！！{end}",
-   "en": "",
+   "en": "Talisman Slots!!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4028,7 +4028,7 @@
      "cell": "012944"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4037,7 +4037,7 @@
    "off": "01342A",
    "len": 25,
    "jp": "レベルアップするには霊力が{nl}{str_9E14}必要です。{end}",
-   "en": "",
+   "en": "To level up, you need{nl}{str_9E14} Spirit Power.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4045,7 +4045,7 @@
      "cell": "012946"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4054,7 +4054,7 @@
    "off": "013444",
    "len": 4,
    "jp": "もどる{end}",
-   "en": "",
+   "en": "Back{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4062,7 +4062,7 @@
      "cell": "012948"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4071,7 +4071,7 @@
    "off": "013448",
    "len": 11,
    "jp": "{str_7028}のじゅんばんです。{end}",
-   "en": "",
+   "en": "It's {str_7028}'s turn.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4079,7 +4079,7 @@
      "cell": "01294A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4088,7 +4088,7 @@
    "off": "013453",
    "len": 15,
    "jp": "コマンドを選んでください。{end}",
-   "en": "",
+   "en": "Choose a command.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4096,7 +4096,7 @@
      "cell": "01294C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4105,7 +4105,7 @@
    "off": "013462",
    "len": 32,
    "jp": "Ａボタンでスロットをまわし{nl}もう一どおして、とめてください。{end}",
-   "en": "",
+   "en": "Press A to spin the slots,{nl}then press it again to stop them.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4113,7 +4113,7 @@
      "cell": "01294E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4122,7 +4122,7 @@
    "off": "013482",
    "len": 18,
    "jp": "でた目の数、すすめてください。{end}",
-   "en": "",
+   "en": "Move ahead the number you rolled.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4130,7 +4130,7 @@
      "cell": "012950"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4139,7 +4139,7 @@
    "off": "013494",
    "len": 25,
    "jp": "ハイパーじょうたいだ！{nl}力がみなぎってくる！！{end}",
-   "en": "",
+   "en": "Hyper mode!{nl}Power is surging through you!!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4147,7 +4147,7 @@
      "cell": "012952"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4156,7 +4156,7 @@
    "off": "0134AD",
    "len": 30,
    "jp": "ハイパーじょうたいなので{nl}もういちどスロットをまわせます。{end}",
-   "en": "",
+   "en": "You're in Hyper mode,{nl}so you can spin the slots again.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4164,7 +4164,7 @@
      "cell": "012954"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4173,7 +4173,7 @@
    "off": "0134CB",
    "len": 12,
    "jp": "おふだをどうしますか？{end}",
-   "en": "",
+   "en": "What will you do with talismans?{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4181,7 +4181,7 @@
      "cell": "012956"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4190,7 +4190,7 @@
    "off": "0134D7",
    "len": 14,
    "jp": "どのおふだをつかいますか？{end}",
-   "en": "",
+   "en": "Which talisman will you use?{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4198,7 +4198,7 @@
      "cell": "012958"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4207,7 +4207,7 @@
    "off": "0134E5",
    "len": 13,
    "jp": "どのおふだをすてますか？{end}",
-   "en": "",
+   "en": "Which talisman will you discard?{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4215,7 +4215,7 @@
      "cell": "01295A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4224,7 +4224,7 @@
    "off": "0134F2",
    "len": 13,
    "jp": "仲間をどうしますか？{end}",
-   "en": "",
+   "en": "What will you do with allies?{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4232,7 +4232,7 @@
      "cell": "01295C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4241,7 +4241,7 @@
    "off": "0134FF",
    "len": 15,
    "jp": "どの仲間をつかいますか？{end}",
-   "en": "",
+   "en": "Which ally will you use?{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4249,7 +4249,7 @@
      "cell": "01295E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4258,7 +4258,7 @@
    "off": "01350E",
    "len": 15,
    "jp": "どの仲間とわかれますか？{end}",
-   "en": "",
+   "en": "Which ally will you part with?{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4266,7 +4266,7 @@
      "cell": "012960"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4275,7 +4275,7 @@
    "off": "01351D",
    "len": 23,
    "jp": "いまわかれると、{nl}{str_A36A}の{nl}霊力をくれます。{end}",
-   "en": "",
+   "en": "If you part ways now,{nl}you'll get {str_A36A}{nl}Spirit Power.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4283,7 +4283,7 @@
      "cell": "012962"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4292,7 +4292,7 @@
    "off": "013534",
    "len": 26,
    "jp": "「{str_9E28}」と別れますか？{nl}   わかれる{nl}   やめる{end}",
-   "en": "",
+   "en": "Release \"{str_9E28}\"?{nl}      Release{nl}      Cancel{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4300,7 +4300,7 @@
      "cell": "012964"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4309,7 +4309,7 @@
    "off": "01354E",
    "len": 17,
    "jp": "ほかの仲間ともわかれますか？{end}",
-   "en": "",
+   "en": "Part ways with other allies too?{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4317,7 +4317,7 @@
      "cell": "012966"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4326,7 +4326,7 @@
    "off": "01355F",
    "len": 42,
    "jp": "黄いろのＧＲＩＤです。{nl}おふだがもらえます。{nl}たまに霊力がへってしまいます。{end}",
-   "en": "",
+   "en": "A yellow space.{nl}You get a talisman.{nl}Sometimes you lose Spirit Power.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4334,7 +4334,7 @@
      "cell": "012968"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4343,7 +4343,7 @@
    "off": "013589",
    "len": 24,
    "jp": "赤のＧＲＩＤです。{nl}霊力がダウンします。{end}",
-   "en": "",
+   "en": "A red space.{nl}Your Spirit Power goes down.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4351,7 +4351,7 @@
      "cell": "01296A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4360,7 +4360,7 @@
    "off": "0135A1",
    "len": 39,
    "jp": "青のＧＲＩＤです。{nl}霊力がプラスされます。{nl}たまにおふだがもらえます。{end}",
-   "en": "",
+   "en": "A blue space.{nl}You gain Spirit Power.{nl}Sometimes you get a talisman.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4368,7 +4368,7 @@
      "cell": "01296C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4377,7 +4377,7 @@
    "off": "0135C8",
    "len": 46,
    "jp": "緑のＧＲＩＤです。{nl}いろいろな罠がしかけられていて{nl}地獄におとされてしまうことも…{end}",
-   "en": "",
+   "en": "A green space.{nl}All kinds of traps are set here.{nl}You might even fall into Hell...{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4385,7 +4385,7 @@
      "cell": "01296E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4394,7 +4394,7 @@
    "off": "0135F6",
    "len": 31,
    "jp": "「{str_9E28}」です。{wait}仲間にするには霊力が{nl}{str_A36A}ひつようです。{end}",
-   "en": "",
+   "en": "It's \"{str_9E28}\".{wait}To recruit it, you need{nl}{str_A36A} Spirit Power.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4402,7 +4402,7 @@
      "cell": "012970"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4411,7 +4411,7 @@
    "off": "013615",
    "len": 35,
    "jp": "「{str_9E28}」です。{wait}仲間にするには{nl}戦って勝たなければなりません。{end}",
-   "en": "",
+   "en": "It's \"{str_9E28}\".{wait}To recruit it, you must{nl}fight and win.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4419,7 +4419,7 @@
      "cell": "012972"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4428,7 +4428,7 @@
    "off": "013638",
    "len": 45,
    "jp": "こんかいのゴール妖怪{nl}「{str_9E28}」です。{wait}仲間にするには霊力が{nl}{str_A36A}がひつようです。{end}",
-   "en": "",
+   "en": "This round's goal yokai is{nl}\"{str_9E28}\".{wait}To recruit it, you need{nl}{str_A36A} Spirit Power.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4436,7 +4436,7 @@
      "cell": "012974"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4445,7 +4445,7 @@
    "off": "013665",
    "len": 48,
    "jp": "こんかいのゴール妖怪{nl}「{str_9E28}」です。{wait}仲間にするには{nl}戦って勝たなければなりません。{end}",
-   "en": "",
+   "en": "This round's goal yokai is{nl}\"{str_9E28}\".{wait}To recruit it, you must{nl}fight and win.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4453,7 +4453,7 @@
      "cell": "012976"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4462,7 +4462,7 @@
    "off": "013695",
    "len": 11,
    "jp": "ワープＧＲＩＤです。{end}",
-   "en": "",
+   "en": "A warp space.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4470,7 +4470,7 @@
      "cell": "012978"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4479,7 +4479,7 @@
    "off": "0136A0",
    "len": 19,
    "jp": "「{str_9E28}」{nl}{str_7028}の仲間の妖怪です。{end}",
-   "en": "",
+   "en": "\"{str_9E28}\"{nl}is {str_7028}'s ally yokai.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4487,7 +4487,7 @@
      "cell": "01297A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4496,7 +4496,7 @@
    "off": "0136B3",
    "len": 13,
    "jp": "「{str_9E28}」が{nl}あらわれたっ！{end}",
-   "en": "",
+   "en": "\"{str_9E28}\"{nl}appeared!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4504,7 +4504,7 @@
      "cell": "01297C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4513,7 +4513,7 @@
    "off": "0136C0",
    "len": 14,
    "jp": "「{str_9E28}」が{nl}なかまになった！{end}",
-   "en": "",
+   "en": "\"{str_9E28}\"{nl}joined your allies!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4521,7 +4521,7 @@
      "cell": "01297E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4530,7 +4530,7 @@
    "off": "0136CE",
    "len": 14,
    "jp": "「{str_9E28}」が{nl}なかまになった！{end}",
-   "en": "",
+   "en": "\"{str_9E28}\"{nl}joined your allies!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4538,7 +4538,7 @@
      "cell": "012980"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4547,7 +4547,7 @@
    "off": "0136DC",
    "len": 16,
    "jp": "{str_A36A}の{nl}霊力をはらいますか？{end}",
-   "en": "",
+   "en": "Pay {str_A36A}{nl}Spirit Power?{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4555,7 +4555,7 @@
      "cell": "012982"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4564,7 +4564,7 @@
    "off": "0136EC",
    "len": 51,
    "jp": "{str_9E14}の仲間だった{nl}「{str_9E28}」は、{nl}いなくなってしまった。{wait}まただれでも{nl}仲間にすることができます！{end}",
-   "en": "",
+   "en": "\"{str_9E28}\", who was{nl}{str_9E14}'s ally,{nl}has gone away.{wait}Now anyone can{nl}recruit it again!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4572,7 +4572,7 @@
      "cell": "012984"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4581,7 +4581,7 @@
    "off": "01371F",
    "len": 26,
    "jp": "戦闘にさんかする{nl}仲間をえらんでください。{end}",
-   "en": "",
+   "en": "Choose the ally{nl}who will join the battle.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4589,7 +4589,7 @@
      "cell": "012986"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4598,7 +4598,7 @@
    "off": "013739",
    "len": 12,
    "jp": "「{str_A36A}」があらわれた！！{end}",
-   "en": "",
+   "en": "\"{str_A36A}\" appeared!!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4606,7 +4606,7 @@
      "cell": "012988"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4615,7 +4615,7 @@
    "off": "013745",
    "len": 16,
    "jp": "「{str_7028}」の攻撃！{nl}「{str_A36A}！！」{end}",
-   "en": "",
+   "en": "\"{str_7028}\" attacks!{nl}\"{str_A36A}!\"{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4623,7 +4623,7 @@
      "cell": "01298A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4632,7 +4632,7 @@
    "off": "013755",
    "len": 46,
    "jp": "{str_9DEC}、{nl}{str_9E14}ポイントのダメージ{wait}{str_9E00}、{nl}{str_9E28}ポイントのダメージ{wait}この力くらべ、{nl}{str_7028}の勝ちです！{end}",
-   "en": "",
+   "en": "{str_9DEC} took{nl}{str_9E14} damage.{wait}{str_9E00} took{nl}{str_9E28} damage.{wait}This showdown goes to{nl}{str_7028}!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4640,7 +4640,7 @@
      "cell": "01298C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4649,7 +4649,7 @@
    "off": "013783",
    "len": 40,
    "jp": "まいど、いらっしゃい！{wait}どんなようじだい？{wait}  買う{nl}  売る{nl}  やめる{end}",
-   "en": "",
+   "en": "Welcome, welcome!{wait}What can I do for ya?{wait}      Buy{nl}      Sell{nl}      Leave{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4657,7 +4657,7 @@
      "cell": "01298E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": "overlaps 82:01378F, 82:013799"
   },
   {
@@ -4666,7 +4666,7 @@
    "off": "01378F",
    "len": 28,
    "jp": "どんなようじだい？{wait}  買う{nl}  売る{nl}  やめる{end}",
-   "en": "",
+   "en": "What can I do for ya?{wait}      Buy{nl}      Sell{nl}      Leave{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4674,7 +4674,7 @@
      "cell": "012990"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": "overlaps 82:013783, 82:013799"
   },
   {
@@ -4683,7 +4683,7 @@
    "off": "013799",
    "len": 18,
    "jp": "  買う{nl}  売る{nl}  やめる{end}",
-   "en": "",
+   "en": "      Buy{nl}      Sell{nl}      Leave{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4691,7 +4691,7 @@
      "cell": "012992"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": "overlaps 82:013783, 82:01378F"
   },
   {
@@ -4700,7 +4700,7 @@
    "off": "0137AB",
    "len": 15,
    "jp": "なにを買ってくれるんだい？{end}",
-   "en": "",
+   "en": "What'll it be?{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4708,7 +4708,7 @@
      "cell": "012994"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4717,7 +4717,7 @@
    "off": "0137BA",
    "len": 8,
    "jp": "まいどありっ！{end}",
-   "en": "",
+   "en": "Thanks a bunch!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4725,7 +4725,7 @@
      "cell": "012996"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4734,7 +4734,7 @@
    "off": "0137C2",
    "len": 12,
    "jp": "霊力がたりないぜ！{end}",
-   "en": "",
+   "en": "Not enough Spirit Power, pal!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4742,7 +4742,7 @@
      "cell": "012998"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4751,7 +4751,7 @@
    "off": "0137CE",
    "len": 29,
    "jp": "もちものがいっぱいみたいだ。{nl}うるか、すてるかしてくれ！{end}",
-   "en": "",
+   "en": "Looks like your hands are full.{nl}Sell something or toss it!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4759,7 +4759,7 @@
      "cell": "01299A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4768,7 +4768,7 @@
    "off": "0137EB",
    "len": 27,
    "jp": "まだなにか買ってくれるかい？{nl}  はい{nl}  いいえ{end}",
-   "en": "",
+   "en": "Buying anything else?{nl}      Yes{nl}      No{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4776,7 +4776,7 @@
      "cell": "01299C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": "overlaps 82:0137FB"
   },
   {
@@ -4785,7 +4785,7 @@
    "off": "0137FB",
    "len": 11,
    "jp": "  はい{nl}  いいえ{end}",
-   "en": "",
+   "en": "      Yes{nl}      No{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4793,7 +4793,7 @@
      "cell": "01299E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": "overlaps 82:0137EB"
   },
   {
@@ -4802,7 +4802,7 @@
    "off": "013806",
    "len": 15,
    "jp": "なにを売ってくれるんだい？{end}",
-   "en": "",
+   "en": "What're you selling me?{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4810,7 +4810,7 @@
      "cell": "0129A0"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4819,7 +4819,7 @@
    "off": "013815",
    "len": 27,
    "jp": "まだなにか売ってくれるかい？{nl}  はい{nl}  いいえ{end}",
-   "en": "",
+   "en": "Selling anything else?{nl}      Yes{nl}      No{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4827,7 +4827,7 @@
      "cell": "0129A2"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4836,7 +4836,7 @@
    "off": "013830",
    "len": 26,
    "jp": "まだようじはあるかい？{nl}  まだある{nl}  もうない{end}",
-   "en": "",
+   "en": "Anything else I can do for ya?{nl}      Yes{nl}      No, that's all{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4844,7 +4844,7 @@
      "cell": "0129A4"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": "overlaps 82:01383C"
   },
   {
@@ -4853,7 +4853,7 @@
    "off": "01383C",
    "len": 14,
    "jp": "  まだある{nl}  もうない{end}",
-   "en": "",
+   "en": "      Yes{nl}      No, that's all{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4861,7 +4861,7 @@
      "cell": "0129A6"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": "overlaps 82:013830"
   },
   {
@@ -4870,7 +4870,7 @@
    "off": "01384A",
    "len": 7,
    "jp": "またどうぞ。{end}",
-   "en": "",
+   "en": "Come again!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4878,7 +4878,7 @@
      "cell": "0129A8"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4887,7 +4887,7 @@
    "off": "013851",
    "len": 8,
    "jp": "毒ガスだ！！！{end}",
-   "en": "",
+   "en": "Poison gas!!!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4895,7 +4895,7 @@
      "cell": "0129AA"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4904,7 +4904,7 @@
    "off": "013859",
    "len": 24,
    "jp": "しかし{str_9DEC}の効果で{nl}毒におかされずにすんだ。{end}",
-   "en": "",
+   "en": "But thanks to {str_9DEC},{nl}you weren't poisoned.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4912,7 +4912,7 @@
      "cell": "0129AC"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4921,7 +4921,7 @@
    "off": "013871",
    "len": 28,
    "jp": "{str_A36A}が{nl}助けてくれたおかげで{nl}毒におかされずにすんだ。{end}",
-   "en": "",
+   "en": "{str_A36A}{nl}came to the rescue,{nl}so you weren't poisoned.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4929,7 +4929,7 @@
      "cell": "0129AE"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4938,7 +4938,7 @@
    "off": "01388D",
    "len": 29,
    "jp": "{str_7028}の{nl}体の毒がちゅうわされた！！{nl}ふつうにうごける！！{end}",
-   "en": "",
+   "en": "The poison in{nl}{str_7028}'s body was cured!!{nl}You can move normally!!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4946,7 +4946,7 @@
      "cell": "0129B0"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4955,7 +4955,7 @@
    "off": "0138AA",
    "len": 10,
    "jp": "ねむりガスだ！！！{end}",
-   "en": "",
+   "en": "Sleep gas!!!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4963,7 +4963,7 @@
      "cell": "0129B2"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4972,7 +4972,7 @@
    "off": "0138B4",
    "len": 18,
    "jp": "{str_9DEC}の効果で{nl}ねむらずにすんだ。{end}",
-   "en": "",
+   "en": "Thanks to {str_9DEC},{nl}you didn't fall asleep.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4980,7 +4980,7 @@
      "cell": "0129B4"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4989,7 +4989,7 @@
    "off": "0138C6",
    "len": 25,
    "jp": "{str_A36A}が{nl}助けてくれたおかげで{nl}ねむらずにすんだ。{end}",
-   "en": "",
+   "en": "{str_A36A}{nl}came to the rescue,{nl}so you didn't fall asleep.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4997,7 +4997,7 @@
      "cell": "0129B6"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5006,7 +5006,7 @@
    "off": "0138DF",
    "len": 15,
    "jp": "{str_7028}は{nl}ようやく目がさめた！{end}",
-   "en": "",
+   "en": "{str_7028}{nl}finally woke up!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5014,7 +5014,7 @@
      "cell": "0129B8"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5023,7 +5023,7 @@
    "off": "0138EE",
    "len": 14,
    "jp": "{str_7028}は{nl}オーバーロードだ！！{end}",
-   "en": "",
+   "en": "{str_7028}{nl}is in Overload!!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5031,7 +5031,7 @@
      "cell": "0129BA"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5040,7 +5040,7 @@
    "off": "0138FC",
    "len": 15,
    "jp": "{str_7028}は{nl}きぜつしてしまった！！{end}",
-   "en": "",
+   "en": "{str_7028}{nl}fainted!!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5048,7 +5048,7 @@
      "cell": "0129BC"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5057,7 +5057,7 @@
    "off": "01390B",
    "len": 25,
    "jp": "{str_9DEC}の{nl}効果でなんとか{nl}きぜつしないですんだ。{end}",
-   "en": "",
+   "en": "Thanks to{nl}{str_9DEC},{nl}you somehow didn't faint.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5065,7 +5065,7 @@
      "cell": "0129BE"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5074,7 +5074,7 @@
    "off": "013924",
    "len": 27,
    "jp": "{str_A36A}が{nl}助けてくれたおかげで{nl}きぜつしないですんだ。{end}",
-   "en": "",
+   "en": "{str_A36A}{nl}came to the rescue,{nl}so you didn't faint.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5082,7 +5082,7 @@
      "cell": "0129C0"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5091,7 +5091,7 @@
    "off": "01393F",
    "len": 14,
    "jp": "{str_7028}は、やっと気がついた！{end}",
-   "en": "",
+   "en": "{str_7028} finally came to!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5099,7 +5099,7 @@
      "cell": "0129C2"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5108,7 +5108,7 @@
    "off": "01394D",
    "len": 8,
    "jp": "おとしあなだ！{end}",
-   "en": "",
+   "en": "A pitfall!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5116,7 +5116,7 @@
      "cell": "0129C4"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5125,7 +5125,7 @@
    "off": "013955",
    "len": 21,
    "jp": "{str_9DEC}の{nl}効果でもとのばしょにもどった！{end}",
-   "en": "",
+   "en": "Thanks to {str_9DEC},{nl}you went back where you were!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5133,7 +5133,7 @@
      "cell": "0129C6"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5142,7 +5142,7 @@
    "off": "01396A",
    "len": 18,
    "jp": "{str_A36A}がもとのばしょにもどしてくれた！{end}",
-   "en": "",
+   "en": "{str_A36A}{nl}put you back where you were!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5150,7 +5150,7 @@
      "cell": "0129C8"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5159,7 +5159,7 @@
    "off": "01397C",
    "len": 21,
    "jp": "{str_7028}は{nl}地獄におとされてしまった！！！{end}",
-   "en": "",
+   "en": "{str_7028}{nl}got dropped into Hell!!!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5167,7 +5167,7 @@
      "cell": "0129CA"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5176,7 +5176,7 @@
    "off": "013991",
    "len": 10,
    "jp": "{str_9DEC}を{nl}みつけたっ！{end}",
-   "en": "",
+   "en": "You found{nl}{str_9DEC}!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5184,7 +5184,7 @@
      "cell": "0129CC"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5193,7 +5193,7 @@
    "off": "01399B",
    "len": 23,
    "jp": "もちものがいっぱいです！{nl}なにかすてますか？{end}",
-   "en": "",
+   "en": "Your hands are full!{nl}Discard something?{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5201,7 +5201,7 @@
      "cell": "0129CE"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5210,7 +5210,7 @@
    "off": "0139B2",
    "len": 10,
    "jp": "なにをすてますか？{end}",
-   "en": "",
+   "en": "What will you discard?{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5218,7 +5218,7 @@
      "cell": "0129D0"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5227,7 +5227,7 @@
    "off": "0139BC",
    "len": 12,
    "jp": "{str_7028}は{nl}{str_9DEC}をあきらめた。{end}",
-   "en": "",
+   "en": "{str_7028}{nl}gave up {str_9DEC}.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5235,7 +5235,7 @@
      "cell": "0129D2"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5244,7 +5244,7 @@
    "off": "0139C8",
    "len": 12,
    "jp": "{str_7028}は{nl}{str_9DEC}をてにいれた！{end}",
-   "en": "",
+   "en": "{str_7028}{nl}got {str_9DEC}!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5252,7 +5252,7 @@
      "cell": "0129D4"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5261,7 +5261,7 @@
    "off": "0139D4",
    "len": 13,
    "jp": "霊力が{nl}{str_A36A}ふえた！！{end}",
-   "en": "",
+   "en": "Spirit Power{nl}went up by {str_A36A}!!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5269,7 +5269,7 @@
      "cell": "0129D6"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5278,7 +5278,7 @@
    "off": "0139E1",
    "len": 13,
    "jp": "霊力が{nl}{str_A36A}へった！！{end}",
-   "en": "",
+   "en": "Spirit Power{nl}went down by {str_A36A}!!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5286,7 +5286,7 @@
      "cell": "0129D8"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5295,7 +5295,7 @@
    "off": "0139EE",
    "len": 17,
    "jp": "{str_7028}から霊力を{nl}{str_A36A}もらった！！{end}",
-   "en": "",
+   "en": "Got {str_A36A} Spirit Power{nl}from {str_7028}!!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5303,7 +5303,7 @@
      "cell": "0129DA"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5312,7 +5312,7 @@
    "off": "0139FF",
    "len": 21,
    "jp": "みんなから霊力を{nl}{str_A36A}づつもらった！！{end}",
-   "en": "",
+   "en": "Got {str_A36A} Spirit Power{nl}from each player!!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5320,7 +5320,7 @@
      "cell": "0129DC"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5329,7 +5329,7 @@
    "off": "013A14",
    "len": 16,
    "jp": "{str8:3A}霊力を{nl}{str_A36A}とられた！！{end}",
-   "en": "",
+   "en": "{str8:3A} had{nl}{str_A36A} Spirit Power taken!!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5337,7 +5337,7 @@
      "cell": "0129DE"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5346,7 +5346,7 @@
    "off": "013A24",
    "len": 19,
    "jp": "みんなに霊力を{nl}{str_A36A}づつとられた！{end}",
-   "en": "",
+   "en": "Each player took{nl}{str_A36A} Spirit Power from you!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5354,7 +5354,7 @@
      "cell": "0129E0"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5363,7 +5363,7 @@
    "off": "013A37",
    "len": 38,
    "jp": "{str_A36A}日目の中間発表です！{nl}仲間がいれば霊力がもらえます！{end}",
-   "en": "",
+   "en": "Day {str_A36A} interim results!{nl}Allies earn you Spirit Power!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5371,7 +5371,7 @@
      "cell": "0129E2"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5380,7 +5380,7 @@
    "off": "013A5D",
    "len": 51,
    "jp": "妖怪たちの協力回数と{nl}みんなのＨＰが回復しました！{nl}がんばって仲間をふやしてね！{end}",
-   "en": "",
+   "en": "The yokai's assists and everyone's{nl}HP have been restored!{nl}Keep it up and gather more allies!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5388,7 +5388,7 @@
      "cell": "0129E4"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5397,7 +5397,7 @@
    "off": "013A90",
    "len": 5,
    "jp": "閻魔{end}",
-   "en": "",
+   "en": "Enma{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5405,7 +5405,7 @@
      "cell": "0129E6"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5414,7 +5414,7 @@
    "off": "013A95",
    "len": 8,
    "jp": "閻魔{nl}  {end}",
-   "en": "",
+   "en": "Enma{nl}      {end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5422,7 +5422,7 @@
      "cell": "0129E8"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5431,7 +5431,7 @@
    "off": "013A9D",
    "len": 5,
    "jp": "閻魔{end}",
-   "en": "",
+   "en": "Enma{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5439,7 +5439,7 @@
      "cell": "0129EA"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5448,7 +5448,7 @@
    "off": "013AA2",
    "len": 22,
    "jp": "がんばって日本一を{nl}めざしましょう！{end}",
-   "en": "",
+   "en": "Do your best to become{nl}number one in Japan!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5456,7 +5456,7 @@
      "cell": "0129EC"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5465,7 +5465,7 @@
    "off": "013AB8",
    "len": 28,
    "jp": "いよいよ最終日です。{nl}みんながんばってください！{end}",
-   "en": "",
+   "en": "At last, it's the final day.{nl}Good luck, everyone!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5473,7 +5473,7 @@
      "cell": "0129EE"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5482,7 +5482,7 @@
    "off": "013AD4",
    "len": 14,
    "jp": "結果発表です！！！{end}",
-   "en": "",
+   "en": "The final results!!!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5490,7 +5490,7 @@
      "cell": "0129F0"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5499,7 +5499,7 @@
    "off": "013AE2",
    "len": 51,
    "jp": "火妖怪を１番多く仲間にしたのは{nl}{str_7028}です！{wait}ごほうびに霊力が{nl}{str_A36A}{nl}かさんされます！！！{end}",
-   "en": "",
+   "en": "The player with the most{nl}Fire yokai allies is{nl}{str_7028}!{wait}As a reward, they get{nl}{str_A36A}{nl}Spirit Power!!!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5507,7 +5507,7 @@
      "cell": "0129F2"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5516,7 +5516,7 @@
    "off": "013B15",
    "len": 51,
    "jp": "水妖怪を１番多く仲間にしたのは{nl}{str_7028}です！{wait}ごほうびに霊力が{nl}{str_A36A}{nl}かさんされます！！！{end}",
-   "en": "",
+   "en": "The player with the most{nl}Water yokai allies is{nl}{str_7028}!{wait}As a reward, they get{nl}{str_A36A}{nl}Spirit Power!!!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5524,7 +5524,7 @@
      "cell": "0129F4"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5533,7 +5533,7 @@
    "off": "013B48",
    "len": 51,
    "jp": "風妖怪を１番多く仲間にしたのは{nl}{str_7028}です！{wait}ごほうびに霊力が{nl}{str_A36A}{nl}かさんされます！！！{end}",
-   "en": "",
+   "en": "The player with the most{nl}Wind yokai allies is{nl}{str_7028}!{wait}As a reward, they get{nl}{str_A36A}{nl}Spirit Power!!!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5541,7 +5541,7 @@
      "cell": "0129F6"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5550,7 +5550,7 @@
    "off": "013B7B",
    "len": 51,
    "jp": "地妖怪を１番多く仲間にしたのは{nl}{str_7028}です！{wait}ごほうびに霊力が{nl}{str_A36A}{nl}かさんされます！！！{end}",
-   "en": "",
+   "en": "The player with the most{nl}Earth yokai allies is{nl}{str_7028}!{wait}As a reward, they get{nl}{str_A36A}{nl}Spirit Power!!!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5558,7 +5558,7 @@
      "cell": "0129F8"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5567,7 +5567,7 @@
    "off": "013BAE",
    "len": 39,
    "jp": "ターイムアップー！！{nl}さて、閻魔さまがおまちです！！{nl}まいりましょう！！{end}",
-   "en": "",
+   "en": "Time's up!!{nl}Now, Enma-sama awaits us!!{nl}Let's go!!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5575,7 +5575,7 @@
      "cell": "0129FA"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5584,7 +5584,7 @@
    "off": "013BD5",
    "len": 130,
    "jp": "いじょうです。{wait}閻魔：うむ。{wait}閻魔：うむ。そのつらがまえ。{nl}   よのそうぞういじょうに、{nl}   多くをまなんだようじゃ。{wait}閻魔：みなのがんばり{nl}   ほめてつかわすぞ。{wait}閻魔：しかし、{nl}   覇者となるのは{nl}   つねに１人なのだ！{end}",
-   "en": "",
+   "en": "That is all.{wait}Enma: Hmm.{wait}Enma: Hmm. Look at those faces.{nl}      You have learned far more{nl}      than I imagined.{wait}Enma: You all did well.{nl}      I commend you.{wait}Enma: However,{nl}      there can only ever{nl}      be one champion!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5592,7 +5592,7 @@
      "cell": "0129FC"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5601,7 +5601,7 @@
    "off": "013C57",
    "len": 71,
    "jp": "閻魔：妖怪のおさとなるべきは…{nl}   {str_7028}、そちじゃ！！！{wait}閻魔：今後も、みなにしたわれる{nl}   よい君主になるのじゃ！！{end}",
-   "en": "",
+   "en": "Enma: The one to rule all yokai is...{nl}      {str_7028}, you!!!{wait}Enma: From now on, be a good ruler{nl}      who is loved by all!!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5609,7 +5609,7 @@
      "cell": "0129FE"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5618,7 +5618,7 @@
    "off": "013C9E",
    "len": 10,
    "jp": "残りＨＰ {str_9E28}／{str_9E14}{end}",
-   "en": "",
+   "en": "HP left {str_9E28}/{str_9E14}{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5626,7 +5626,7 @@
      "cell": "012A00"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": "overlaps 82:013CA1"
   },
   {
@@ -5652,7 +5652,7 @@
    "off": "013CA8",
    "len": 6,
    "jp": "霊力{str_9E28}{end}",
-   "en": "",
+   "en": "Spirit Power {str_9E28}{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5660,7 +5660,7 @@
      "cell": "012A04"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5754,7 +5754,7 @@
    "off": "013CB8",
    "len": 16,
    "jp": "ドラムの目がさいだい７になる{end}",
-   "en": "",
+   "en": "Each reel can roll up to 7.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5762,7 +5762,7 @@
      "cell": "012A10"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5771,7 +5771,7 @@
    "off": "013CC8",
    "len": 36,
    "jp": "妖怪{nl}「{str_9E28}」です。{wait}仲間にするには霊力が{nl}{str_9E14}必要です。{end}",
-   "en": "",
+   "en": "It's the yokai{nl}\"{str_9E28}\".{wait}To recruit it, you need{nl}{str_9E14} Spirit Power.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5779,7 +5779,7 @@
      "cell": "012A12"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5788,7 +5788,7 @@
    "off": "013CEC",
    "len": 38,
    "jp": "妖怪{nl}「{str_9E28}」です。{wait}仲間にするにはおふだの{nl}「{str_9E14}」が必要です。{end}",
-   "en": "",
+   "en": "It's the yokai{nl}\"{str_9E28}\".{wait}To recruit it, you need{nl}the talisman \"{str_9E14}\".{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5796,7 +5796,7 @@
      "cell": "012A14"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5805,7 +5805,7 @@
    "off": "013D12",
    "len": 37,
    "jp": "妖怪{nl}「{str_9E28}」です。{wait}仲間にするには妖怪の{nl}{str_9E14}が必要です。{end}",
-   "en": "",
+   "en": "It's the yokai{nl}\"{str_9E28}\".{wait}To recruit it, you need{nl}the yokai {str_9E14}.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5813,7 +5813,7 @@
      "cell": "012A16"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5822,7 +5822,7 @@
    "off": "013D37",
    "len": 43,
    "jp": "妖怪{nl}「{str_9E28}」です。{wait}仲間にするには{nl}力くらべで{nl}勝たなければなりません。{end}",
-   "en": "",
+   "en": "It's the yokai{nl}\"{str_9E28}\".{wait}To recruit it, you{nl}must win{nl}a showdown.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5830,7 +5830,7 @@
      "cell": "012A18"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5839,7 +5839,7 @@
    "off": "013D62",
    "len": 23,
    "jp": "妖怪があらわれた！！{nl}さあ！どうする！？{end}",
-   "en": "",
+   "en": "A yokai appeared!!{nl}Now! What will you do!?{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5847,7 +5847,7 @@
      "cell": "012A1A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5856,7 +5856,7 @@
    "off": "013D79",
    "len": 18,
    "jp": "妖怪「{str_9E28}」が{nl}あらわれた！！！{end}",
-   "en": "",
+   "en": "The yokai \"{str_9E28}\"{nl}appeared!!!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5864,7 +5864,7 @@
      "cell": "012A1C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5873,7 +5873,7 @@
    "off": "013D8B",
    "len": 50,
    "jp": "こんかいのゴール妖怪{nl}「{str_9E28}」です。{wait}仲間にするには霊力が{nl}５０００００{nl}ひつようです。{end}",
-   "en": "",
+   "en": "This round's goal yokai is{nl}\"{str_9E28}\".{wait}To recruit it, you need{nl}500000{nl}Spirit Power.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5881,7 +5881,7 @@
      "cell": "012A1E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5890,7 +5890,7 @@
    "off": "013DBD",
    "len": 53,
    "jp": "こんかいのゴール妖怪{nl}「{str_9E28}」です。{wait}仲間にするにはおふだの{nl}「<icon_BE>２つめのいし」が{nl}ひつようです。{end}",
-   "en": "",
+   "en": "This round's goal yokai is{nl}\"{str_9E28}\".{wait}To recruit it, you need{nl}the talisman{nl}\"<icon_BE>Two-Eye Stone\".{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5898,7 +5898,7 @@
      "cell": "012A20"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5907,7 +5907,7 @@
    "off": "013DF2",
    "len": 51,
    "jp": "こんかいのゴール妖怪{nl}「{str_9E28}」です。{wait}仲間にするには{nl}力くらべで{nl}勝たなければなりません。{end}",
-   "en": "",
+   "en": "This round's goal yokai is{nl}\"{str_9E28}\".{wait}To recruit it, you{nl}must win{nl}a showdown.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5915,7 +5915,7 @@
      "cell": "012A22"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5924,7 +5924,7 @@
    "off": "013E25",
    "len": 28,
    "jp": "霊力を{nl}{str_9E14}くれれば{nl}仲間になるといっています。{end}",
-   "en": "",
+   "en": "It says it will join you{nl}if you give it{nl}{str_9E14} Spirit Power.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5932,7 +5932,7 @@
      "cell": "012A24"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5941,7 +5941,7 @@
    "off": "013E41",
    "len": 39,
    "jp": "ざんねんですが、{nl}あなたは妖怪がほしいだけの{nl}霊力をもっていません。{end}",
-   "en": "",
+   "en": "Sorry, but you don't have{nl}as much Spirit Power{nl}as the yokai wants.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5949,7 +5949,7 @@
      "cell": "012A26"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5958,7 +5958,7 @@
    "off": "013E68",
    "len": 12,
    "jp": "霊力をあげますか？{end}",
-   "en": "",
+   "en": "Give it Spirit Power?{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5966,7 +5966,7 @@
      "cell": "012A28"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5975,7 +5975,7 @@
    "off": "013E74",
    "len": 7,
    "jp": "はい{nl}いいえ{end}",
-   "en": "",
+   "en": "Yes{nl}No{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5983,7 +5983,7 @@
      "cell": "012A2A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5992,7 +5992,7 @@
    "off": "013E7B",
    "len": 41,
    "jp": "{str_9E14}で売っている{nl}「<icon_BE>ひかるまがたま」をくれれば{nl}仲間になるといっています。{end}",
-   "en": "",
+   "en": "It says it will join you if you{nl}give it the \"<icon_BE>Shiny Magatama\"{nl}sold in {str_9E14}.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6000,7 +6000,7 @@
      "cell": "012A2C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6009,7 +6009,7 @@
    "off": "013EA4",
    "len": 36,
    "jp": "ざんねんですが、{nl}あなたは妖怪がほしい{nl}アイテムをもっていません。{end}",
-   "en": "",
+   "en": "Sorry, but you don't have{nl}the item{nl}the yokai wants.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6017,7 +6017,7 @@
      "cell": "012A2E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6026,7 +6026,7 @@
    "off": "013EC8",
    "len": 12,
    "jp": "アイテムをあげますか？{end}",
-   "en": "",
+   "en": "Give it the item?{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6034,7 +6034,7 @@
      "cell": "012A30"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6043,7 +6043,7 @@
    "off": "013ED4",
    "len": 7,
    "jp": "はい{nl}いいえ{end}",
-   "en": "",
+   "en": "Yes{nl}No{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6051,7 +6051,7 @@
      "cell": "012A32"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6060,7 +6060,7 @@
    "off": "013EDB",
    "len": 32,
    "jp": "力くらべであなたが勝てれば{nl}仲間になるといっています。{end}",
-   "en": "",
+   "en": "It says it will join you{nl}if you beat it in a showdown.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6068,7 +6068,7 @@
      "cell": "012A34"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6077,7 +6077,7 @@
    "off": "013EFB",
    "len": 11,
    "jp": "力くらべしますか？{end}",
-   "en": "",
+   "en": "Have a showdown?{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6085,7 +6085,7 @@
      "cell": "012A36"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6094,7 +6094,7 @@
    "off": "013F06",
    "len": 7,
    "jp": "はい{nl}いいえ{end}",
-   "en": "",
+   "en": "Yes{nl}No{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6102,7 +6102,7 @@
      "cell": "012A38"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6111,7 +6111,7 @@
    "off": "013F0D",
    "len": 10,
    "jp": "スロット{nl}１つ進む{end}",
-   "en": "",
+   "en": "Slots{nl}Move 1{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6119,7 +6119,7 @@
      "cell": "012A3A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6128,7 +6128,7 @@
    "off": "013F17",
    "len": 8,
    "jp": "ライバルだ！！{end}",
-   "en": "",
+   "en": "A rival!!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6136,7 +6136,7 @@
      "cell": "012A3C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6145,7 +6145,7 @@
    "off": "013F1F",
    "len": 25,
    "jp": "どちらのライバルと{nl}力くらべしますか？{wait}{str_9DEC}{nl}{str_9E00}{end}",
-   "en": "",
+   "en": "Which rival will you{nl}have a showdown with?{wait}{str_9DEC}{nl}{str_9E00}{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6153,7 +6153,7 @@
      "cell": "012A3E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": "overlaps 82:013F34"
   },
   {
@@ -6179,7 +6179,7 @@
    "off": "013F38",
    "len": 57,
    "jp": "さいしょの目的は{str_9E28}の{nl}「{str_9E14}」を探しだして{nl}仲間にすることです。{wait}君主のざをめざして{nl}がんばりましょう！{end}",
-   "en": "",
+   "en": "Your first goal is to find{nl}\"{str_9E14}\" in {str_9E28}{nl}and recruit it.{wait}Aim for the ruler's throne{nl}and do your best!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6187,7 +6187,7 @@
      "cell": "012A42"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6196,7 +6196,7 @@
    "off": "013F71",
    "len": 70,
    "jp": "おめでとうございます。{nl}これで、君主のざへ{nl}いっぽちかづきました！{wait}さあ、つぎのゴール妖怪は{nl}「{str_9E14}」です！{nl}{str_9E28}にむかってください！{end}",
-   "en": "",
+   "en": "Congratulations!{nl}You're one step closer{nl}to the ruler's throne!{wait}Now, the next goal yokai{nl}is \"{str_9E14}\"!{nl}Head to {str_9E28}!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6204,7 +6204,7 @@
      "cell": "012A44"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6213,7 +6213,7 @@
    "off": "013FB7",
    "len": 63,
    "jp": "やったね！{nl}君主のざはけっていか！？{wait}はやるキモチは{nl}おさえておさえて。{wait}つぎは{str_9E28}の{nl}「{str_9E14}」を{nl}仲間にしてください！{end}",
-   "en": "",
+   "en": "You did it!{nl}Is the ruler's throne yours!?{wait}Easy now, keep that{nl}eagerness in check.{wait}Next, go to {str_9E28}{nl}and recruit{nl}\"{str_9E14}\"!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6221,7 +6221,7 @@
      "cell": "012A46"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6230,7 +6230,7 @@
    "off": "013FF6",
    "len": 72,
    "jp": "す、すごい！{nl}君のがんばりに、ほかの妖怪も{nl}とうしをもやしているぞ！{wait}さあ、{nl}うかうかしてないで{wait}{str_9E28}の{nl}「{str_9E14}」を{nl}仲間にしましょう！{end}",
-   "en": "",
+   "en": "W-wow!{nl}Your hard work has the other yokai{nl}all fired up too!{wait}Come on,{nl}don't just sit around!{wait}Go to {str_9E28}{nl}and recruit{nl}\"{str_9E14}\"!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6238,7 +6238,7 @@
      "cell": "012A48"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6247,7 +6247,7 @@
    "off": "01403E",
    "len": 85,
    "jp": "閻魔さまも、おどろいています！{nl}もっと、{nl}じかんがかかるとおもったのに…{wait}よし、こんどもたいへんな妖怪だ！{nl}「{str_9E14}」が{nl}{str_9E28}にかくれています！{nl}みつけられるかな？{end}",
-   "en": "",
+   "en": "Even Enma-sama is amazed!{nl}I thought it would{nl}take a lot longer...{wait}Okay, another tough yokai!{nl}\"{str_9E14}\" is hiding{nl}in {str_9E28}! Can you find it?{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6255,7 +6255,7 @@
      "cell": "012A4A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6264,7 +6264,7 @@
    "off": "014093",
    "len": 72,
    "jp": "やっと、みつけてくれましたね。{nl}かんたんだったのに…{nl}むずかしすぎた？{wait}じゃあこんどは、かんたんです。{nl}{str_9E28}の{nl}「{str_9E14}」です。{wait}すぐみつけてね！{end}",
-   "en": "",
+   "en": "You finally found it!{nl}It was an easy one...{nl}Was it too hard?{wait}Okay, this next one is easy.{nl}It's \"{str_9E14}\"{nl}in {str_9E28}.{wait}Find it quick!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6272,7 +6272,7 @@
      "cell": "012A4C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6281,7 +6281,7 @@
    "off": "0140DB",
    "len": 63,
    "jp": "ううん。がんばった君に{nl}２じゅうまるをあげよう。{nl}まるまる。{wait}こんどのゴール妖怪は、{nl}「{str_9E14}」{nl}{str_9E28}にいるって、きいてます{end}",
-   "en": "",
+   "en": "Mmm. You worked so hard,{nl}I'll give you two gold stars.{nl}Star, star!{wait}The next goal yokai is{nl}\"{str_9E14}\".{nl}I hear it's in {str_9E28}.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6289,7 +6289,7 @@
      "cell": "012A4E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6298,7 +6298,7 @@
    "off": "01411A",
    "len": 70,
    "jp": "やっぱり。{nl}君主になるなら、あなただって{nl}みんな、うわさしてます！{wait}つぎのゴール妖怪も{nl}あなたのものだ！ヒントは{nl}{str_9E28}の「{str_9E14}」です！{end}",
-   "en": "",
+   "en": "Just as I thought.{nl}Everyone says if anyone's{nl}going to be ruler, it's you!{wait}The next goal yokai{nl}is yours too! The hint is{nl}\"{str_9E14}\" in {str_9E28}!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6306,7 +6306,7 @@
      "cell": "012A50"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6315,7 +6315,7 @@
    "off": "014160",
    "len": 65,
    "jp": "あら。けっこうイガイ。{nl}そろそろじつりょくを、{nl}だしてきましたね！{wait}そのいきおいで、{nl}{str_9E28}の「{str_9E14}」も{nl}仲間にしてください！！！{end}",
-   "en": "",
+   "en": "Oh my, what a surprise.{nl}You're finally showing{nl}what you can do!{wait}Keep up that momentum{nl}and recruit \"{str_9E14}\"{nl}in {str_9E28} too!!!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6323,7 +6323,7 @@
      "cell": "012A52"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6332,7 +6332,7 @@
    "off": "0141A1",
    "len": 38,
    "jp": "妖怪のカオはこれ。{wait}ごほうびは、{nl}０００００００００の{nl}霊力です！{end}",
-   "en": "",
+   "en": "This is the yokai's face.{wait}The reward is{nl}000000000{nl}Spirit Power!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6340,7 +6340,7 @@
      "cell": "012A54"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6349,7 +6349,7 @@
    "off": "0141C7",
    "len": 11,
    "jp": "力くらべ{nl}あいさつ{end}",
-   "en": "",
+   "en": "Showdown{nl}Greet{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6357,7 +6357,7 @@
      "cell": "012A56"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6366,7 +6366,7 @@
    "off": "0141D2",
    "len": 10,
    "jp": "「せつげん」です。{end}",
-   "en": "",
+   "en": "It's the \"snowfield\".{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6374,7 +6374,7 @@
      "cell": "012A58"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6383,7 +6383,7 @@
    "off": "0141DC",
    "len": 10,
    "jp": "「そうげん」です。{end}",
-   "en": "",
+   "en": "It's the \"grassland\".{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6391,7 +6391,7 @@
      "cell": "012A5A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6400,7 +6400,7 @@
    "off": "0141E6",
    "len": 8,
    "jp": "「もり」です。{end}",
-   "en": "",
+   "en": "It's the \"forest\".{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6408,7 +6408,7 @@
      "cell": "012A5C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6417,7 +6417,7 @@
    "off": "0141EE",
    "len": 8,
    "jp": "「やま」です。{end}",
-   "en": "",
+   "en": "It's the \"mountains\".{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6425,7 +6425,7 @@
      "cell": "012A5E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6434,7 +6434,7 @@
    "off": "0141F6",
    "len": 10,
    "jp": "「ゆきやま」です。{end}",
-   "en": "",
+   "en": "It's the \"snowy mountains\".{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6442,7 +6442,7 @@
      "cell": "012A60"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6451,7 +6451,7 @@
    "off": "014200",
    "len": 9,
    "jp": "「じごく」です。{end}",
-   "en": "",
+   "en": "It's \"Hell\".{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6459,7 +6459,7 @@
      "cell": "012A62"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6468,7 +6468,7 @@
    "off": "014209",
    "len": 8,
    "jp": "「まち」です。{end}",
-   "en": "",
+   "en": "It's the \"town\".{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6476,7 +6476,7 @@
      "cell": "012A64"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6485,7 +6485,7 @@
    "off": "014211",
    "len": 8,
    "jp": "「むら」です。{end}",
-   "en": "",
+   "en": "It's the \"village\".{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6493,7 +6493,7 @@
      "cell": "012A66"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6502,7 +6502,7 @@
    "off": "014219",
    "len": 9,
    "jp": "「はまべ」です。{end}",
-   "en": "",
+   "en": "It's the \"beach\".{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6510,7 +6510,7 @@
      "cell": "012A68"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6519,7 +6519,7 @@
    "off": "014222",
    "len": 8,
    "jp": "「うみ」です。{end}",
-   "en": "",
+   "en": "It's the \"sea\".{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6527,7 +6527,7 @@
      "cell": "012A6A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6536,7 +6536,7 @@
    "off": "01422A",
    "len": 8,
    "jp": "「はし」です。{end}",
-   "en": "",
+   "en": "It's the \"bridge\".{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6544,7 +6544,7 @@
      "cell": "012A6C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6553,7 +6553,7 @@
    "off": "014232",
    "len": 8,
    "jp": "「はか」です。{end}",
-   "en": "",
+   "en": "It's the \"graveyard\".{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6561,7 +6561,7 @@
      "cell": "012A6E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6570,7 +6570,7 @@
    "off": "01423A",
    "len": 9,
    "jp": "「たんぼ」です。{end}",
-   "en": "",
+   "en": "It's the \"rice paddy\".{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6578,7 +6578,7 @@
      "cell": "012A70"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6587,7 +6587,7 @@
    "off": "014243",
    "len": 8,
    "jp": "「いけ」です。{end}",
-   "en": "",
+   "en": "It's the \"pond\".{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6595,7 +6595,7 @@
      "cell": "012A72"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6604,7 +6604,7 @@
    "off": "01424B",
    "len": 10,
    "jp": "「さきゅう」です。{end}",
-   "en": "",
+   "en": "It's the \"sand dunes\".{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6612,7 +6612,7 @@
      "cell": "012A74"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6621,7 +6621,7 @@
    "off": "014255",
    "len": 10,
    "jp": "仲間の数{sp4}{str_A36A}{end}",
-   "en": "",
+   "en": "Allies{sp4}{str_A36A}{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6629,7 +6629,7 @@
      "cell": "012A76"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6638,7 +6638,7 @@
    "off": "01425F",
    "len": 25,
    "jp": "レベル１{nl}レベル２{nl}レベル３{nl}レベル４{nl}レベル５{end}",
-   "en": "",
+   "en": "Level 1{nl}Level 2{nl}Level 3{nl}Level 4{nl}Level 5{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6646,7 +6646,7 @@
      "cell": "012A78"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6672,7 +6672,7 @@
    "off": "01427E",
    "len": 8,
    "jp": "協力{str_9E14}／{str_9E28}{end}",
-   "en": "",
+   "en": "Assist {str_9E14}/{str_9E28}{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6680,7 +6680,7 @@
      "cell": "012A7C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6689,7 +6689,7 @@
    "off": "014286",
    "len": 7,
    "jp": "管轄：{str_9E14}{end}",
-   "en": "",
+   "en": "Domain: {str_9E14}{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6697,7 +6697,7 @@
      "cell": "012A7E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6706,7 +6706,7 @@
    "off": "01428D",
    "len": 17,
    "jp": "攻撃力{str_9E14}  防御力{str_9E28}{end}",
-   "en": "",
+   "en": "Attack {str_9E14}  Defense {str_9E28}{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6714,7 +6714,7 @@
      "cell": "012A80"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6723,7 +6723,7 @@
    "off": "01429E",
    "len": 27,
    "jp": "霊力値{nl}{str_9E14}{nl}ＬＶ－ＵＰ必要霊力値{nl}{str_9E28}{end}",
-   "en": "",
+   "en": "Spirit Power{nl}{str_9E14}{nl}Spirit Power to Level Up{nl}{str_9E28}{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6731,7 +6731,7 @@
      "cell": "012A82"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6740,7 +6740,7 @@
    "off": "0142B9",
    "len": 11,
    "jp": "  販売品目{end}",
-   "en": "",
+   "en": "  Items for Sale{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6748,7 +6748,7 @@
      "cell": "012A84"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7250,7 +7250,7 @@
    "off": "01436E",
    "len": 7,
    "jp": "ゆめを食うぞ{end}",
-   "en": "Dream Eater!{end}",
+   "en": "I Eat Dreams!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7556,7 +7556,7 @@
    "off": "0143D8",
    "len": 8,
    "jp": "あたまわるぞ！{end}",
-   "en": "Skull Crack!{end}",
+   "en": "I'll Split Ya!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7692,7 +7692,7 @@
    "off": "014408",
    "len": 8,
    "jp": "手をいただく{end}",
-   "en": "Take a Hand{end}",
+   "en": "A Hand, Please!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7981,7 +7981,7 @@
    "off": "014475",
    "len": 11,
    "jp": "ドラムが３こにふえる{end}",
-   "en": "",
+   "en": "Your reels go up to 3!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7989,7 +7989,7 @@
      "cell": "012B16"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7998,7 +7998,7 @@
    "off": "014480",
    "len": 11,
    "jp": "ドラムが４こにふえる{end}",
-   "en": "",
+   "en": "Your reels go up to 4!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8006,7 +8006,7 @@
      "cell": "012B18"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8015,7 +8015,7 @@
    "off": "01448B",
    "len": 11,
    "jp": "ドラムが５こにふえる{end}",
-   "en": "",
+   "en": "Your reels go up to 5!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8023,7 +8023,7 @@
      "cell": "012B1A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8032,7 +8032,7 @@
    "off": "014496",
    "len": 18,
    "jp": "ドラムのすうじが{nl}さいだい５になる{end}",
-   "en": "",
+   "en": "Numbers on each reel{nl}go up to 5!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8040,7 +8040,7 @@
      "cell": "012B1C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8049,7 +8049,7 @@
    "off": "0144A8",
    "len": 18,
    "jp": "ドラムのすうじが{nl}さいだい６になる{end}",
-   "en": "",
+   "en": "Numbers on each reel{nl}go up to 6!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8057,7 +8057,7 @@
      "cell": "012B1E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8066,7 +8066,7 @@
    "off": "0144BA",
    "len": 18,
    "jp": "ドラムのすうじが{nl}さいだい７になる{end}",
-   "en": "",
+   "en": "Numbers on each reel{nl}go up to 7!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8074,7 +8074,7 @@
      "cell": "012B20"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8083,7 +8083,7 @@
    "off": "0144CC",
    "len": 17,
    "jp": "日本のどこかへワープするぞ！{end}",
-   "en": "",
+   "en": "Warps you somewhere in Japan!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8091,7 +8091,7 @@
      "cell": "012B22"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8100,7 +8100,7 @@
    "off": "0144DD",
    "len": 21,
    "jp": "だれかのスロットを{nl}１こにしてしまうぞ！{end}",
-   "en": "",
+   "en": "Cuts someone's slots{nl}down to 1 reel!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8108,7 +8108,7 @@
      "cell": "012B24"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8117,7 +8117,7 @@
    "off": "0144F2",
    "len": 21,
    "jp": "ほかのライバルと{nl}いちをこうかんするぞ！{end}",
-   "en": "",
+   "en": "Swaps places{nl}with another rival!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8125,7 +8125,7 @@
      "cell": "012B26"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8134,7 +8134,7 @@
    "off": "014507",
    "len": 24,
    "jp": "ほかのライバルを{nl}じぶんのところにあつめるぞ！{end}",
-   "en": "",
+   "en": "Pulls the other rivals{nl}over to where you are!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8142,7 +8142,7 @@
      "cell": "012B28"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8151,7 +8151,7 @@
    "off": "01451F",
    "len": 18,
    "jp": "ライバルを地獄おくりにするぞ！{end}",
-   "en": "",
+   "en": "Sends a rival to Hell!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8159,7 +8159,7 @@
      "cell": "012B2A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8168,7 +8168,7 @@
    "off": "014531",
    "len": 14,
    "jp": "体力がかいふくするぞ！{end}",
-   "en": "",
+   "en": "Restores your HP!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8176,7 +8176,7 @@
      "cell": "012B2C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8185,7 +8185,7 @@
    "off": "01453F",
    "len": 17,
    "jp": "体力がすごくかいふくするぞ！{end}",
-   "en": "",
+   "en": "Restores lots of HP!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8193,7 +8193,7 @@
      "cell": "012B2E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8202,7 +8202,7 @@
    "off": "014550",
    "len": 23,
    "jp": "これがあれば{nl}オーバーロードしなくてすむぞ！{end}",
-   "en": "",
+   "en": "With this,{nl}you won't Overload!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8210,7 +8210,7 @@
      "cell": "012B30"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8219,7 +8219,7 @@
    "off": "014567",
    "len": 22,
    "jp": "眠ってしまっても{nl}すぐに目がさめるぞ！！{end}",
-   "en": "",
+   "en": "Even if you fall asleep,{nl}you'll wake right up!!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8227,7 +8227,7 @@
      "cell": "012B32"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8236,7 +8236,7 @@
    "off": "01457D",
    "len": 12,
    "jp": "毒をなおしてくれるぞ！{end}",
-   "en": "",
+   "en": "Cures poison!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8244,7 +8244,7 @@
      "cell": "012B34"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8253,7 +8253,7 @@
    "off": "014589",
    "len": 22,
    "jp": "ステータスを{nl}ぜんぶかいふくしてくれるぞ！{end}",
-   "en": "",
+   "en": "Fully restores{nl}your status!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8261,7 +8261,7 @@
      "cell": "012B36"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8270,7 +8270,7 @@
    "off": "01459F",
    "len": 21,
    "jp": "じぶんの{nl}仲間をレベルアップするぞ！{end}",
-   "en": "",
+   "en": "Levels up{nl}one of your allies!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8278,7 +8278,7 @@
      "cell": "012B38"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8287,7 +8287,7 @@
    "off": "0145B4",
    "len": 28,
    "jp": "ライバルの仲間妖怪の{nl}レベルをさげてしまうぞ！{end}",
-   "en": "",
+   "en": "Lowers the level of{nl}a rival's ally yokai!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8295,7 +8295,7 @@
      "cell": "012B3A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8304,7 +8304,7 @@
    "off": "0145D0",
    "len": 36,
    "jp": "だれかの仲間妖怪をけす。{nl}でも、いまはこのアイテムはないんだ。{end}",
-   "en": "",
+   "en": "Makes someone's ally yokai vanish.{nl}But this item doesn't exist yet.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8312,7 +8312,7 @@
      "cell": "012B3C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8321,7 +8321,7 @@
    "off": "0145F4",
    "len": 39,
    "jp": "だれかの仲間妖怪をうらぎらせる{nl}でも、いまはこのアイテムはないんだ。{end}",
-   "en": "",
+   "en": "Makes someone's ally yokai{nl}betray them.{nl}But this item doesn't exist yet.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8329,7 +8329,7 @@
      "cell": "012B3E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8338,7 +8338,7 @@
    "off": "01461B",
    "len": 18,
    "jp": "ライバルの攻撃をじゃまするぞ！{end}",
-   "en": "",
+   "en": "Blocks a rival's attack!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8346,7 +8346,7 @@
      "cell": "012B40"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8355,7 +8355,7 @@
    "off": "01462D",
    "len": 40,
    "jp": "だれかの仲間妖怪の力をつかえる{nl}でも、いまはこのアイテムはないんだ。{end}",
-   "en": "",
+   "en": "Lets you use the power of{nl}someone's ally yokai.{nl}But this item doesn't exist yet.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8363,7 +8363,7 @@
      "cell": "012B42"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8372,7 +8372,7 @@
    "off": "014655",
    "len": 14,
    "jp": "ライバルに毒の攻撃だ！{end}",
-   "en": "",
+   "en": "A poison attack on a rival!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8380,7 +8380,7 @@
      "cell": "012B44"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8389,7 +8389,7 @@
    "off": "014663",
    "len": 16,
    "jp": "ライバルにねむりのダメージだ！{end}",
-   "en": "",
+   "en": "Sleep damage to a rival!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8397,7 +8397,7 @@
      "cell": "012B46"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8406,7 +8406,7 @@
    "off": "014673",
    "len": 27,
    "jp": "しばらくの間{nl}エンカウント妖怪をでなくするぞ！{end}",
-   "en": "",
+   "en": "Keeps wild yokai{nl}away for a while!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8414,7 +8414,7 @@
      "cell": "012B48"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8423,7 +8423,7 @@
    "off": "01468E",
    "len": 24,
    "jp": "霊力がふえるぞ！！{nl}ぜんぶそろうと・・・。{end}",
-   "en": "",
+   "en": "Raises your Spirit Power!!{nl}Collect them all and...{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8431,7 +8431,7 @@
      "cell": "012B4A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8440,7 +8440,7 @@
    "off": "0146A6",
    "len": 15,
    "jp": "いまつかうことはできません。{end}",
-   "en": "",
+   "en": "You can't use this now.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8448,7 +8448,7 @@
      "cell": "012B4C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8457,7 +8457,7 @@
    "off": "0146B5",
    "len": 46,
    "jp": "おまかせをやめるとき{wait}じゅんばんがはじまるときに{nl}ＡＢいがいのボタンを{nl}おしてつづけてね。{end}",
-   "en": "",
+   "en": "To stop CPU control...{wait}when a turn begins,{nl}keep holding any button{nl}other than A or B.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8465,7 +8465,7 @@
      "cell": "012B4E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8474,7 +8474,7 @@
    "off": "0146E3",
    "len": 29,
    "jp": "しんぴのふだの{nl}こうかがおわった！！{nl}さぁ！はんげきだ！{end}",
-   "en": "",
+   "en": "The Mystic Talisman's{nl}effect wore off!!{nl}Now! Strike back!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8482,7 +8482,7 @@
      "cell": "012B50"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8491,7 +8491,7 @@
    "off": "014700",
    "len": 23,
    "jp": "ありゃ。こんかいは、{nl}こうかがなかったようだ{end}",
-   "en": "",
+   "en": "Huh. Looks like it had{nl}no effect this time.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8499,7 +8499,7 @@
      "cell": "012B52"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8525,7 +8525,7 @@
    "off": "01471D",
    "len": 8,
    "jp": "たかく売れる{end}",
-   "en": "",
+   "en": "Sells for a high price{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8533,7 +8533,7 @@
      "cell": "012B56"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8542,7 +8542,7 @@
    "off": "014725",
    "len": 8,
    "jp": "たかく売れる{end}",
-   "en": "",
+   "en": "Sells for a high price{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8550,7 +8550,7 @@
      "cell": "012B58"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8559,7 +8559,7 @@
    "off": "01472D",
    "len": 8,
    "jp": "たかく売れる{end}",
-   "en": "",
+   "en": "Sells for a high price{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8567,7 +8567,7 @@
      "cell": "012B5A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8576,7 +8576,7 @@
    "off": "014735",
    "len": 8,
    "jp": "たかく売れる{end}",
-   "en": "",
+   "en": "Sells for a high price{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8584,7 +8584,7 @@
      "cell": "012B5C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8593,7 +8593,7 @@
    "off": "01473D",
    "len": 8,
    "jp": "たかく売れる{end}",
-   "en": "",
+   "en": "Sells for a high price{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8601,7 +8601,7 @@
      "cell": "012B5E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8644,7 +8644,7 @@
    "off": "014747",
    "len": 18,
    "jp": "仲間妖怪の体力かいふく{end}",
-   "en": "",
+   "en": "Restores an ally's HP{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8652,7 +8652,7 @@
      "cell": "012B64"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8661,7 +8661,7 @@
    "off": "014759",
    "len": 9,
    "jp": "だれかを攻撃{end}",
-   "en": "",
+   "en": "Attacks someone{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8669,7 +8669,7 @@
      "cell": "012B66"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8678,7 +8678,7 @@
    "off": "014762",
    "len": 11,
    "jp": "だれかに大ダメージ{end}",
-   "en": "",
+   "en": "Big damage to someone{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8686,7 +8686,7 @@
      "cell": "012B68"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8695,7 +8695,7 @@
    "off": "01476D",
    "len": 14,
    "jp": "みんなの体力が１になる{end}",
-   "en": "",
+   "en": "Sets everyone's HP to 1{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8703,7 +8703,7 @@
      "cell": "012B6A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8712,7 +8712,7 @@
    "off": "01477B",
    "len": 16,
    "jp": "だれかの戦闘力をげきげん{end}",
-   "en": "",
+   "en": "Slashes someone's battle power{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8720,7 +8720,7 @@
      "cell": "012B6C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8729,7 +8729,7 @@
    "off": "01478B",
    "len": 18,
    "jp": "とおくにいるものどうしを戦わせる{end}",
-   "en": "",
+   "en": "Makes faraway players fight{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8737,7 +8737,7 @@
      "cell": "012B6E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8746,7 +8746,7 @@
    "off": "01479D",
    "len": 16,
    "jp": "{str_7028}は{nl}毒のワナにはまった！！！{end}",
-   "en": "",
+   "en": "{str_7028} fell into{nl}a poison trap!!!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8754,7 +8754,7 @@
      "cell": "012B70"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8763,7 +8763,7 @@
    "off": "0147AD",
    "len": 18,
    "jp": "{str_7028}は{nl}ねむりのわなにはまった！！！{end}",
-   "en": "",
+   "en": "{str_7028} fell into{nl}a sleep trap!!!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8771,7 +8771,7 @@
      "cell": "012B72"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8780,7 +8780,7 @@
    "off": "0147BF",
    "len": 12,
    "jp": "{str_7028}は気ぜつしている。{end}",
-   "en": "",
+   "en": "{str_7028} has fainted.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8788,7 +8788,7 @@
      "cell": "012B74"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8797,7 +8797,7 @@
    "off": "0147CB",
    "len": 10,
    "jp": "{str_7028}はねむっている。{end}",
-   "en": "",
+   "en": "{str_7028} is asleep.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8805,7 +8805,7 @@
      "cell": "012B76"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8814,7 +8814,7 @@
    "off": "0147D5",
    "len": 23,
    "jp": "{str_7028}は毒の効果で{nl}はんぶんしかあるけない。{end}",
-   "en": "",
+   "en": "{str_7028} is poisoned{nl}and can only move half as far.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8822,7 +8822,7 @@
      "cell": "012B78"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8831,7 +8831,7 @@
    "off": "0147EC",
    "len": 16,
    "jp": "ラッキー！！{wait}{str_7028}はめがさめた。{end}",
-   "en": "",
+   "en": "Lucky!!{wait}{str_7028} woke up.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8839,7 +8839,7 @@
      "cell": "012B7A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8848,7 +8848,7 @@
    "off": "0147FC",
    "len": 17,
    "jp": "ラッキー！！{wait}{str_7028}は気がついた。{end}",
-   "en": "",
+   "en": "Lucky!!{wait}{str_7028} came to.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8856,7 +8856,7 @@
      "cell": "012B7C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8865,7 +8865,7 @@
    "off": "01480D",
    "len": 25,
    "jp": "ラッキー！！{wait}{str_7028}は{nl}体の毒がちゅうわされた！！{end}",
-   "en": "",
+   "en": "Lucky!!{wait}The poison in {str_7028}'s{nl}body was neutralized!!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8873,7 +8873,7 @@
      "cell": "012B7E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8916,7 +8916,7 @@
    "off": "01482D",
    "len": 28,
    "jp": "{str_9DEC}、{str_9E14}ポイント{nl}{str_9E00}、{str_9E28}ポイント{wait}この力くらべひきわけ{end}",
-   "en": "",
+   "en": "{str_9DEC}: {str_9E14} points{nl}{str_9E00}: {str_9E28} points{wait}This showdown is a draw!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8924,7 +8924,7 @@
      "cell": "012B84"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8933,7 +8933,7 @@
    "off": "014849",
    "len": 17,
    "jp": "お守り{nl}「{str_9E14}」を{nl}てにいれた！{end}",
-   "en": "",
+   "en": "You got the charm{nl}\"{str_9E14}\"!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8941,7 +8941,7 @@
      "cell": "012B86"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8950,7 +8950,7 @@
    "off": "01485A",
    "len": 30,
    "jp": "ＨＰ  {str_9E28}→{str_9DEC}{nl}攻撃力 {str_9E14}→{str_A36A}{nl}防御力 {str_9E00}→{str_7028}{end}",
-   "en": "",
+   "en": "HP      {str_9E28} -> {str_9DEC}{nl}Attack  {str_9E14} -> {str_A36A}{nl}Defense {str_9E00} -> {str_7028}{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8958,7 +8958,7 @@
      "cell": "012B88"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8967,7 +8967,7 @@
    "off": "014886",
    "len": 13,
    "jp": "かえる{nl}かえない{nl}ちがい{end}",
-   "en": "",
+   "en": "Can buy{nl}Can't buy{nl}Difference{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8975,7 +8975,7 @@
      "cell": "012B8A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8984,7 +8984,7 @@
    "off": "014893",
    "len": 14,
    "jp": "「{str_9DEC}」は{nl}{str_A36A}で{nl}ひきとるよ{end}",
-   "en": "",
+   "en": "I'll take{nl}\"{str_9DEC}\"{nl}off your hands for {str_A36A}!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -8992,7 +8992,7 @@
      "cell": "012B8C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -9001,7 +9001,7 @@
    "off": "0148A1",
    "len": 54,
    "jp": "ＨＰ  {str_9E28}→{str_9DEC}{nl}攻撃力 {str_9E14}→{str_A36A}{nl}防御力 {str_9E00}→{str_7028}{wait}お守りを買うかい？{nl}  かう{nl}  かわない{end}",
-   "en": "",
+   "en": "HP      {str_9E28} -> {str_9DEC}{nl}Attack  {str_9E14} -> {str_A36A}{nl}Defense {str_9E00} -> {str_7028}{wait}Gonna buy the charm?{nl}      Buy{nl}      Don't buy{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -9009,7 +9009,7 @@
      "cell": "012B8E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": "overlaps 82:0148BF"
   },
   {
@@ -9018,7 +9018,7 @@
    "off": "0148BF",
    "len": 24,
    "jp": "お守りを買うかい？{nl}  かう{nl}  かわない{end}",
-   "en": "",
+   "en": "Gonna buy the charm?{nl}      Buy{nl}      Don't buy{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -9026,7 +9026,7 @@
      "cell": "012B90"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": "overlaps 82:0148A1"
   },
   {
@@ -9035,7 +9035,7 @@
    "off": "0148DB",
    "len": 6,
    "jp": "ゴール {str_9DEC}{end}",
-   "en": "",
+   "en": "Goal: {str_9DEC}{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -9043,7 +9043,7 @@
      "cell": "012B92"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -9052,7 +9052,7 @@
    "off": "0148E1",
    "len": 60,
    "jp": "妖怪「{str_9E28}」を{nl}仲間にしました！{wait}ごほうびに{nl}{str_9E00}の{nl}霊力を閻魔さまがくれました。{wait}霊力のごうけい{nl}{str_9E14}{end}",
-   "en": "",
+   "en": "The yokai \"{str_9E28}\"{nl}became your ally!{wait}As a reward,{nl}Enma-sama gave you{nl}{str_9E00} Spirit Power.{wait}Total Spirit Power:{nl}{str_9E14}{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -9060,7 +9060,7 @@
      "cell": "012B94"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -9069,7 +9069,7 @@
    "off": "01491D",
    "len": 46,
    "jp": "やってきた妖怪は、{nl}「{str_9DEC}」でした。{wait}「{str_9DEC}」は{nl}{str_7028}の{nl}霊力をもらってかえっていった。{end}",
-   "en": "",
+   "en": "The yokai that came was{nl}\"{str_9DEC}\".{wait}\"{str_9DEC}\" took{nl}{str_7028} Spirit Power{nl}and went home.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -9077,7 +9077,7 @@
      "cell": "012B96"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -9086,7 +9086,7 @@
    "off": "01494B",
    "len": 6,
    "jp": "ライバルの{end}",
-   "en": "",
+   "en": "Rival's{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -9094,7 +9094,7 @@
      "cell": "012B98"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -9103,7 +9103,7 @@
    "off": "014954",
    "len": 19,
    "jp": "{str_9DEC}のばんです。{nl}{str_A36A}にむかって さい！{end}",
-   "en": "",
+   "en": "It's {str_9DEC}'s turn.{nl}Head for {str_A36A}!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -9111,7 +9111,7 @@
      "cell": "012B9A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -9120,7 +9120,7 @@
    "off": "014967",
    "len": 18,
    "jp": "「{str_A36A}」は{nl}{str_9DEC}のダメージをうけた！！{end}",
-   "en": "",
+   "en": "\"{str_A36A}\" took{nl}{str_9DEC} damage!!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -9128,7 +9128,7 @@
      "cell": "012B9C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -9137,7 +9137,7 @@
    "off": "014979",
    "len": 32,
    "jp": "しかし、{str_9DEC}は{nl}ハイパーじょうたいなので{nl}毒ガスをふきとばした！{end}",
-   "en": "",
+   "en": "But {str_9DEC} is{nl}in Hyper mode, so it{nl}blew the poison gas away!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -9145,7 +9145,7 @@
      "cell": "012B9E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -9154,7 +9154,7 @@
    "off": "014999",
    "len": 34,
    "jp": "しかし、{str_9DEC}は{nl}ハイパーじょうたいなので{nl}ねむりガスをふきとばした！{end}",
-   "en": "",
+   "en": "But {str_9DEC} is{nl}in Hyper mode, so it{nl}blew the sleep gas away!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -9162,7 +9162,7 @@
      "cell": "012BA0"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -9171,7 +9171,7 @@
    "off": "0149BB",
    "len": 21,
    "jp": "{str_9E14}は、{str_9E00}から{nl}{str_9DEC}の霊力を{nl}うばった！{end}",
-   "en": "",
+   "en": "{str_9E14} stole{nl}{str_9DEC} Spirit Power{nl}from {str_9E00}!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -9179,7 +9179,7 @@
      "cell": "012BA2"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -9188,7 +9188,7 @@
    "off": "0149D0",
    "len": 24,
    "jp": "地妖怪は{nl}だれも仲間にしていません！{end}",
-   "en": "",
+   "en": "Nobody has any{nl}Earth yokai allies!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -9196,7 +9196,7 @@
      "cell": "012BA4"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -9205,7 +9205,7 @@
    "off": "0149E8",
    "len": 24,
    "jp": "水妖怪は{nl}だれも仲間にしていません！{end}",
-   "en": "",
+   "en": "Nobody has any{nl}Water yokai allies!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -9213,7 +9213,7 @@
      "cell": "012BA6"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -9222,7 +9222,7 @@
    "off": "014A00",
    "len": 24,
    "jp": "風妖怪は{nl}だれも仲間にしていません！{end}",
-   "en": "",
+   "en": "Nobody has any{nl}Wind yokai allies!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -9230,7 +9230,7 @@
      "cell": "012BA8"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -9239,7 +9239,7 @@
    "off": "014A18",
    "len": 24,
    "jp": "火妖怪は{nl}だれも仲間にしていません！{end}",
-   "en": "",
+   "en": "Nobody has any{nl}Fire yokai allies!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -9247,7 +9247,7 @@
      "cell": "012BAA"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -9256,7 +9256,7 @@
    "off": "014A30",
    "len": 18,
    "jp": "{str_9E28}の霊力{nl}{str_9E14}{wait}{str_9E00}の霊力{nl}{str_9DEC}{end}",
-   "en": "",
+   "en": "{str_9E28}'s Spirit Power{nl}{str_9E14}{wait}{str_9E00}'s Spirit Power{nl}{str_9DEC}{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -9264,7 +9264,7 @@
      "cell": "012BAC"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -9273,7 +9273,7 @@
    "off": "014A42",
    "len": 127,
    "jp": "いじょうです。{wait}閻魔：うむ。{wait}閻魔：そのつらがまえ。{nl}   よのそうぞういじょうに、{nl}   多くをまなんだようじゃ。{wait}閻魔：みなのがんばり{nl}   ほめてつかわすぞ。{wait}閻魔：しかし、{nl}   覇者となるのは{nl}   つねに１人なのだ！{end}",
-   "en": "",
+   "en": "That's all!{wait}Enma: Hmm.{wait}Enma: Look at those faces.{nl}      You have learned far more{nl}      than I imagined.{wait}Enma: I commend you all{nl}      for your hard work.{wait}Enma: However, there{nl}      can only ever be{nl}      one champion!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -9281,7 +9281,7 @@
      "cell": "012BAE"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -9290,7 +9290,7 @@
    "off": "014AC1",
    "len": 59,
    "jp": "閻魔：おぉ、もどったな。{nl}   それではほうこくを{nl}   してくれ。{wait}はい。{nl}それでは結果発表です！！！{end}",
-   "en": "",
+   "en": "Enma: Ahh, you've returned.{nl}      Now then, give me{nl}      your report.{wait}Yes, sir!{nl}Now for the final results!!!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -9298,7 +9298,7 @@
      "cell": "012BB0"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -9307,7 +9307,7 @@
    "off": "014AFC",
    "len": 24,
    "jp": "妖怪「{str_9DEC}」は{nl}レベル{str_A36A}にレベルアップした！{end}",
-   "en": "",
+   "en": "The yokai \"{str_9DEC}\"{nl}rose to level {str_A36A}!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -9315,7 +9315,7 @@
      "cell": "012BB2"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -9324,7 +9324,7 @@
    "off": "014B14",
    "len": 60,
    "jp": "{str_9DEC}、{nl}{str_9E14}ポイントのダメージ{wait}{str_9E00}、{nl}{str_9E28}ポイントのダメージ・・・{wait}・・・ですが{nl}{str_A36A}はＨＰが０のため{nl}{str_7028}の勝ちになります。{end}",
-   "en": "",
+   "en": "{str_9DEC}:{nl}{str_9E14} points of damage{wait}{str_9E00}:{nl}{str_9E28} points of damage...{wait}...However,{nl}{str_A36A} has 0 HP,{nl}so {str_7028} wins.{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -9332,7 +9332,7 @@
      "cell": "012BB4"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -9341,7 +9341,7 @@
    "off": "014B50",
    "len": 19,
    "jp": "一つ目石のこうかがなくなった！{end}",
-   "en": "",
+   "en": "The One-Eye Stone's{nl}effect wore off!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -9349,7 +9349,7 @@
      "cell": "012BB6"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -9358,7 +9358,7 @@
    "off": "014B63",
    "len": 18,
    "jp": "かくれみのの{nl}こうかがなくなった！{end}",
-   "en": "",
+   "en": "The Hiding Cloak's{nl}effect wore off!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -9366,7 +9366,7 @@
      "cell": "012BB8"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
