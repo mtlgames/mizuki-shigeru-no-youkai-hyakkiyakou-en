@@ -1,11 +1,12 @@
-"""Phase 7 English build checks: romdiff + write log, hook safety, pointer integrity, assets, gfx bounds.
+"""Phase 7 English build checks: romdiff + write log, Asar spans, hook branch targets, reader audit,
+pointer exactness, leftover-Japanese scan, assets, gfx bounds, and negative regressions.
 
 Builds into a module-scoped temporary directory; never trusts build/*.sfc.
 """
-import re
 import struct
 import sys
 from pathlib import Path
+from tempfile import TemporaryDirectory
 
 import pytest
 
@@ -14,8 +15,10 @@ sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "tools"))
 
 import build as buildmod  # noqa: E402
+import extract  # noqa: E402
 import gfx  # noqa: E402
 import insert  # noqa: E402
+import jp_scan  # noqa: E402
 import latin  # noqa: E402
 import marker  # noqa: E402
 import nameplates  # noqa: E402
@@ -29,16 +32,26 @@ import dis65816  # noqa: E402
 
 # Assets intentionally replaced by tools/gfx.py (0ED/0EF share one block).
 REDRAWN_ASSETS = {0x0ED, 0x0EE, 0x0EF, 0x213, 0x220, *range(0x221, 0x22D), 0x237, 0x238, 0x23A, 0x24B}
-# Exact original code spans overwritten by tools/vwf.asm hooks (file offset, exclusive end).
-HOOK_SPANS = (
-    (0x009A96, 0x009A9C),  # 81:9A96 menu cursor ptr
-    (0x00E4C6, 0x00E4CC),  # 81:E4C6 status days left
-    (0x00E8FB, 0x00E901),  # 81:E8FB moves left
-    (0x01202F, 0x012036),  # 82:A02F buffered stamp
-    (0x0120F5, 0x0120FC),  # 82:A0F5 buffered advance
-    (0x0125C0, 0x0125C7),  # 82:A5C0 timed stamp
-    (0x012755, 0x01275C),  # 82:A755 timed advance
-    (0x02281F, 0x022825),  # 84:A81F confirm days
+# Exact original code spans overwritten by tools/vwf.asm hooks: (lo, hi, verified_entries).
+# Each entry is (file_offset, m8, x8) proving true instruction boundaries and register widths.
+HOOK_SPECS = (
+    (0x009A96, 0x009A9C, ((0x009A6B, False, False),)),             # 81:9A96 menu cursor ptr
+    (0x00E4C6, 0x00E4CC, ((0x00E481, False, False),)),             # 81:E4C6 status days left
+    (0x00E8FB, 0x00E901, ((0x00E8EE, False, False), (0x00E91D, False, False))),  # 81:E8FB moves left
+    (0x01202F, 0x012036, ((0x011DCA, False, False),)),             # 82:A02F buffered stamp
+    (0x0120F5, 0x0120FC, ((0x011DCA, False, False),)),             # 82:A0F5 buffered advance
+    (0x0125C0, 0x0125C7, ((0x012365, False, False),)),             # 82:A5C0 timed stamp
+    (0x012755, 0x01275C, ((0x012365, False, False),)),             # 82:A755 timed advance
+    (0x02281F, 0x022825, ((0x022623, False, False),)),             # 84:A81F confirm days
+)
+# Six computed ADC #$A7AC yokai name readers (routine start, bank imm offset, dest WRAM addr).
+YOKAI_NAME_READERS = (
+    (0x00E6E2, 0x00E6EF, 0x9E28),  # $81:E6E2 -> $7F:9E28
+    (0x00E708, 0x00E715, 0x9E14),  # $81:E708 -> $7F:9E14
+    (0x00E72E, 0x00E73B, 0xA36A),  # $81:E72E -> $7F:A36A
+    (0x00E754, 0x00E761, 0x9E00),  # $81:E754 -> $7F:9E00
+    (0x00E77A, 0x00E787, 0x9DEC),  # $81:E77A -> $7F:9DEC
+    (0x022E09, 0x022E16, 0x9E14),  # $84:AE09 -> $7F:9E14
 )
 
 
@@ -68,13 +81,196 @@ def built(tmp_path_factory):
         "orig": orig,
         "image": image,
         "stats": stats,
+        "out": out,
         "export": export,
         "slots": slots,
         "writes": writes,
     }
 
 
-def test_romdiff_writes_and_allowed_ranges(built):
+def _decode_inst(rom, pc, m8, x8):
+    op = rom[pc]
+    mn, mode = dis65816.OPS[op]
+    if mode in ("immM", "immX"):
+        wide = not (m8 if mode == "immM" else x8)
+        size = 3 if wide else 2
+    else:
+        size = dis65816.SIZE.get(mode, 2)
+    raw = rom[pc:pc + size]
+    val = int.from_bytes(raw[1:], "little") if size > 1 else 0
+    bbase = (pc // 0x8000) * 0x8000
+    cpu = 0x8000 | (pc & 0x7FFF)
+    tgt_off = None
+    if mode == "rel":
+        d = val - 256 if val > 127 else val
+        tgt_off = bbase + ((cpu + 2 + d) & 0x7FFF)
+    elif mode == "rell":
+        d = val - 65536 if val > 32767 else val
+        tgt_off = bbase + ((cpu + 3 + d) & 0x7FFF)
+    elif mn in ("JMP", "JSR") and mode == "abs" and val >= 0x8000:
+        tgt_off = bbase + (val & 0x7FFF)
+    elif mn in ("JML", "JSL") and mode == "long":
+        tb = (val >> 16) & 0xFF
+        ta = val & 0xFFFF
+        if tb >= 0x80 and ta >= 0x8000:
+            tgt_off = ((tb & 0x7F) * 0x8000) + (ta & 0x7FFF)
+    nm, nx = m8, x8
+    if mn == "REP":
+        nm, nx = m8 and not (val & 0x20), x8 and not (val & 0x10)
+    elif mn == "SEP":
+        nm, nx = m8 or bool(val & 0x20), x8 or bool(val & 0x10)
+    return size, mn, mode, tgt_off, nm, nx
+
+
+def find_swallowed_branch_targets(rom, hook_specs=HOOK_SPECS):
+    """Full-window (+-4 KB) 65816 branch-target verification with flow-established instruction boundaries.
+
+    Stage 1 runs recursive-descent flow disassembly from verified routine entry points plus all
+    JSL/JML call/jump targets from code banks $80-$8B into the window, tracking (m8, x8) across
+    REP/SEP and asserting every hook start is a true instruction boundary.
+    Stage 2 walks the entire [start_off, end_off) byte range with no instruction cap, syncing to
+    verified flow boundaries and asserting 100% byte coverage.
+    """
+    bad = []
+    # Collect all JSL/JML targets in banks $80-$8B once to seed flow analysis.
+    long_targets = {}
+    for i in range(0x060000 - 4):
+        if rom[i] in (0x22, 0x5C):
+            tb = rom[i + 3]
+            ta = rom[i + 1] | (rom[i + 2] << 8)
+            if 0x80 <= tb <= 0x8B and ta >= 0x8000:
+                t_off = ((tb & 0x7F) * 0x8000) + (ta & 0x7FFF)
+                long_targets.setdefault(tb, set()).add(t_off)
+
+    for lo, hi, verified_entries in hook_specs:
+        bank = 0x80 + (lo // 0x8000)
+        bbase = (lo // 0x8000) * 0x8000
+        start_off = max(bbase, lo - 0x1000)
+        end_off = min(bbase + 0x8000, hi + 0x1000)
+
+        # Stage 1: recursive-descent flow from verified entries + JSL/JML targets in window.
+        inst_map = {}
+        interior = set()
+        seen = set()
+        work = list(verified_entries)
+        for t_off in sorted(long_targets.get(bank, ())):
+            if start_off <= t_off < end_off:
+                work.append((t_off, False, False))
+
+        while work:
+            pc, m8, x8 = work.pop()
+            if not (start_off <= pc < end_off) or (pc, m8, x8) in seen:
+                continue
+            seen.add((pc, m8, x8))
+            size, mn, mode, tgt_off, nm, nx = _decode_inst(rom, pc, m8, x8)
+            if pc + size > len(rom):
+                continue
+            inst_map[pc] = (size, mn, mode, tgt_off)
+            for b in range(pc + 1, pc + size):
+                interior.add(b)
+            nxt = pc + size
+            if mode == "rel":
+                work.append((tgt_off, nm, nx))
+                if mn != "BRA":
+                    work.append((nxt, nm, nx))
+            elif mode == "rell":
+                work.append((tgt_off, nm, nx))
+            elif mn in ("JMP", "JSR") and mode == "abs" and tgt_off is not None:
+                work.append((tgt_off, nm, nx))
+                if mn == "JSR":
+                    work.append((nxt, nm, nx))
+            elif mn in ("RTS", "RTL", "RTI", "JML", "BRK", "COP", "STP") or mn == "JMP":
+                pass
+            else:
+                work.append((nxt, nm, nx))
+
+        assert lo in inst_map, f"hook start {lo:06X} not reached as verified instruction boundary"
+
+        # Stage 2: walk every byte of [start_off, end_off) with no instruction cap.
+        # Verified flow instructions advance by exact instruction size (skipping verified operand bytes);
+        # any unverified byte offset is inspected at every byte phase so phase desync cannot hide a branch.
+        cur = start_off
+        inspected_bytes = 0
+        while cur < end_off:
+            if cur in inst_map:
+                size, mn, mode, tgt_off = inst_map[cur]
+                if tgt_off is not None and lo < tgt_off < hi:
+                    bad.append(f"hook {lo:06X}-{hi:06X} swallowed target {tgt_off:06X} from flow {mn} @{cur:06X}")
+                inspected_bytes += min(size, end_off - cur)
+                cur += size
+                continue
+            if cur in interior:
+                inspected_bytes += 1
+                cur += 1
+                continue
+            size, mn, mode, tgt_off, _, _ = _decode_inst(rom, cur, False, False)
+            if tgt_off is not None and lo < tgt_off < hi:
+                bad.append(f"hook {lo:06X}-{hi:06X} swallowed target {tgt_off:06X} from sweep {mn} @{cur:06X}")
+            inspected_bytes += 1
+            cur += 1
+
+        assert cur >= end_off and inspected_bytes == end_off - start_off, (
+            f"hook {lo:06X}-{hi:06X} incomplete window coverage: {inspected_bytes}/{end_off - start_off}"
+        )
+    return bad
+
+
+def verify_built_pointers(orig, image):
+    """Independent exact-byte verification of every pointer slot (960 primary + 519 mirrored $B0:A7AC)."""
+    expected_tables = insert.independent_table_counts()
+    assert len(expected_tables) == 16 and sum(expected_tables.values()) == 960
+
+    readers, r_errs = jp_scan.check_readers(orig, image)
+    assert r_errs == [], "\n".join(r_errs)
+
+    slots, s_errs = jp_scan.extract_built_slots(orig, image, readers)
+    assert s_errs == [], "\n".join(s_errs)
+
+    # Exact byte match against translated, generated, verbatim, fixed, and inline defaults.
+    _, reach_errs = jp_scan.check_reached_strings(orig, image, slots)
+    assert reach_errs == [], "\n".join(reach_errs[:20])
+
+    # Verify per-table counts, copy bounds, element byte 3, and variable code counts match original.
+    entries_by_id = {e["id"]: e for e in marker.script()}
+    seen_tables = {}
+
+    def var_codes(bs):
+        out = []
+        k = 0
+        while k < len(bs):
+            b = bs[k]
+            if b == 0xF1:
+                k += 2
+                continue
+            if b == 0xF8:
+                out.append((0xF8, bs[k + 1]))
+                k += 2
+                continue
+            if b in (0xF3, 0xF4, 0xF5, 0xF6, 0xF7, 0xF9):
+                out.append((b,))
+            k += 1
+        return sorted(out)
+
+    for cell, target, table, i, bank, eid, group, kind in slots:
+        if kind == "primary":
+            seen_tables[table] = seen_tables.get(table, 0) + 1
+        entry = entries_by_id[eid]
+        off = int(entry["off"], 16)
+        raw = jp_scan.read_terminated_string(image, target)
+        is_main = table in ("82:A7AC", "B0:A7AC")
+        if (is_main and i in marker.BUFFER) or entry["jp"] == "{end}" or group == "grid":
+            continue
+        if group in insert.COPY_LIMITS:
+            assert len(raw) <= insert.COPY_LIMITS[group], f"{eid} ({group}): {len(raw)}B > {insert.COPY_LIMITS[group]}"
+        if group == "element":
+            assert raw[3] == 0xC0, f"{eid} element byte 3 != 0xC0"
+        orig_raw = orig[off:off + entry["len"]]
+        assert var_codes(raw) == var_codes(orig_raw), f"{eid} variable codes mismatch"
+
+    assert seen_tables == expected_tables
+
+
+def test_romdiff_writes_allowed_ranges_and_full_asar_spans(built):
     writes = romdiff.load_writes(str(built["writes"]))
     # 1. Every byte change matches the write log (no overlaps, exact orig bytes, no overwritten writes, no unlogged diffs)
     errs, ok = romdiff.check(built["orig"], built["image"], [], writes)
@@ -84,104 +280,47 @@ def test_romdiff_writes_and_allowed_ranges(built):
     allowed = load_allowed_ranges()
     errs2, _ = romdiff.check(built["orig"], built["image"], allowed, [])
     assert errs2 == [], "\n".join(errs2[:20])
+    # 3. Asar log records COMPLETE spans from 00-filled and FF-filled assemblies (including FF bytes like 0x1E810D)
+    want_spans = insert.vwf_written_spans(len(built["image"]))
+    logged_asm = [(off, new) for off, _, new, by in writes if by.startswith("asm:vwf@")]
+    assert logged_asm == want_spans
+    total_asm_bytes = sum(len(data) for _, data in logged_asm)
+    assert total_asm_bytes >= 371
+    # Specifically verify the suffix terminator at 0x1E810D is covered by a logged asm span.
+    assert any(off <= 0x1E810D < off + len(data) and data[0x1E810D - off] == 0xFF for off, data in logged_asm)
 
 
 def test_hooks_do_not_swallow_branch_targets(built):
-    """Disassemble +-4 KB around each hook span on the original ROM; no branch/call may land strictly inside."""
-    orig = built["orig"]
-    branch_re = re.compile(
-        r"\b(BRA|BRL|BCC|BCS|BEQ|BNE|BMI|BPL|BVC|BVS|JMP|JSR|JML|JSL)\s+\$([0-9A-Fa-f]{4,6})\b"
-    )
-    bad = []
-    for lo, hi in HOOK_SPANS:
-        bank = 0x80 + (lo // 0x8000)
-        bank_base = (lo // 0x8000) * 0x8000
-        start_off = max(bank_base, lo - 0x1000)
-        end_off = min(bank_base + 0x8000, hi + 0x1000)
-        start_cpu = (bank << 16) | (0x8000 + (start_off & 0x7FFF))
-        # Walk up to 3000 instructions covering the +-4 KB window
-        for line in dis65816.disasm(orig, start_cpu, 3000, "lorom", m8=False, x8=False):
-            parts = line.split()
-            if len(parts) < 2:
-                continue
-            cur_off = int(parts[1], 16)
-            if cur_off >= end_off:
-                break
-            m = branch_re.search(line)
-            if not m:
-                continue
-            op, tgt_s = m.group(1), m.group(2)
-            tgt = int(tgt_s, 16)
-            if len(tgt_s) == 4:
-                if tgt < 0x8000:
-                    continue
-                tgt_off = bank_base + (tgt & 0x7FFF)
-            else:
-                tgt_bank = (tgt >> 16) & 0x7F
-                tgt_off = tgt_bank * 0x8000 + (tgt & 0x7FFF)
-            if lo < tgt_off < hi:
-                bad.append(f"hook {lo:06X}-{hi:06X} swallowed target {tgt_off:06X} from {line.strip()}")
+    bad = find_swallowed_branch_targets(built["orig"])
     assert bad == [], "\n".join(bad)
 
 
-def test_every_pointer_slot_and_control_codes(built):
-    """Every written pointer lands inside its bank, decodes cleanly, respects copy bounds, and preserves control codes."""
-    image = built["image"]
-    orig = built["orig"]
-    en_codes = set(latin.CODES.values()) | set(range(0x80, 0x90)) | {0xBE, 0xBF, *range(0xF3, 0x100)}
-    for entry in marker.script():
-        off = int(entry["off"], 16)
-        if entry.get("status") == "fixed":
-            raw = image[off:off + 4]
-            assert raw == latin.encode(entry["en"]).ljust(4, b"\x00")
-        for slot in entry["slots"]:
-            table, i = slot["table"], slot["index"]
-            main = table == "82:A7AC"
-            orig_cell = int(slot["cell"], 16)
-            cell = 0x188000 + (orig_cell & 0x7FFF) if (table.startswith("81:") or table in ("84:8E80", "84:8EBC")) else orig_cell
-            ptr, = struct.unpack_from("<H", image, cell)
-            assert 0x8000 <= ptr < (0x10000 if main else 0xF9AF)
-            pos = (0x178000 if main else 0x180000) + ptr
-            # Walk bytes respecting 2-byte F8 nn (and F1 xx in verbatim BUFFER entries)
-            k = pos
-            while image[k] != 0xFF:
-                k += 2 if image[k] in (0xF1, 0xF8) else 1
-            raw = image[pos:k + 1]
-            if (main and i in marker.BUFFER) or entry["jp"] == "{end}":
-                assert raw == orig[off:off + entry["len"]]
-                continue
-            group = marker.group_for(table, i)
-            if group == "grid":
-                assert len(raw) > 20
-                continue
-            j = 0
-            while j < len(raw):
-                b = raw[j]
-                assert b in en_codes, f"{entry['id']} has unexpected byte {b:#x} in {raw.hex()}"
-                j += 2 if b == 0xF8 else 1
-            if group in insert.COPY_LIMITS:
-                assert len(raw) <= insert.COPY_LIMITS[group]
-            if group == "element":
-                assert raw[3] == 0xC0
-            # Verify control codes F3-F9 (variable substitutions) match original byte stream counts
-            def var_codes(bs):
-                out = []
-                k = 0
-                while k < len(bs):
-                    b = bs[k]
-                    if b == 0xF1:
-                        k += 2
-                        continue
-                    if b == 0xF8:
-                        out.append((0xF8, bs[k + 1]))
-                        k += 2
-                        continue
-                    if b in (0xF3, 0xF4, 0xF5, 0xF6, 0xF7, 0xF9):
-                        out.append((b,))
-                    k += 1
-                return sorted(out)
-            orig_raw = orig[off:off + entry["len"]]
-            assert var_codes(raw) == var_codes(orig_raw), f"{entry['id']} variable codes mismatch"
+def test_branch_target_checker_catches_far_end_jump(built):
+    # Negative regression 1: JMP at the far end of the $82:A755 window (0x013759, >647B past the old 3000-inst cap)
+    # targeting hook interior 0x012757 ($82:A757).
+    tampered = bytearray(built["orig"])
+    tampered[0x013759:0x01375C] = bytes((0x4C, 0x57, 0xA7))  # JMP $A757
+    hits = find_swallowed_branch_targets(bytes(tampered), (HOOK_SPECS[6],))
+    assert any("012757" in h and "013759" in h for h in hits), f"missed far-end jump: {hits}"
+
+    # Negative regression 2: relative branch from inside verified $82:A0F5 routine targeting hook interior 0x0120F6.
+    tampered2 = bytearray(built["orig"])
+    # $82:A0E5 is `LDY #$0000` (3 bytes); replace with `BRA $A0F6` (80 0F, +0x0F from A0E7 -> A0F6).
+    tampered2[0x0120E5:0x0120E7] = bytes((0x80, 0x0F))
+    hits2 = find_swallowed_branch_targets(bytes(tampered2), (HOOK_SPECS[4],))
+    assert any("0120F6" in h and "0120E5" in h for h in hits2), f"missed routine interior branch: {hits2}"
+
+
+def test_every_pointer_slot_exact_bytes_and_swapped_regression(built):
+    verify_built_pointers(built["orig"], built["image"])
+
+    # Negative regression: swapping built pointers for slots 024 and 025 must FAIL.
+    tampered = bytearray(built["image"])
+    c24 = 0x0127AC + 2 * 0x024
+    c25 = 0x0127AC + 2 * 0x025
+    tampered[c24:c24 + 2], tampered[c25:c25 + 2] = tampered[c25:c25 + 2], tampered[c24:c24 + 2]
+    with pytest.raises(AssertionError):
+        verify_built_pointers(built["orig"], bytes(tampered))
 
 
 def test_recompressed_assets_decode_and_only_intended_leaves_changed(built):
@@ -200,15 +339,88 @@ def test_recompressed_assets_decode_and_only_intended_leaves_changed(built):
     assert changed_indices == REDRAWN_ASSETS
 
 
-def test_relocated_table_bank_immediates_complete(built):
-    """Every code reference to a relocated text table bank immediate in $80-$85 is rewritten."""
-    patched = {off for _, _, offs in insert.BANK_PATCHES for off in offs}
-    assert len(patched) == 23
-    # Confirm none of the 22 bank immediates still holds the old bank in the built ROM
-    for old, new, offs in insert.BANK_PATCHES:
-        for off in offs:
-            assert built["orig"][off] == old
-            assert built["image"][off] == new
+def test_all_readers_and_six_yokai_name_readers(built):
+    """Independent reader scan + simulate all 6 ADC #$A7AC yokai readers across all 72 yokai
+    on BOTH the English build and the marker build."""
+    orig = built["orig"]
+    en_img = built["image"]
+    readers, errs = jp_scan.check_readers(orig, en_img)
+    assert errs == [], "\n".join(errs)
+    assert len(readers) == 29
+
+    # Build marker ROM in memory to verify the same 6 readers work on marker builds too.
+    with TemporaryDirectory() as td:
+        mk_img = bytes(marker.insert(orig, Path(td) / "mk.tsv"))
+
+    entries_by_slot = {
+        slot["index"]: entry
+        for entry in marker.script()
+        for slot in entry["slots"]
+        if slot["table"] == "82:A7AC"
+    }
+
+    for label, rom_img, check_exact in (("en", en_img, True), ("marker", mk_img, False)):
+        for routine_off, bank_imm_off, want_wram in YOKAI_NAME_READERS:
+            # Verify machine code structure of each reader directly from the built ROM.
+            assert rom_img[routine_off:routine_off + 4] == b"\x5a\x18\x69\x24", f"{label} reader {routine_off:06X}"
+            add_base, = struct.unpack_from("<H", rom_img, routine_off + 8)
+            assert add_base == 0xA7AC
+            bank = rom_img[bank_imm_off]
+            assert bank == 0xB0, f"{label} reader {routine_off:06X} bank is ${bank:02X}, want $B0"
+            copy_len, = struct.unpack_from("<H", rom_img, routine_off + 32)
+            assert copy_len == 0x14
+            dest_wram, = struct.unpack_from("<H", rom_img, routine_off + 27)
+            assert dest_wram == want_wram
+
+            # Simulate the exact 20-byte copy for all 72 yokai (indices 0..71 -> slots 024..06B).
+            for yid in range(72):
+                slot_idx = yid + 0x24
+                tbl_cpu = add_base + 2 * slot_idx
+                tbl_off = extract.bank_file(bank, tbl_cpu)
+                str_ptr, = struct.unpack_from("<H", rom_img, tbl_off)
+                assert 0x8000 <= str_ptr <= 0xFFFF
+                str_off = extract.bank_file(bank, str_ptr)
+                copied = rom_img[str_off:str_off + copy_len]
+                assert 0xFF in copied, f"{label} reader {routine_off:06X} yokai {yid} (slot {slot_idx:03X}) missing FF in 20B copy"
+                term_idx = copied.index(0xFF)
+                got_str = copied[:term_idx + 1]
+                assert len(got_str) <= 16, f"{label} yokai {yid} exceeds 16B copy limit"
+                if check_exact:
+                    want_str = insert.encode_en(entries_by_slot[slot_idx]["en"], "ally")
+                    assert got_str == want_str, f"yokai {yid} mismatch via {routine_off:06X}: {got_str.hex()} != {want_str.hex()}"
+
+
+def test_jp_scan_and_negative_leftover_jp_pointer(built):
+    ok, summary, errs = jp_scan.scan(built["orig"], built["image"], built_path=built["out"])
+    assert ok, f"{summary}\n" + "\n".join(errs[:20])
+
+    # Negative test A: a two-column slots file with pointers left in original Japanese data
+    # (0x012BBA single-kanji "２人" and 0x012BC6 prose "なん人であそびますか？") MUST be caught by jp_left.py (exit 1).
+    with TemporaryDirectory() as td:
+        bad_slots = Path(td) / "bad_slots.txt"
+        bad_slots.write_text(
+            "0127AC 012BBA # tampered pointer into original JP message 000\n"
+            "0127AE 012BC6 # tampered pointer into original JP message 001\n",
+            encoding="utf8",
+        )
+        jpl_ok, jpl_out = jp_scan.run_jp_left(built["out"], bad_slots)
+        assert not jpl_ok, f"jp_left.py failed to catch pointer into original JP data: {jpl_out}"
+        assert "0x012BBB" in jpl_out and "0x012BC6" in jpl_out
+
+    # Negative test B: reverting one of the 6 yokai reader banks to $82 MUST fail jp_scan.scan().
+    tampered_bank = bytearray(built["image"])
+    tampered_bank[0x00E6EF] = 0x82
+    ok_b, _, errs_b = jp_scan.scan(built["orig"], bytes(tampered_bank))
+    assert not ok_b and any("00E6EF" in e for e in errs_b)
+
+    # Negative test C: pointing slot 000 in $82:A7AC at untranslated Japanese bytes inside $B0 MUST fail.
+    tampered_jp = bytearray(built["image"])
+    # Write original Japanese message 000 into unused tail of $B0 and point slot 000 at it.
+    jp_msg0 = built["orig"][0x012BBA:0x012BBA + 13]
+    tampered_jp[0x187F00:0x187F00 + len(jp_msg0)] = jp_msg0
+    struct.pack_into("<H", tampered_jp, 0x0127AC, 0xFF00)
+    ok_c, _, errs_c = jp_scan.scan(built["orig"], bytes(tampered_jp))
+    assert not ok_c and any("82:A7AC[000]" in e for e in errs_c)
 
 
 def test_gfx_rectcover_bounds():

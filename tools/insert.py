@@ -18,6 +18,7 @@ TOOLS = ROOT / "tools"
 if str(TOOLS) not in sys.path:
     sys.path.append(str(TOOLS))
 
+import extract  # noqa: E402
 import gfx  # noqa: E402
 import latin  # noqa: E402
 import marker  # noqa: E402
@@ -42,12 +43,40 @@ CODES = {
 COPY_LIMITS = {"place": 10, "detail": 50, "element": 18, "ally": 16}
 DEFAULT_NAMES = ("Yuki", "Kapa", "Hito", "Kasa")
 BANK_PATCHES = (
-    (0x82, 0xB0, (0x1AD1, 0x1B93, 0x1C0F, 0x8AB7, 0x11DBC, 0x12357)),
+    (0x82, 0xB0, (
+        0x1AD1, 0x1B93, 0x1C0F, 0x8AB7,
+        0xE6EF, 0xE715, 0xE73B, 0xE761, 0xE787,
+        0x11DBC, 0x12357, 0x22E16,
+    )),
     (0x82, 0xB1, (0x11C82, 0x12318)),
     (0x84, 0xB1, (0x1CB5, 0xA844, 0xA874, 0xF112, 0xF122, 0xF18E, 0xF19D, 0xF219, 0xF228)),
     (0x81, 0xB1, (0xA969, 0xE523, 0xE882, 0xE8C6, 0x22DE3)),
     (0xA5, 0xB1, (0x11D1D,)),
 )
+# Reserved mirror of $82:A7AC (519 u16 pointers) at $B0:A7AC for the six ADC #$A7AC yokai readers.
+B0_MIRROR_START = 0x1827AC
+B0_MIRROR_END = 0x182BBA
+# Exact original bytes at each fixed tools/vwf.asm hook site, asserted before assembling.
+HOOK_SIGNATURES = (
+    (0x009A96, bytes.fromhex("a9c29a8570a9"), "81:9A96 menu cursor ptr"),
+    (0x00E4C6, bytes.fromhex("ad6ca38d6fa3"), "81:E4C6 status days left"),
+    (0x00E8FB, bytes.fromhex("ad6ca38d6fa3"), "81:E8FB moves left"),
+    (0x01202F, bytes.fromhex("ad18d8290700d0"), "82:A02F buffered stamp"),
+    (0x0120F5, bytes.fromhex("e680ad18d81869"), "82:A0F5 buffered advance"),
+    (0x0125C0, bytes.fromhex("ad18d8290700d0"), "82:A5C0 timed stamp"),
+    (0x012755, bytes.fromhex("e680ad18d81869"), "82:A755 timed advance"),
+    (0x02281F, bytes.fromhex("a9f1cb8d6ca3"), "84:A81F confirm days"),
+)
+
+
+def independent_table_counts():
+    """Authoritative pointer-table slot counts from tools/extract.py (independent of insert loop)."""
+    counts = {}
+    for blk in extract.BLOCKS:
+        for tab in blk.get("tables", []):
+            label = tab.get("label") or extract.table_label(tab["off"])
+            counts[label] = tab["count"]
+    return counts
 
 
 class WriteLog:
@@ -136,26 +165,41 @@ def patch_banks(rom, orig, wlog):
             wlog.put(rom, off, bytes((new,)), f"bank:{old:02X}->{new:02X}@{off:06X}")
 
 
-def log_diff_hunks(before, after, orig, wlog, prefix):
-    """Find minimal contiguous byte hunks where after != before and log them against orig."""
-    i, n = 0, len(after)
-    while i < n:
-        if before[i] == after[i]:
+def vwf_written_spans(size):
+    """Assemble tools/vwf.asm onto all-00 and all-FF images to find every written byte, including FF bytes."""
+    asar = TOOLS / "asar" / "asar.exe"
+    asm = TOOLS / "vwf.asm"
+    with TemporaryDirectory() as td:
+        p00 = Path(td) / "z00.sfc"
+        pff = Path(td) / "zff.sfc"
+        p00.write_bytes(b"\x00" * size)
+        pff.write_bytes(b"\xff" * size)
+        subprocess.run([asar, "--fix-checksum=off", "--no-title-check", asm, p00], check=True)
+        subprocess.run([asar, "--fix-checksum=off", "--no-title-check", asm, pff], check=True)
+        a00 = p00.read_bytes()
+        aff = pff.read_bytes()
+    assert len(a00) == size and len(aff) == size, "Asar changed ROM size"
+    spans = []
+    i = 0
+    while i < size:
+        if a00[i] == 0x00 and aff[i] == 0xFF:
             i += 1
             continue
         j = i + 1
-        while j < n and before[j] != after[j]:
+        while j < size and not (a00[j] == 0x00 and aff[j] == 0xFF):
             j += 1
-        # Record against orig without modifying after (already written)
-        o = orig[i:j]
-        if len(o) < j - i:
-            o = o + b"\xff" * (j - i - len(o))
-        wlog.entries.append((i, o, bytes(after[i:j]), f"{prefix}@{i:06X}"))
+        assert a00[i:j] == aff[i:j], f"Asar output depends on background bytes at {i:#x}-{j:#x}"
+        spans.append((i, a00[i:j]))
         i = j
+    return spans
 
 
 def assemble_vwf(rom, orig, wlog):
-    """Assemble tools/vwf.asm onto rom and log every changed byte hunk into wlog."""
+    """Verify original hook signatures, assemble tools/vwf.asm, and log every written span (including FF bytes)."""
+    for off, want, label in HOOK_SIGNATURES:
+        got = orig[off:off + len(want)]
+        assert got == want, f"hook signature mismatch at {label} ({off:#x}): got {got.hex()}, want {want.hex()}"
+    spans = vwf_written_spans(len(rom))
     before = bytes(rom)
     with TemporaryDirectory() as td:
         tmp = Path(td) / "vwf.sfc"
@@ -163,8 +207,10 @@ def assemble_vwf(rom, orig, wlog):
         subprocess.run([TOOLS / "asar" / "asar.exe", "--fix-checksum=off", TOOLS / "vwf.asm", tmp], check=True)
         after = tmp.read_bytes()
     assert len(after) == len(before), "Asar changed ROM size"
-    log_diff_hunks(before, after, orig, wlog, "asm:vwf")
-    rom[:] = after
+    for off, data in spans:
+        assert after[off:off + len(data)] == data, f"Asar write mismatch at {off:#x}"
+        wlog.put(rom, off, data, f"asm:vwf@{off:06X}")
+    assert bytes(rom) == after, "Unlogged byte change from Asar"
 
 
 def insert(image, export_path=None, slots_path=None, writes_path=None):
@@ -197,9 +243,10 @@ def insert(image, export_path=None, slots_path=None, writes_path=None):
     cursor = [0x180000, 0x189000]
     report = ["#id\tgroup\tjp\ten"]
     slot_rows = ["#table\tindex\tcell\tbank\tptr\toff\tlen\tid\tgroup"]
-    expected_tables = {}
+    expected_tables = independent_table_counts()
     written_tables = {}
     written_cells = set()
+    fixed_written = 0
 
     for entry in marker.script():
         off = int(entry["off"], 16)
@@ -208,10 +255,10 @@ def insert(image, export_path=None, slots_path=None, writes_path=None):
             assert len(raw) == 4, f"{entry['id']} fixed name > 4 bytes: {entry['en']!r}"
             wlog.put(rom, off, raw, f"text:fixed:{entry['id']}")
             report.append(f"{entry['id']}\tscores\t{entry['jp']}\t{entry['en']}")
+            fixed_written += 1
 
         for slot in entry["slots"]:
             table, i = slot["table"], slot["index"]
-            expected_tables[table] = expected_tables.get(table, 0) + 1
             bank = int(table != "82:A7AC")
             orig_cell = int(slot["cell"], 16)
             # Assert the original pointer slot actually points to this entry's extracted offset.
@@ -253,12 +300,21 @@ def insert(image, export_path=None, slots_path=None, writes_path=None):
                     report.append(f"{ident}#battle\tbattle_name\t{entry['jp']}\t{shown}")
 
             pos = cursor[bank]
-            cursor[bank] += len(data)
+            if bank == 0 and pos < B0_MIRROR_END and pos + len(data) > B0_MIRROR_START:
+                pos = B0_MIRROR_END
+            cursor[bank] = pos + len(data)
             limit = (0x188000, 0x18F9AF)[bank]
             if cursor[bank] > limit:
                 raise ValueError(f"text bank {'B0' if bank == 0 else 'B1'} full at {entry['id']} ({cursor[bank]:#x} > {limit:#x})")
             new_ptr = 0x8000 | (pos & 0x7FFF)
-            wlog.put(rom, cell, struct.pack("<H", new_ptr), f"ptr:{table}[{i:03X}]")
+            ptr_bytes = struct.pack("<H", new_ptr)
+            wlog.put(rom, cell, ptr_bytes, f"ptr:{table}[{i:03X}]")
+            if table == "82:A7AC":
+                mirror_cell = 0x180000 + (orig_cell & 0x7FFF)
+                assert B0_MIRROR_START <= mirror_cell < B0_MIRROR_END
+                assert mirror_cell not in written_cells, f"duplicate mirror cell {mirror_cell:#x}"
+                written_cells.add(mirror_cell)
+                wlog.put(rom, mirror_cell, ptr_bytes, f"ptr:B0:A7AC[{i:03X}]")
             wlog.put(rom, pos, data, f"text:{entry['id']}#{i:03X}")
             written_tables[table] = written_tables.get(table, 0) + 1
             slot_rows.append(
@@ -266,6 +322,7 @@ def insert(image, export_path=None, slots_path=None, writes_path=None):
             )
 
     assert written_tables == expected_tables, f"table count mismatch: {written_tables} != {expected_tables}"
+    assert fixed_written == 5, f"expected 5 fixed high-score names, wrote {fixed_written}"
 
     # Apply redrawn graphics patches (recompressed in place or relocated into GFX_POOL $B2-$B3/$BE-$BF).
     relocate = gfx.pool_relocator(put=wlog.put)

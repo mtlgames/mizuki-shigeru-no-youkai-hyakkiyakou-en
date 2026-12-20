@@ -18,7 +18,7 @@ compressed assets remain separate from the following additions.
 
 | Location | Purpose |
 |---|---|
-| B0:8000+ | Independent copies of every pointed main message, including shared tails |
+| B0:8000+ | Independent copies of every pointed main message, including shared tails; reserves B0:A7AC-ABB9 for the mirrored 519-slot main table used by the six computed ADC #$A7AC yokai readers |
 | B1:8E80,8EBC and F9BD-FB0B | Mirrored pointer cells for yokai type/name and prefectures |
 | B1:9000 to below F9AF | Other text pools. Each string stays inside one bank. |
 | B4-BB:8000-BFFF | Pre-shifted Latin font, one bank per bit position |
@@ -35,7 +35,7 @@ The game still performs DMA, timing, line breaks, page waits and variable substi
 |---|---|
 | 82:A02F / A0F5 | Buffered stamp / advance, rejoin A0F5 / 9DCA |
 | 82:A5C0 / A755 | Timed stamp / advance, rejoin A686 / A365 |
-| 80:9AD1,9B93,9C0F / 81:8AB7 / 82:9DBC,A357 | Main string bank immediates, including four secondary readers |
+| 80:9AD1,9B93,9C0F / 81:8AB7,E6EF,E715,E73B,E761,E787 / 82:9DBC,A357 / 84:AE16 | Main string bank immediates (6 direct + 6 computed ADC #$A7AC yokai readers via $B0:A7AC mirror) |
 | 82:9C82,A318,9D1D | Charm, event, ability banks |
 | 80:9CB5 / 81:A844,A874,F112,F122,F18E,F19D,F219,F228 | Skill, detail and inventory banks |
 | 81:A969,E523,E882,E8C6 / 84:ADE3 | Region subtable bank |

@@ -2,11 +2,39 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator — not started. Phase 7 passed 2026-12-21 (check
-  `python -X utf8 tools/phase7_check.py`: builds `build/hyakkiyakou_en.sfc`, `batches.py lint`,
-  `nameplates.py --check`, `boxes.py` against `docs/boxes.tsv`, `tools/gfx.py check` rectcover bounds,
-  `tools/romdiff.py` both `--writes build/writes.txt` and `tools/allowed_ranges.txt`, `pytest -q tests`,
-  and `emu.py --smoke`).
+- **Phase:** 8. QA in the emulator — not started. Phase 7 passed 2026-12-21 (and phase-7 review fixes verified
+  2026-12-21; check `python -X utf8 tools/phase7_check.py`: builds `build/hyakkiyakou_en.sfc` SHA-1
+  `3bebecf4a1a99bd276de8eab4654c73b8e8e1da3`, `batches.py lint`, `nameplates.py --check`, shared
+  `tools/check_boxes.py` against `docs/boxes.tsv`, `tools/gfx.py check` rectcover bounds, `tools/jp_scan.py`
+  independent reader audit + 2-column `jp_left.py` scan + exact reached-string check, `tools/romdiff.py` both
+  `--writes build/writes.txt` and `tools/allowed_ranges.txt`, `pytest -q tests`, and `emu.py --smoke`).
+  - Phase-7 review fixes (2026-12-21):
+    - Fixed all six computed `ADC #$A7AC` yokai name readers (`$81:E6E2/E708/E72E/E754/E77A`, `$84:AE09`) in both
+      English (`tools/insert.py`) and marker (`tools/marker.py`) builds by mirroring the full 519-slot `$82:A7AC`
+      pointer table at reserved `$B0:A7AC..$B0:ABB9` and patching their 6 bank immediates (`00E6EF`, `00E715`,
+      `00E73B`, `00E761`, `00E787`, `022E16`, added to `tools/allowed_ranges.txt`) from `$82` to `$B0`. Verified
+      all 72 yokai names and `$FF` terminators through all 6 readers in unit tests (`test_build_en.py`) and
+      replayed message `0DC` (`Release "Mizuchi"?` with both `Release` and `Cancel` choices + cursor) in a cold
+      boot of `build/hyakkiyakou_en.sfc` (`work/qa/p7_verify_0dc/final.png`). Re-verified `marker_check.py` (38
+      cold boots, 53 groups, SHA-1 `ee309baa12fedac994cc4794dc32921a30132f97`).
+    - Added `tools/jp_scan.py` (wired into `tools/phase7_check.py`): independently discovers all 29 text readers
+      across code banks `$80-$8B`, generates a 2-column `SLOT TARGET` file (`build/jp_slots.txt`, 1,479 actual built
+      slots = 960 primary + 519 mirrored `$B0:A7AC`) directly from built pointer words and reader banks, asserts
+      100% coverage and in-bounds targets, runs `$SKILL/scripts/jp_left.py --tbl tbl/jp.tbl --slots build/jp_slots.txt
+      --kanji-runs --min 1 --range 000000-17FFFF`, and verifies exact reached bytes for translated, generated,
+      verbatim (kana/kanji-free), fixed high-score, and inline default-name entries plus the 6 documented
+      unreferenced dead entries. Added negative tests for pointers left in original Japanese data, unpatched bank
+      immediates, and Japanese bytes inside `$B0`.
+    - Replaced the capped 3,000-instruction branch-target sweep in `tests/test_build_en.py` with a 2-stage
+      recursive-descent flow + full-window byte-phase verifier over the entire ±4 KB window for all 8 hooks,
+      asserting 100% byte coverage and verified hook instruction boundaries, plus far-end and interior negative tests.
+    - Fixed `tools/check.py` to run `tools/batches.py lint` unconditionally (no `work/tl` dependency) and share
+      `tools/check_boxes.py` box/proof-shot validation (reporting missing proof shots explicitly) with
+      `tools/phase7_check.py`.
+    - Strengthened pointer tests to assert exact terminated byte sequences against source entries and independent
+      `extract.BLOCKS` table counts (plus a swapped-pointer regression), and updated `tools/insert.py`
+      `assemble_vwf()` to assert all 8 hook signatures and derive complete 371-byte Asar spans (including `0xFF`
+      bytes such as `0x1E810D`) from all-00 and all-FF assemblies.
   - Phase-6 review fixes (2026-12-21, `efcb0f8` + phase 7): fixed G9 p7 staff credit `しいな　こうじつぐ` ->
     `Kojitsugu Shiina`; extended G11 element erase loop to x=14 (eliminating Water/Wind shadow residue);
     fixed G6 clear rect `y=3..11` (caught by `rectcover.py`, erasing stray `プ` handakuten dot above `Pro`);
@@ -78,10 +106,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (cold-boot contact sheets, `--zoom 2` text-box crops, `qa_gate.py` visual-QA verdicts via codex), check
   `inkbox.py` on choice/centred boxes, build stress saves, run `textcover.py` and `jp_left.py`, and resolve
   the phase-8 watch items above (including fixing `$7F:788E` in `warp.lua` `PARTY`).
-- **Coverage:** `phase7_check.py` covers build, lint, nameplates, `boxes.py`, `gfx.py check` (rectcover),
-  `romdiff.py` (`--writes` + `allowed_ranges.txt`), `pytest` (hook branch targets, pointer/control-code/copy-bound
-  integrity, decoded asset leaf comparison), and boot `--smoke`. It does not yet cover full-game visual QA,
-  runtime `textcover.py`, `inkbox.py`, or stress saves (phase 8).
+- **Coverage:** `phase7_check.py` covers build, lint, nameplates, shared `check_boxes.py` (`boxes.py`),
+  `gfx.py check` (rectcover), `jp_scan.py` (independent 29-reader audit, 2-column `jp_left.py` scan over original
+  ROM banks, exact reached-string verification across 1,479 built slots), `romdiff.py` (`--writes` with full
+  371-byte Asar spans + `allowed_ranges.txt`), `pytest` (21 tests: full-window hook branch targets, exact
+  pointer/control-code/copy-bound integrity, all 6 yokai name readers x 72 yokai on English + marker builds,
+  decoded asset leaf comparison, and negative regressions), and boot `--smoke`. It does not yet cover full-game
+  visual QA, runtime `textcover.py`, `inkbox.py`, or stress saves (phase 8).
 - **Open bugs:** none.
 - **Waiting on the user:** keyboard input in the Mesen GUI not confirmed (unattended run; headless input works via
   selfcheck). Not blocking. D11 graphics layout defaults (hour banners, wide Spirit Power plate, element

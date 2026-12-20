@@ -181,9 +181,14 @@ def marker(rom, row, slot, limits, number):
 
 def set_banks(rom):
     # Leave direct pointer arrays in place, switch only the bank of string data.
-    # The two-level prefecture and yokai readers need their child arrays in the new bank too.
+    # Computed ADC #$table readers (yokai type/name, prefectures, and the 6 ADC #$A7AC yokai readers)
+    # read their tables from mirrored pointer arrays at the same low address in bank B0/B1.
     for old, new, offsets in (
-        (0x82, 0xB0, (0x1AD1, 0x1B93, 0x1C0F, 0x8AB7, 0x11DBC, 0x12357)),
+        (0x82, 0xB0, (
+            0x1AD1, 0x1B93, 0x1C0F, 0x8AB7,
+            0xE6EF, 0xE715, 0xE73B, 0xE761, 0xE787,
+            0x11DBC, 0x12357, 0x22E16,
+        )),
         (0x82, 0xB1, (0x11C82, 0x12318)),
         (0x84, 0xB1, (0x1CB5, 0xA844, 0xA874, 0xF112, 0xF122, 0xF18E, 0xF19D, 0xF219, 0xF228)),
         (0x81, 0xB1, (0xA969, 0xE523, 0xE882, 0xE8C6, 0x22DE3)),
@@ -256,10 +261,15 @@ def insert(image, export):
                 if group == "ally" and 0x82 <= i <= 0xC9:
                     report.append(f"{ident}#battle\tbattle_name\t{entry['jp']}\t{shown}")
             pos = cursor[bank]
-            cursor[bank] += len(data)
-            if cursor[bank] >= (0x188000, 0x18F9AF)[bank]:
+            if bank == 0 and pos < 0x182BBA and pos + len(data) > 0x1827AC:
+                pos = 0x182BBA
+            cursor[bank] = pos + len(data)
+            if cursor[bank] > (0x188000, 0x18F9AF)[bank]:
                 raise ValueError(f"bank {bank} full at {entry['id']}")
-            struct.pack_into("<H", rom, cell, 0x8000 | (pos & 0x7FFF))
+            ptr = 0x8000 | (pos & 0x7FFF)
+            struct.pack_into("<H", rom, cell, ptr)
+            if table == "82:A7AC":
+                struct.pack_into("<H", rom, 0x180000 + (cell & 0x7FFF), ptr)
             rom[pos:cursor[bank]] = data
     # The four empty-input defaults are copied from inline words, not the message directory.
     for i, name in enumerate(("Yuki", "Kapa", "Hito", "Kasa")):

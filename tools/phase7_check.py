@@ -4,13 +4,14 @@
 
 1. Builds build/hyakkiyakou_en.sfc (English script + VWF + widened D10 windows + redrawn graphics + write log).
 2. `batches.py lint` (0 errors) and `nameplates.py --check` (0 stale).
-3. `boxes.py build/hyakkiyakou_en.tsv docs/boxes.tsv` (every box group measured and within budget).
+3. `tools/check_boxes.py build/hyakkiyakou_en.tsv` (shared box coverage and proof-shot gate against `docs/boxes.tsv`).
 4. `tools/gfx.py check` (rectcover boundary checks on redrawn graphics).
-5. `tools/romdiff.py` on rom/hyakkiyakou.sfc vs build/hyakkiyakou_en.sfc with `--writes build/writes.txt` AND
+5. `tools/jp_scan.py` (independent reader scan, two-column `jp_left.py` scan, and exact reached-string check).
+6. `tools/romdiff.py` on rom/hyakkiyakou.sfc vs build/hyakkiyakou_en.sfc with `--writes build/writes.txt` AND
    against `tools/allowed_ranges.txt`.
-6. `pytest -q tests` (identity, extract, marker, English build: control codes, hook branch targets, asset leaf
-   verification, pointer integrity, copy bounds).
-7. Emulator smoke boot on `build/hyakkiyakou_en.sfc` via `tools/routes/boot.txt`.
+7. `pytest -q tests` (identity, extract, marker, English build: control codes, hook branch targets, asset leaf
+   verification, pointer integrity, copy bounds, negative regressions).
+8. Emulator smoke boot on `build/hyakkiyakou_en.sfc` via `tools/routes/boot.txt`.
 """
 import subprocess
 import sys
@@ -44,8 +45,9 @@ def main():
     ok = run("build", PY + ["build.py"])
     ok &= run("lint", PY + ["tools/batches.py", "lint"])
     ok &= run("nameplates", PY + ["tools/nameplates.py", "--check"])
-    ok &= run("boxes", PY + [Path(SCRIPTS) / "boxes.py", "build/hyakkiyakou_en.tsv", "docs/boxes.tsv"])
+    ok &= run("boxes", PY + ["tools/check_boxes.py", "build/hyakkiyakou_en.tsv"])
     ok &= run("gfx bounds", PY + ["tools/gfx.py", "check"])
+    ok &= run("jp scan", PY + ["tools/jp_scan.py"])
     ok &= run("romdiff writes", PY + ["tools/romdiff.py", "rom/hyakkiyakou.sfc", "build/hyakkiyakou_en.sfc",
                                       "--writes", "build/writes.txt"])
     ok &= run("romdiff ranges", PY + ["tools/romdiff.py", "rom/hyakkiyakou.sfc", "build/hyakkiyakou_en.sfc",
