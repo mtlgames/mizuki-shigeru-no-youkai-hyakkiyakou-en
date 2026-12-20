@@ -51,7 +51,7 @@
    "off": "0002EE",
    "len": 4,
    "jp": "ゆきんこ",
-   "en": "",
+   "en": "Yuki",
    "slots": [],
    "status": "fixed",
    "notes": "high-score record 0 name (record at 0x02EA+4, 4 glyph cells, NUL-padded)"
@@ -62,7 +62,7 @@
    "off": "0002FE",
    "len": 4,
    "jp": "かっぱ ",
-   "en": "",
+   "en": "Kapa",
    "slots": [],
    "status": "fixed",
    "notes": "high-score record 1 name (record at 0x02FA+4, 4 glyph cells, NUL-padded)"
@@ -73,7 +73,7 @@
    "off": "00030E",
    "len": 4,
    "jp": "ひとつめ",
-   "en": "",
+   "en": "Hito",
    "slots": [],
    "status": "fixed",
    "notes": "high-score record 2 name (record at 0x030A+4, 4 glyph cells, NUL-padded)"
@@ -84,7 +84,7 @@
    "off": "00031E",
    "len": 4,
    "jp": "からかさ",
-   "en": "",
+   "en": "Kasa",
    "slots": [],
    "status": "fixed",
    "notes": "high-score record 3 name (record at 0x031A+4, 4 glyph cells, NUL-padded)"
@@ -95,7 +95,7 @@
    "off": "00032E",
    "len": 4,
    "jp": "ゆきんこ",
-   "en": "",
+   "en": "Yuki",
    "slots": [],
    "status": "fixed",
    "notes": "high-score record 4 name (record at 0x032A+4, 4 glyph cells, NUL-padded)"

@@ -74,7 +74,7 @@
    "off": "0252CA",
    "len": 7,
    "jp": "<icon_BF>さるたひこ{end}",
-   "en": "",
+   "en": "<icon_BF>Sarutahiko{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -82,7 +82,7 @@
      "cell": "02526C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -91,7 +91,7 @@
    "off": "0252D1",
    "len": 7,
    "jp": "<icon_BF>あしなづち{end}",
-   "en": "",
+   "en": "<icon_BF>Ashinazuchi{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -99,7 +99,7 @@
      "cell": "02526E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -108,7 +108,7 @@
    "off": "0252D8",
    "len": 6,
    "jp": "<icon_BF>てなずち{end}",
-   "en": "",
+   "en": "<icon_BF>Tenazuchi{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -116,7 +116,7 @@
      "cell": "025270"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -125,7 +125,7 @@
    "off": "0252DE",
    "len": 8,
    "jp": "<icon_BF>すくなひこな{end}",
-   "en": "",
+   "en": "<icon_BF>Sukunahikona{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -133,7 +133,7 @@
      "cell": "025272"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -142,7 +142,7 @@
    "off": "0252E6",
    "len": 7,
    "jp": "<icon_BF>かみむすび{end}",
-   "en": "",
+   "en": "<icon_BF>Kamimusubi{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -150,7 +150,7 @@
      "cell": "025274"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -159,7 +159,7 @@
    "off": "0252ED",
    "len": 7,
    "jp": "<icon_BF>すせりびめ{end}",
-   "en": "",
+   "en": "<icon_BF>Suseribime{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -167,7 +167,7 @@
      "cell": "025276"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,7 +176,7 @@
    "off": "0252F4",
    "len": 8,
    "jp": "<icon_BF>おおものぬし{end}",
-   "en": "",
+   "en": "<icon_BF>Omononushi{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -184,7 +184,7 @@
      "cell": "025278"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -193,7 +193,7 @@
    "off": "0252FC",
    "len": 6,
    "jp": "<icon_BF>いわなが{end}",
-   "en": "",
+   "en": "<icon_BF>Iwanaga{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -201,7 +201,7 @@
      "cell": "02527A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -210,7 +210,7 @@
    "off": "025302",
    "len": 8,
    "jp": "<icon_BF>おとたちばな{end}",
-   "en": "",
+   "en": "<icon_BF>Ototachibana{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -218,7 +218,7 @@
      "cell": "02527C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -227,7 +227,7 @@
    "off": "02530A",
    "len": 8,
    "jp": "<icon_BF>あめのうずめ{end}",
-   "en": "",
+   "en": "<icon_BF>Amenouzume{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -235,7 +235,7 @@
      "cell": "02527E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -244,7 +244,7 @@
    "off": "025312",
    "len": 8,
    "jp": "<icon_BF>あめわかひこ{end}",
-   "en": "",
+   "en": "<icon_BF>Amewakahiko{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -252,7 +252,7 @@
      "cell": "025280"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -261,7 +261,7 @@
    "off": "02531A",
    "len": 7,
    "jp": "<icon_BF>たかむすび{end}",
-   "en": "",
+   "en": "<icon_BF>Takamusubi{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -269,7 +269,7 @@
      "cell": "025282"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -278,7 +278,7 @@
    "off": "025321",
    "len": 8,
    "jp": "<icon_BF>とよたまびめ{end}",
-   "en": "",
+   "en": "<icon_BF>Toyotamabime{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -286,7 +286,7 @@
      "cell": "025284"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -295,7 +295,7 @@
    "off": "025329",
    "len": 8,
    "jp": "<icon_BF>くまそたける{end}",
-   "en": "",
+   "en": "<icon_BF>Kumasotakeru{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -303,7 +303,7 @@
      "cell": "025286"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -312,7 +312,7 @@
    "off": "025331",
    "len": 5,
    "jp": "<icon_BF>ほおり{end}",
-   "en": "",
+   "en": "<icon_BF>Hoori{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -320,7 +320,7 @@
      "cell": "025288"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -329,7 +329,7 @@
    "off": "025336",
    "len": 9,
    "jp": "<icon_BF>くにのみやつこ{end}",
-   "en": "",
+   "en": "<icon_BF>Kuninomiyatsuko{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -337,7 +337,7 @@
      "cell": "02528A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -346,7 +346,7 @@
    "off": "02533F",
    "len": 6,
    "jp": "<icon_BF>ほすせり{end}",
-   "en": "",
+   "en": "<icon_BF>Hosuseri{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -354,7 +354,7 @@
      "cell": "02528C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,7 +363,7 @@
    "off": "025345",
    "len": 5,
    "jp": "<icon_BF>ほでり{end}",
-   "en": "",
+   "en": "<icon_BF>Hoderi{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -371,7 +371,7 @@
      "cell": "02528E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -380,7 +380,7 @@
    "off": "02534A",
    "len": 9,
    "jp": "<icon_BF>あめのとりふね{end}",
-   "en": "",
+   "en": "<icon_BF>Amenotorifune{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -388,7 +388,7 @@
      "cell": "025290"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -397,7 +397,7 @@
    "off": "025353",
    "len": 5,
    "jp": "<icon_BF>ににぎ{end}",
-   "en": "",
+   "en": "<icon_BF>Ninigi{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -405,7 +405,7 @@
      "cell": "025292"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -414,7 +414,7 @@
    "off": "025358",
    "len": 8,
    "jp": "<icon_BF>あめのさぐめ{end}",
-   "en": "",
+   "en": "<icon_BF>Amenosagume{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -422,7 +422,7 @@
      "cell": "025294"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -431,7 +431,7 @@
    "off": "025360",
    "len": 8,
    "jp": "<icon_BF>たけみかづち{end}",
-   "en": "",
+   "en": "<icon_BF>Takemikazuchi{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -439,7 +439,7 @@
      "cell": "025296"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -448,7 +448,7 @@
    "off": "025368",
    "len": 7,
    "jp": "<icon_BF>たぢからお{end}",
-   "en": "",
+   "en": "<icon_BF>Tajikarao{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -456,7 +456,7 @@
      "cell": "025298"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -465,7 +465,7 @@
    "off": "02536F",
    "len": 7,
    "jp": "<icon_BF>おもいかね{end}",
-   "en": "",
+   "en": "<icon_BF>Omoikane{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -473,7 +473,7 @@
      "cell": "02529A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -482,7 +482,7 @@
    "off": "025376",
    "len": 8,
    "jp": "<icon_BF>いしこりどめ{end}",
-   "en": "",
+   "en": "<icon_BF>Ishikoridome{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -490,7 +490,7 @@
      "cell": "02529C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -499,7 +499,7 @@
    "off": "02537E",
    "len": 7,
    "jp": "<icon_BF>おおなむち{end}",
-   "en": "",
+   "en": "<icon_BF>Onamuchi{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -507,7 +507,7 @@
      "cell": "02529E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -516,7 +516,7 @@
    "off": "025385",
    "len": 8,
    "jp": "<icon_BF>いくたまより{end}",
-   "en": "",
+   "en": "<icon_BF>Ikutamayori{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -524,7 +524,7 @@
      "cell": "0252A0"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -533,7 +533,7 @@
    "off": "02538D",
    "len": 6,
    "jp": "<icon_BF>かぐつち{end}",
-   "en": "",
+   "en": "<icon_BF>Kagutsuchi{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -541,7 +541,7 @@
      "cell": "0252A2"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -550,7 +550,7 @@
    "off": "025393",
    "len": 8,
    "jp": "<icon_BF>よもつしこめ{end}",
-   "en": "",
+   "en": "<icon_BF>Yomotsushikome{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -558,7 +558,7 @@
      "cell": "0252A4"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -567,7 +567,7 @@
    "off": "02539B",
    "len": 8,
    "jp": "<icon_BF>いしこりどめ{end}",
-   "en": "",
+   "en": "<icon_BF>Ishikoridome{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -575,7 +575,7 @@
      "cell": "0252A6"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -584,7 +584,7 @@
    "off": "0253A3",
    "len": 7,
    "jp": "<icon_BF>たまのおや{end}",
-   "en": "",
+   "en": "<icon_BF>Tamanooya{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -592,7 +592,7 @@
      "cell": "0252A8"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -601,7 +601,7 @@
    "off": "0253AA",
    "len": 6,
    "jp": "<icon_BF>くしなだ{end}",
-   "en": "",
+   "en": "<icon_BF>Kushinada{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -609,7 +609,7 @@
      "cell": "0252AA"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -618,7 +618,7 @@
    "off": "0253B0",
    "len": 8,
    "jp": "<icon_BF>たけみなかた{end}",
-   "en": "",
+   "en": "<icon_BF>Takeminakata{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -626,7 +626,7 @@
      "cell": "0252AC"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -635,7 +635,7 @@
    "off": "0253B8",
    "len": 7,
    "jp": "<icon_BF>やまとひめ{end}",
-   "en": "",
+   "en": "<icon_BF>Yamatohime{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -643,7 +643,7 @@
      "cell": "0252AE"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -652,7 +652,7 @@
    "off": "0253BF",
    "len": 6,
    "jp": "<icon_BF>おおうす{end}",
-   "en": "",
+   "en": "<icon_BF>Ousu{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -660,7 +660,7 @@
      "cell": "0252B0"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -669,7 +669,7 @@
    "off": "0253C5",
    "len": 8,
    "jp": "<icon_BF>あめのおしひ{end}",
-   "en": "",
+   "en": "<icon_BF>Amenooshihi{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -677,7 +677,7 @@
      "cell": "0252B2"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -686,7 +686,7 @@
    "off": "0253CD",
    "len": 8,
    "jp": "<icon_BF>やまとたける{end}",
-   "en": "",
+   "en": "<icon_BF>Yamatotakeru{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -694,7 +694,7 @@
      "cell": "0252B4"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -703,7 +703,7 @@
    "off": "0253D5",
    "len": 8,
    "jp": "<icon_BF>おおくにぬし{end}",
-   "en": "",
+   "en": "<icon_BF>Okuninushi{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -711,7 +711,7 @@
      "cell": "0252B6"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -720,7 +720,7 @@
    "off": "0253DD",
    "len": 6,
    "jp": "<icon_BF>すさのお{end}",
-   "en": "",
+   "en": "<icon_BF>Susanoo{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -728,7 +728,7 @@
      "cell": "0252B8"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -737,7 +737,7 @@
    "off": "0253E3",
    "len": 6,
    "jp": "<icon_BF>つくよみ{end}",
-   "en": "",
+   "en": "<icon_BF>Tsukuyomi{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -745,7 +745,7 @@
      "cell": "0252BA"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -754,7 +754,7 @@
    "off": "0253E9",
    "len": 6,
    "jp": "<icon_BF>いざなみ{end}",
-   "en": "",
+   "en": "<icon_BF>Izanami{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -762,7 +762,7 @@
      "cell": "0252BC"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -771,7 +771,7 @@
    "off": "0253EF",
    "len": 6,
    "jp": "<icon_BF>いざなぎ{end}",
-   "en": "",
+   "en": "<icon_BF>Izanagi{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -779,7 +779,7 @@
      "cell": "0252BE"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -788,7 +788,7 @@
    "off": "0253F5",
    "len": 7,
    "jp": "<icon_BF>あまてらす{end}",
-   "en": "",
+   "en": "<icon_BF>Amaterasu{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -796,7 +796,7 @@
      "cell": "0252C0"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -805,7 +805,7 @@
    "off": "0253FC",
    "len": 8,
    "jp": "<icon_BF>かぜのまもり{end}",
-   "en": "",
+   "en": "<icon_BF>Wind Charm{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -813,7 +813,7 @@
      "cell": "0252C2"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -822,7 +822,7 @@
    "off": "025404",
    "len": 8,
    "jp": "<icon_BF>みずのまもり{end}",
-   "en": "",
+   "en": "<icon_BF>Water Charm{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -830,7 +830,7 @@
      "cell": "0252C4"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -839,7 +839,7 @@
    "off": "02540C",
    "len": 9,
    "jp": "<icon_BF>ほのおのまもり{end}",
-   "en": "",
+   "en": "<icon_BF>Fire Charm{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -847,7 +847,7 @@
      "cell": "0252C6"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -856,7 +856,7 @@
    "off": "025415",
    "len": 9,
    "jp": "<icon_BF>だいちのまもり{end}",
-   "en": "",
+   "en": "<icon_BF>Earth Charm{end}",
    "slots": [
     {
      "table": "84:D26C",
@@ -864,7 +864,7 @@
      "cell": "0252C8"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   }
  ]

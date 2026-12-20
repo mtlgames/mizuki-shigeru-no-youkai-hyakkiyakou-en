@@ -107,7 +107,7 @@
    "off": "0257DA",
    "len": 5,
    "jp": "ごう雷{end}",
-   "en": "",
+   "en": "Thunderclap{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -115,7 +115,7 @@
      "cell": "02573A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -124,7 +124,7 @@
    "off": "0257DF",
    "len": 6,
    "jp": "しんきろう{end}",
-   "en": "",
+   "en": "Mirage{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -132,7 +132,7 @@
      "cell": "02573C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -141,7 +141,7 @@
    "off": "0257E5",
    "len": 7,
    "jp": "子牛鬼{end}",
-   "en": "",
+   "en": "Little Gyuki{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -149,7 +149,7 @@
      "cell": "02573E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -158,7 +158,7 @@
    "off": "0257EC",
    "len": 6,
    "jp": "骨かなづち{end}",
-   "en": "",
+   "en": "Bone Hammer{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -166,7 +166,7 @@
      "cell": "025740"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -175,7 +175,7 @@
    "off": "0257F2",
    "len": 4,
    "jp": "骨なげ{end}",
-   "en": "",
+   "en": "Bone Toss{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -183,7 +183,7 @@
      "cell": "025742"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,7 +192,7 @@
    "off": "0257F6",
    "len": 6,
    "jp": "大あらし{end}",
-   "en": "",
+   "en": "Great Storm{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -200,7 +200,7 @@
      "cell": "025744"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,7 +209,7 @@
    "off": "0257FC",
    "len": 7,
    "jp": "しばりつける{end}",
-   "en": "",
+   "en": "Bind{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -217,7 +217,7 @@
      "cell": "025746"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -226,7 +226,7 @@
    "off": "025803",
    "len": 6,
    "jp": "おしつぶす{end}",
-   "en": "",
+   "en": "Crush{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -234,7 +234,7 @@
      "cell": "025748"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -243,7 +243,7 @@
    "off": "025809",
    "len": 8,
    "jp": "天災せんこく{end}",
-   "en": "",
+   "en": "Doom Decree{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -251,7 +251,7 @@
      "cell": "02574A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -260,7 +260,7 @@
    "off": "025811",
    "len": 8,
    "jp": "炎のおたけび{end}",
-   "en": "",
+   "en": "Fire Roar{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -268,7 +268,7 @@
      "cell": "02574C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -277,7 +277,7 @@
    "off": "025819",
    "len": 5,
    "jp": "かみつく{end}",
-   "en": "",
+   "en": "Bite{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -285,7 +285,7 @@
      "cell": "02574E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -294,7 +294,7 @@
    "off": "02581E",
    "len": 4,
    "jp": "暴風{end}",
-   "en": "",
+   "en": "Gale{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -302,7 +302,7 @@
      "cell": "025750"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -311,7 +311,7 @@
    "off": "025822",
    "len": 3,
    "jp": "吸血{end}",
-   "en": "",
+   "en": "Bloodsuck{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -319,7 +319,7 @@
      "cell": "025752"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -328,7 +328,7 @@
    "off": "025825",
    "len": 4,
    "jp": "しっぽ{end}",
-   "en": "",
+   "en": "Tail Whip{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -336,7 +336,7 @@
      "cell": "025754"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -345,7 +345,7 @@
    "off": "025829",
    "len": 6,
    "jp": "こいの炎{end}",
-   "en": "",
+   "en": "Flame of Love{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -353,7 +353,7 @@
      "cell": "025756"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -362,7 +362,7 @@
    "off": "02582F",
    "len": 7,
    "jp": "森のいかり{end}",
-   "en": "",
+   "en": "Forest's Wrath{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -370,7 +370,7 @@
      "cell": "025758"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -379,7 +379,7 @@
    "off": "025836",
    "len": 6,
    "jp": "カキつぶて{end}",
-   "en": "",
+   "en": "Persimmon Pelt{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -387,7 +387,7 @@
      "cell": "02575A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,7 +396,7 @@
    "off": "02583C",
    "len": 5,
    "jp": "ふみつけ{end}",
-   "en": "",
+   "en": "Stomp{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -404,7 +404,7 @@
      "cell": "02575C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -413,7 +413,7 @@
    "off": "025841",
    "len": 10,
    "jp": "仲間にならんか{end}",
-   "en": "",
+   "en": "Join Us!{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -421,7 +421,7 @@
      "cell": "02575E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -430,7 +430,7 @@
    "off": "02584B",
    "len": 3,
    "jp": "吸血{end}",
-   "en": "",
+   "en": "Bloodsuck{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -438,7 +438,7 @@
      "cell": "025760"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -447,7 +447,7 @@
    "off": "02584E",
    "len": 6,
    "jp": "石になれ{end}",
-   "en": "",
+   "en": "Turn to Stone!{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -455,7 +455,7 @@
      "cell": "025762"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -464,7 +464,7 @@
    "off": "025854",
    "len": 6,
    "jp": "大ばさみ{end}",
-   "en": "",
+   "en": "Giant Pincers{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -472,7 +472,7 @@
      "cell": "025764"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -481,7 +481,7 @@
    "off": "02585A",
    "len": 4,
    "jp": "ほえる{end}",
-   "en": "",
+   "en": "Howl{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -489,7 +489,7 @@
      "cell": "025766"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -498,7 +498,7 @@
    "off": "02585E",
    "len": 8,
    "jp": "まっ赤な泥{end}",
-   "en": "",
+   "en": "Crimson Mud{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -506,7 +506,7 @@
      "cell": "025768"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -515,7 +515,7 @@
    "off": "025866",
    "len": 5,
    "jp": "怪力{end}",
-   "en": "",
+   "en": "Brute Force{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -523,7 +523,7 @@
      "cell": "02576A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -532,7 +532,7 @@
    "off": "02586B",
    "len": 8,
    "jp": "くさったにおい{end}",
-   "en": "",
+   "en": "Rotten Stench{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -540,7 +540,7 @@
      "cell": "02576C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -549,7 +549,7 @@
    "off": "025873",
    "len": 8,
    "jp": "百目とばし{end}",
-   "en": "",
+   "en": "Hyakume Volley{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -557,7 +557,7 @@
      "cell": "02576E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -566,7 +566,7 @@
    "off": "02587B",
    "len": 5,
    "jp": "かみつく{end}",
-   "en": "",
+   "en": "Bite{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -574,7 +574,7 @@
      "cell": "025770"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -583,7 +583,7 @@
    "off": "025880",
    "len": 4,
    "jp": "はさみ{end}",
-   "en": "",
+   "en": "Snip{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -591,7 +591,7 @@
      "cell": "025772"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -600,7 +600,7 @@
    "off": "025884",
    "len": 7,
    "jp": "ゆめを食うぞ{end}",
-   "en": "",
+   "en": "Dream Eater!{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -608,7 +608,7 @@
      "cell": "025774"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -617,7 +617,7 @@
    "off": "02588B",
    "len": 5,
    "jp": "ひき逃げ{end}",
-   "en": "",
+   "en": "Hit and Run{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -625,7 +625,7 @@
      "cell": "025776"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -634,7 +634,7 @@
    "off": "025890",
    "len": 7,
    "jp": "フウコン鏡{end}",
-   "en": "",
+   "en": "Soul Mirror{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -642,7 +642,7 @@
      "cell": "025778"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -651,7 +651,7 @@
    "off": "025897",
    "len": 5,
    "jp": "ぬりこむ{end}",
-   "en": "",
+   "en": "Wall In{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -659,7 +659,7 @@
      "cell": "02577A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -668,7 +668,7 @@
    "off": "02589C",
    "len": 6,
    "jp": "キュウセイ{end}",
-   "en": "",
+   "en": "Life Drain{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -676,7 +676,7 @@
      "cell": "02577C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -685,7 +685,7 @@
    "off": "0258A2",
    "len": 7,
    "jp": "てっぽう水{end}",
-   "en": "",
+   "en": "Flash Flood{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -693,7 +693,7 @@
      "cell": "02577E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -702,7 +702,7 @@
    "off": "0258A9",
    "len": 5,
    "jp": "まきつく{end}",
-   "en": "",
+   "en": "Coil{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -710,7 +710,7 @@
      "cell": "025780"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -719,7 +719,7 @@
    "off": "0258AE",
    "len": 4,
    "jp": "はさみ{end}",
-   "en": "",
+   "en": "Snip{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -727,7 +727,7 @@
      "cell": "025782"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -736,7 +736,7 @@
    "off": "0258B2",
    "len": 7,
    "jp": "命をください{end}",
-   "en": "",
+   "en": "Give Me Life{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -744,7 +744,7 @@
      "cell": "025784"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -753,7 +753,7 @@
    "off": "0258B9",
    "len": 5,
    "jp": "大鎌{end}",
-   "en": "",
+   "en": "Great Sickle{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -761,7 +761,7 @@
      "cell": "025786"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -770,7 +770,7 @@
    "off": "0258BE",
    "len": 6,
    "jp": "かまいたち{end}",
-   "en": "",
+   "en": "Kamaitachi{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -778,7 +778,7 @@
      "cell": "025788"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -787,7 +787,7 @@
    "off": "0258C4",
    "len": 9,
    "jp": "こんなかおかい？{end}",
-   "en": "",
+   "en": "This Face?{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -795,7 +795,7 @@
      "cell": "02578A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -804,7 +804,7 @@
    "off": "0258CD",
    "len": 5,
    "jp": "肉つぶて{end}",
-   "en": "",
+   "en": "Flesh Pelt{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -812,7 +812,7 @@
      "cell": "02578C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -821,7 +821,7 @@
    "off": "0258D2",
    "len": 5,
    "jp": "火炎{end}",
-   "en": "",
+   "en": "Flame{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -829,7 +829,7 @@
      "cell": "02578E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -838,7 +838,7 @@
    "off": "0258D7",
    "len": 5,
    "jp": "火炎{end}",
-   "en": "",
+   "en": "Flame{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -846,7 +846,7 @@
      "cell": "025790"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -855,7 +855,7 @@
    "off": "0258DC",
    "len": 7,
    "jp": "バリバリ食う{end}",
-   "en": "",
+   "en": "Crunch Munch{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -863,7 +863,7 @@
      "cell": "025792"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -872,7 +872,7 @@
    "off": "0258E3",
    "len": 5,
    "jp": "くちばし{end}",
-   "en": "",
+   "en": "Beak{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -880,7 +880,7 @@
      "cell": "025794"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -889,7 +889,7 @@
    "off": "0258E8",
    "len": 6,
    "jp": "ねむり砂{end}",
-   "en": "",
+   "en": "Sleep Sand{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -897,7 +897,7 @@
      "cell": "025796"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -906,7 +906,7 @@
    "off": "0258EE",
    "len": 8,
    "jp": "あたまわるぞ！{end}",
-   "en": "",
+   "en": "Skull Crack!{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -914,7 +914,7 @@
      "cell": "025798"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -923,7 +923,7 @@
    "off": "0258F6",
    "len": 5,
    "jp": "怪力{end}",
-   "en": "",
+   "en": "Brute Force{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -931,7 +931,7 @@
      "cell": "02579A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -940,7 +940,7 @@
    "off": "0258FB",
    "len": 5,
    "jp": "いしなげ{end}",
-   "en": "",
+   "en": "Stone Toss{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -948,7 +948,7 @@
      "cell": "02579C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -957,7 +957,7 @@
    "off": "025900",
    "len": 7,
    "jp": "ひとりズモウ{end}",
-   "en": "",
+   "en": "Solo Sumo{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -965,7 +965,7 @@
      "cell": "02579E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -974,7 +974,7 @@
    "off": "025907",
    "len": 7,
    "jp": "死へのさそい{end}",
-   "en": "",
+   "en": "Call of Death{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -982,7 +982,7 @@
      "cell": "0257A0"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -991,7 +991,7 @@
    "off": "02590E",
    "len": 5,
    "jp": "むさぼる{end}",
-   "en": "",
+   "en": "Devour{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -999,7 +999,7 @@
      "cell": "0257A2"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1008,7 +1008,7 @@
    "off": "025913",
    "len": 6,
    "jp": "かっぱらい{end}",
-   "en": "",
+   "en": "Snatch{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -1016,7 +1016,7 @@
      "cell": "0257A4"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1025,7 +1025,7 @@
    "off": "025919",
    "len": 5,
    "jp": "ゼニなげ{end}",
-   "en": "",
+   "en": "Coin Toss{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -1033,7 +1033,7 @@
      "cell": "0257A6"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1042,7 +1042,7 @@
    "off": "02591E",
    "len": 8,
    "jp": "手をいただく{end}",
-   "en": "",
+   "en": "Take a Hand{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -1050,7 +1050,7 @@
      "cell": "0257A8"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1059,7 +1059,7 @@
    "off": "025926",
    "len": 5,
    "jp": "砂かけ{end}",
-   "en": "",
+   "en": "Sand Toss{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -1067,7 +1067,7 @@
      "cell": "0257AA"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1076,7 +1076,7 @@
    "off": "02592B",
    "len": 8,
    "jp": "ツナミせんこく{end}",
-   "en": "",
+   "en": "Tsunami Warning{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -1084,7 +1084,7 @@
      "cell": "0257AC"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1093,7 +1093,7 @@
    "off": "025933",
    "len": 5,
    "jp": "だきつく{end}",
-   "en": "",
+   "en": "Cling{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -1101,7 +1101,7 @@
      "cell": "0257AE"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1110,7 +1110,7 @@
    "off": "025938",
    "len": 5,
    "jp": "せっぽう{end}",
-   "en": "",
+   "en": "Sermon{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -1118,7 +1118,7 @@
      "cell": "0257B0"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1127,7 +1127,7 @@
    "off": "02593D",
    "len": 7,
    "jp": "小豆なげ{end}",
-   "en": "",
+   "en": "Bean Toss{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -1135,7 +1135,7 @@
      "cell": "0257B2"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1144,7 +1144,7 @@
    "off": "025944",
    "len": 6,
    "jp": "すべり油{end}",
-   "en": "",
+   "en": "Slick Oil{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -1152,7 +1152,7 @@
      "cell": "0257B4"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1161,7 +1161,7 @@
    "off": "02594A",
    "len": 4,
    "jp": "ごう雨{end}",
-   "en": "",
+   "en": "Downpour{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -1169,7 +1169,7 @@
      "cell": "0257B6"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1178,7 +1178,7 @@
    "off": "02594E",
    "len": 8,
    "jp": "あたしキレイ？{end}",
-   "en": "",
+   "en": "Am I Pretty?{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -1186,7 +1186,7 @@
      "cell": "0257B8"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1195,7 +1195,7 @@
    "off": "025956",
    "len": 6,
    "jp": "ほうちょう{end}",
-   "en": "",
+   "en": "Kitchen Knife{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -1203,7 +1203,7 @@
      "cell": "0257BA"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1212,7 +1212,7 @@
    "off": "02595C",
    "len": 7,
    "jp": "オゴメわらい{end}",
-   "en": "",
+   "en": "Ogome Cackle{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -1220,7 +1220,7 @@
      "cell": "0257BC"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1229,7 +1229,7 @@
    "off": "025963",
    "len": 8,
    "jp": "ゆかいなおどり{end}",
-   "en": "",
+   "en": "Merry Dance{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -1237,7 +1237,7 @@
      "cell": "0257BE"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1246,7 +1246,7 @@
    "off": "02596B",
    "len": 9,
    "jp": "あそんでくれよう{end}",
-   "en": "",
+   "en": "Play With Me!{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -1254,7 +1254,7 @@
      "cell": "0257C0"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1263,7 +1263,7 @@
    "off": "025974",
    "len": 8,
    "jp": "やめてくれよぉ{end}",
-   "en": "",
+   "en": "Please Stop!{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -1271,7 +1271,7 @@
      "cell": "0257C2"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1280,7 +1280,7 @@
    "off": "02597C",
    "len": 6,
    "jp": "からみつく{end}",
-   "en": "",
+   "en": "Entangle{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -1288,7 +1288,7 @@
      "cell": "0257C4"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1297,7 +1297,7 @@
    "off": "025982",
    "len": 5,
    "jp": "火炎{end}",
-   "en": "",
+   "en": "Flame{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -1305,7 +1305,7 @@
      "cell": "0257C6"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1314,7 +1314,7 @@
    "off": "025987",
    "len": 5,
    "jp": "ねんえき{end}",
-   "en": "",
+   "en": "Slime{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -1322,7 +1322,7 @@
      "cell": "0257C8"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1331,7 +1331,7 @@
    "off": "02598C",
    "len": 4,
    "jp": "ふぶき{end}",
-   "en": "",
+   "en": "Blizzard{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -1339,7 +1339,7 @@
      "cell": "0257CA"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1348,7 +1348,7 @@
    "off": "02599A",
    "len": 8,
    "jp": "おさらカッター{end}",
-   "en": "",
+   "en": "Dish Cutter{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -1356,7 +1356,7 @@
      "cell": "0257CC"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1365,7 +1365,7 @@
    "off": "0259AD",
    "len": 7,
    "jp": "メカラびいむ{end}",
-   "en": "",
+   "en": "Eye Beam{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -1373,7 +1373,7 @@
      "cell": "0257CE"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1382,7 +1382,7 @@
    "off": "0259B4",
    "len": 8,
    "jp": "大かいてん！{end}",
-   "en": "",
+   "en": "Big Spin!{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -1390,7 +1390,7 @@
      "cell": "0257D0"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1399,7 +1399,7 @@
    "off": "025990",
    "len": 10,
    "jp": "ゆきだるまラッシュ{end}",
-   "en": "",
+   "en": "Snowman Rush{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -1407,7 +1407,7 @@
      "cell": "0257D2"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1416,7 +1416,7 @@
    "off": "0259A2",
    "len": 7,
    "jp": "水てっぽう{end}",
-   "en": "",
+   "en": "Water Pistol{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -1424,7 +1424,7 @@
      "cell": "0257D4"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1433,7 +1433,7 @@
    "off": "0259A9",
    "len": 4,
    "jp": "なめる{end}",
-   "en": "",
+   "en": "Lick{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -1441,7 +1441,7 @@
      "cell": "0257D6"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1450,7 +1450,7 @@
    "off": "0259BC",
    "len": 5,
    "jp": "雨ふらし{end}",
-   "en": "",
+   "en": "Rainmaker{end}",
    "slots": [
     {
      "table": "84:D73A",
@@ -1458,7 +1458,7 @@
      "cell": "0257D8"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   }
  ]

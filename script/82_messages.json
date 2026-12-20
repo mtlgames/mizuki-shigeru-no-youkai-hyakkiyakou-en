@@ -1028,7 +1028,7 @@
    "off": "012CF0",
    "len": 7,
    "jp": "ゆきんこ Ａ{end}",
-   "en": "",
+   "en": "Yukinko A{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1036,7 +1036,7 @@
      "cell": "0127E4"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1045,7 +1045,7 @@
    "off": "012CF7",
    "len": 7,
    "jp": "かっぱ  Ａ{end}",
-   "en": "",
+   "en": "Kappa A{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1053,7 +1053,7 @@
      "cell": "0127E6"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1062,7 +1062,7 @@
    "off": "012CFE",
    "len": 7,
    "jp": "ひとつめ Ａ{end}",
-   "en": "",
+   "en": "Hitotsume A{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1070,7 +1070,7 @@
      "cell": "0127E8"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1079,7 +1079,7 @@
    "off": "012D05",
    "len": 7,
    "jp": "からかさ Ａ{end}",
-   "en": "",
+   "en": "Karakasa A{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1087,7 +1087,7 @@
      "cell": "0127EA"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1096,7 +1096,7 @@
    "off": "012D0C",
    "len": 7,
    "jp": "ゆきんこ Ｂ{end}",
-   "en": "",
+   "en": "Yukinko B{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1104,7 +1104,7 @@
      "cell": "0127EC"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1113,7 +1113,7 @@
    "off": "012D13",
    "len": 7,
    "jp": "かっぱ  Ｂ{end}",
-   "en": "",
+   "en": "Kappa B{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1121,7 +1121,7 @@
      "cell": "0127EE"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1130,7 +1130,7 @@
    "off": "012D1A",
    "len": 7,
    "jp": "ひとつめ Ｂ{end}",
-   "en": "",
+   "en": "Hitotsume B{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1138,7 +1138,7 @@
      "cell": "0127F0"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1147,7 +1147,7 @@
    "off": "012D21",
    "len": 7,
    "jp": "からかさ Ｂ{end}",
-   "en": "",
+   "en": "Karakasa B{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1155,7 +1155,7 @@
      "cell": "0127F2"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1164,7 +1164,7 @@
    "off": "012D28",
    "len": 3,
    "jp": "竜{end}",
-   "en": "",
+   "en": "Ryu{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1172,7 +1172,7 @@
      "cell": "0127F4"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1181,7 +1181,7 @@
    "off": "012D2B",
    "len": 4,
    "jp": "みずち{end}",
-   "en": "",
+   "en": "Mizuchi{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1189,7 +1189,7 @@
      "cell": "0127F6"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1198,7 +1198,7 @@
    "off": "012D2F",
    "len": 5,
    "jp": "牛鬼{end}",
-   "en": "",
+   "en": "Gyuki{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1206,7 +1206,7 @@
      "cell": "0127F8"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1215,7 +1215,7 @@
    "off": "012D34",
    "len": 7,
    "jp": "化けくじら{end}",
-   "en": "",
+   "en": "Bake-kujira{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1223,7 +1223,7 @@
      "cell": "0127FA"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1232,7 +1232,7 @@
    "off": "012D3B",
    "len": 7,
    "jp": "がしゃどくろ{end}",
-   "en": "",
+   "en": "Gashadokuro{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1240,7 +1240,7 @@
      "cell": "0127FC"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1249,7 +1249,7 @@
    "off": "012D42",
    "len": 5,
    "jp": "大だこ{end}",
-   "en": "",
+   "en": "Odako{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1257,7 +1257,7 @@
      "cell": "0127FE"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1266,7 +1266,7 @@
    "off": "012D47",
    "len": 5,
    "jp": "土グモ{end}",
-   "en": "",
+   "en": "Tsuchigumo{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1274,7 +1274,7 @@
      "cell": "012800"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1283,7 +1283,7 @@
    "off": "012D4C",
    "len": 5,
    "jp": "おとろし{end}",
-   "en": "",
+   "en": "Otoroshi{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1291,7 +1291,7 @@
      "cell": "012802"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1300,7 +1300,7 @@
    "off": "012D51",
    "len": 4,
    "jp": "きりん{end}",
-   "en": "",
+   "en": "Kirin{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1308,7 +1308,7 @@
      "cell": "012804"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1317,7 +1317,7 @@
    "off": "012D55",
    "len": 4,
    "jp": "バサン{end}",
-   "en": "",
+   "en": "Basan{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1325,7 +1325,7 @@
      "cell": "012806"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1334,7 +1334,7 @@
    "off": "012D59",
    "len": 5,
    "jp": "百足{end}",
-   "en": "",
+   "en": "Mukade{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1342,7 +1342,7 @@
      "cell": "012808"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1351,7 +1351,7 @@
    "off": "012D5E",
    "len": 7,
    "jp": "一目連{end}",
-   "en": "",
+   "en": "Ichimokuren{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1359,7 +1359,7 @@
      "cell": "01280A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1368,7 +1368,7 @@
    "off": "012D65",
    "len": 5,
    "jp": "大グモ{end}",
-   "en": "",
+   "en": "Ogumo{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1376,7 +1376,7 @@
      "cell": "01280C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1385,7 +1385,7 @@
    "off": "012D6A",
    "len": 5,
    "jp": "蛇神{end}",
-   "en": "",
+   "en": "Jashin{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1393,7 +1393,7 @@
      "cell": "01280E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1402,7 +1402,7 @@
    "off": "012D6F",
    "len": 5,
    "jp": "清姫{end}",
-   "en": "",
+   "en": "Kiyohime{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1410,7 +1410,7 @@
      "cell": "012810"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1419,7 +1419,7 @@
    "off": "012D74",
    "len": 5,
    "jp": "木霊{end}",
-   "en": "",
+   "en": "Kodama{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1427,7 +1427,7 @@
      "cell": "012812"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1436,7 +1436,7 @@
    "off": "012D79",
    "len": 7,
    "jp": "たんころりん{end}",
-   "en": "",
+   "en": "Tankororin{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1444,7 +1444,7 @@
      "cell": "012814"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1453,7 +1453,7 @@
    "off": "012D80",
    "len": 8,
    "jp": "一本ダタラ{end}",
-   "en": "",
+   "en": "Ippon-datara{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1461,7 +1461,7 @@
      "cell": "012816"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1470,7 +1470,7 @@
    "off": "012D88",
    "len": 7,
    "jp": "ぬらりひょん{end}",
-   "en": "",
+   "en": "Nurarihyon{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1478,7 +1478,7 @@
      "cell": "012818"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1487,7 +1487,7 @@
    "off": "012D8F",
    "len": 5,
    "jp": "磯女{end}",
-   "en": "",
+   "en": "Iso-onna{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1495,7 +1495,7 @@
      "cell": "01281A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1504,7 +1504,7 @@
    "off": "012D94",
    "len": 6,
    "jp": "おぼろ車{end}",
-   "en": "",
+   "en": "Oboro-guruma{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1512,7 +1512,7 @@
      "cell": "01281C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1521,7 +1521,7 @@
    "off": "012D9A",
    "len": 7,
    "jp": "かに坊主{end}",
-   "en": "",
+   "en": "Kani-bozu{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1529,7 +1529,7 @@
      "cell": "01281E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1538,7 +1538,7 @@
    "off": "012DA1",
    "len": 6,
    "jp": "大かむろ{end}",
-   "en": "",
+   "en": "Okamuro{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1546,7 +1546,7 @@
      "cell": "012820"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1555,7 +1555,7 @@
    "off": "012DA7",
    "len": 7,
    "jp": "泥田坊{end}",
-   "en": "",
+   "en": "Dorotabo{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1563,7 +1563,7 @@
      "cell": "012822"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1572,7 +1572,7 @@
    "off": "012DAE",
    "len": 9,
    "jp": "一目入道{end}",
-   "en": "",
+   "en": "Hitotsume-nyudo{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1580,7 +1580,7 @@
      "cell": "012824"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1589,7 +1589,7 @@
    "off": "012DB7",
    "len": 6,
    "jp": "白うねり{end}",
-   "en": "",
+   "en": "Shirouneri{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1597,7 +1597,7 @@
      "cell": "012826"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1606,7 +1606,7 @@
    "off": "012DBD",
    "len": 5,
    "jp": "百目{end}",
-   "en": "",
+   "en": "Hyakume{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1614,7 +1614,7 @@
      "cell": "012828"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1623,7 +1623,7 @@
    "off": "012DC2",
    "len": 3,
    "jp": "ぬえ{end}",
-   "en": "",
+   "en": "Nue{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1631,7 +1631,7 @@
      "cell": "01282A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1640,7 +1640,7 @@
    "off": "012DC5",
    "len": 5,
    "jp": "網切{end}",
-   "en": "",
+   "en": "Amikiri{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1648,7 +1648,7 @@
      "cell": "01282C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1657,7 +1657,7 @@
    "off": "012DCA",
    "len": 3,
    "jp": "ばく{end}",
-   "en": "",
+   "en": "Baku{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1665,7 +1665,7 @@
      "cell": "01282E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1674,7 +1674,7 @@
    "off": "012DCD",
    "len": 7,
    "jp": "輪入道{end}",
-   "en": "",
+   "en": "Wanyudo{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1682,7 +1682,7 @@
      "cell": "012830"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1691,7 +1691,7 @@
    "off": "012DD4",
    "len": 7,
    "jp": "雲外鏡{end}",
-   "en": "",
+   "en": "Ungaikyo{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1699,7 +1699,7 @@
      "cell": "012832"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1708,7 +1708,7 @@
    "off": "012DDB",
    "len": 5,
    "jp": "ぬりかべ{end}",
-   "en": "",
+   "en": "Nurikabe{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1716,7 +1716,7 @@
      "cell": "012834"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1725,7 +1725,7 @@
    "off": "012DE0",
    "len": 7,
    "jp": "万年竹{end}",
-   "en": "",
+   "en": "Mannendake{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1733,7 +1733,7 @@
      "cell": "012836"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1742,7 +1742,7 @@
    "off": "012DE7",
    "len": 5,
    "jp": "川熊{end}",
-   "en": "",
+   "en": "Kawakuma{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1750,7 +1750,7 @@
      "cell": "012838"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1759,7 +1759,7 @@
    "off": "012DEC",
    "len": 9,
    "jp": "一反木綿{end}",
-   "en": "",
+   "en": "Ittan-momen{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1767,7 +1767,7 @@
      "cell": "01283A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1776,7 +1776,7 @@
    "off": "012DF5",
    "len": 5,
    "jp": "かみきり{end}",
-   "en": "",
+   "en": "Kamikiri{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1784,7 +1784,7 @@
      "cell": "01283C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1793,7 +1793,7 @@
    "off": "012DFA",
    "len": 5,
    "jp": "川姫{end}",
-   "en": "",
+   "en": "Kawahime{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1801,7 +1801,7 @@
      "cell": "01283E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1810,7 +1810,7 @@
    "off": "012DFF",
    "len": 6,
    "jp": "かまいたち{end}",
-   "en": "",
+   "en": "Kamaitachi{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1818,7 +1818,7 @@
      "cell": "012840"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1827,7 +1827,7 @@
    "off": "012E05",
    "len": 7,
    "jp": "白坊主{end}",
-   "en": "",
+   "en": "Shirobozu{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1835,7 +1835,7 @@
      "cell": "012842"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1844,7 +1844,7 @@
    "off": "012E0C",
    "len": 6,
    "jp": "朱の盆{end}",
-   "en": "",
+   "en": "Shu-no-bon{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1852,7 +1852,7 @@
      "cell": "012844"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1861,7 +1861,7 @@
    "off": "012E12",
    "len": 7,
    "jp": "ぬっぺふほふ{end}",
-   "en": "",
+   "en": "Nuppefuhofu{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1869,7 +1869,7 @@
      "cell": "012846"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1878,7 +1878,7 @@
    "off": "012E19",
    "len": 6,
    "jp": "キツネ火{end}",
-   "en": "",
+   "en": "Kitsunebi{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1886,7 +1886,7 @@
      "cell": "012848"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1895,7 +1895,7 @@
    "off": "012E1F",
    "len": 5,
    "jp": "うば火{end}",
-   "en": "",
+   "en": "Ubabi{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1903,7 +1903,7 @@
      "cell": "01284A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1912,7 +1912,7 @@
    "off": "012E24",
    "len": 8,
    "jp": "がんぎ小僧{end}",
-   "en": "",
+   "en": "Gangi-kozo{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1920,7 +1920,7 @@
      "cell": "01284C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1929,7 +1929,7 @@
    "off": "012E2C",
    "len": 6,
    "jp": "やたがらす{end}",
-   "en": "",
+   "en": "Yatagarasu{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1937,7 +1937,7 @@
      "cell": "01284E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1946,7 +1946,7 @@
    "off": "012E32",
    "len": 6,
    "jp": "枕返し{end}",
-   "en": "",
+   "en": "Makuragaeshi{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1954,7 +1954,7 @@
      "cell": "012850"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1963,7 +1963,7 @@
    "off": "012E38",
    "len": 4,
    "jp": "さがり{end}",
-   "en": "",
+   "en": "Sagari{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1971,7 +1971,7 @@
      "cell": "012852"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1980,7 +1980,7 @@
    "off": "012E3C",
    "len": 7,
    "jp": "あまのじゃく{end}",
-   "en": "",
+   "en": "Amanojaku{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -1988,7 +1988,7 @@
      "cell": "012854"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1997,7 +1997,7 @@
    "off": "012E43",
    "len": 3,
    "jp": "せこ{end}",
-   "en": "",
+   "en": "Seko{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2005,7 +2005,7 @@
      "cell": "012856"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2014,7 +2014,7 @@
    "off": "012E46",
    "len": 4,
    "jp": "かぶそ{end}",
-   "en": "",
+   "en": "Kabuso{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2022,7 +2022,7 @@
      "cell": "012858"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2031,7 +2031,7 @@
    "off": "012E4A",
    "len": 6,
    "jp": "呼び子{end}",
-   "en": "",
+   "en": "Yobiko{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2039,7 +2039,7 @@
      "cell": "01285A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2048,7 +2048,7 @@
    "off": "012E50",
    "len": 6,
    "jp": "山じじい{end}",
-   "en": "",
+   "en": "Yamajiji{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2056,7 +2056,7 @@
      "cell": "01285C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2065,7 +2065,7 @@
    "off": "012E56",
    "len": 6,
    "jp": "ひょうすえ{end}",
-   "en": "",
+   "en": "Hyosue{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2073,7 +2073,7 @@
      "cell": "01285E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2082,7 +2082,7 @@
    "off": "012E5C",
    "len": 6,
    "jp": "ひょうとく{end}",
-   "en": "",
+   "en": "Hyotoku{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2090,7 +2090,7 @@
      "cell": "012860"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2099,7 +2099,7 @@
    "off": "012E62",
    "len": 6,
    "jp": "手の目{end}",
-   "en": "",
+   "en": "Te-no-me{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2107,7 +2107,7 @@
      "cell": "012862"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2116,7 +2116,7 @@
    "off": "012E68",
    "len": 7,
    "jp": "砂かけ婆{end}",
-   "en": "",
+   "en": "Sunakake-baba{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2124,7 +2124,7 @@
      "cell": "012864"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2133,7 +2133,7 @@
    "off": "012E6F",
    "len": 3,
    "jp": "ザン{end}",
-   "en": "",
+   "en": "Zan{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2141,7 +2141,7 @@
      "cell": "012866"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2150,7 +2150,7 @@
    "off": "012E72",
    "len": 7,
    "jp": "こなきじじい{end}",
-   "en": "",
+   "en": "Konaki-jiji{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2158,7 +2158,7 @@
      "cell": "012868"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2167,7 +2167,7 @@
    "off": "012E79",
    "len": 9,
    "jp": "岩魚坊主{end}",
-   "en": "",
+   "en": "Iwana-bozu{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2175,7 +2175,7 @@
      "cell": "01286A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2184,7 +2184,7 @@
    "off": "012E82",
    "len": 8,
    "jp": "小豆洗い{end}",
-   "en": "",
+   "en": "Azukiarai{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2192,7 +2192,7 @@
      "cell": "01286C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2201,7 +2201,7 @@
    "off": "012E8A",
    "len": 6,
    "jp": "油すまし{end}",
-   "en": "",
+   "en": "Abura-sumashi{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2209,7 +2209,7 @@
      "cell": "01286E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2218,7 +2218,7 @@
    "off": "012E90",
    "len": 4,
    "jp": "雨女{end}",
-   "en": "",
+   "en": "Ame-onna{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2226,7 +2226,7 @@
      "cell": "012870"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2235,7 +2235,7 @@
    "off": "012E94",
    "len": 10,
    "jp": "お歯黒べったり{end}",
-   "en": "",
+   "en": "Ohaguro-bettari{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2243,7 +2243,7 @@
      "cell": "012872"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2252,7 +2252,7 @@
    "off": "012E9E",
    "len": 5,
    "jp": "なまはげ{end}",
-   "en": "",
+   "en": "Namahage{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2260,7 +2260,7 @@
      "cell": "012874"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2269,7 +2269,7 @@
    "off": "012EA3",
    "len": 4,
    "jp": "オゴメ{end}",
-   "en": "",
+   "en": "Ogome{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2277,7 +2277,7 @@
      "cell": "012876"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2286,7 +2286,7 @@
    "off": "012EA7",
    "len": 7,
    "jp": "化けぞうり{end}",
-   "en": "",
+   "en": "Bake-zori{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2294,7 +2294,7 @@
      "cell": "012878"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2303,7 +2303,7 @@
    "off": "012EAE",
    "len": 5,
    "jp": "カシャボ{end}",
-   "en": "",
+   "en": "Kashabo{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2311,7 +2311,7 @@
      "cell": "01287A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2320,7 +2320,7 @@
    "off": "012EB3",
    "len": 7,
    "jp": "コロポックル{end}",
-   "en": "",
+   "en": "Koropokkuru{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2328,7 +2328,7 @@
      "cell": "01287C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2337,7 +2337,7 @@
    "off": "012EBA",
    "len": 3,
    "jp": "オボ{end}",
-   "en": "",
+   "en": "Obo{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2345,7 +2345,7 @@
      "cell": "01287E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2354,7 +2354,7 @@
    "off": "012EBD",
    "len": 5,
    "jp": "鬼火{end}",
-   "en": "",
+   "en": "Onibi{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2362,7 +2362,7 @@
      "cell": "012880"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2371,7 +2371,7 @@
    "off": "012EC2",
    "len": 3,
    "jp": "ガマ{end}",
-   "en": "",
+   "en": "Gama{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2379,7 +2379,7 @@
      "cell": "012882"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2388,7 +2388,7 @@
    "off": "012EC5",
    "len": 7,
    "jp": " な し  {end}",
-   "en": "",
+   "en": " None{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2396,7 +2396,7 @@
      "cell": "012884"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2762,7 +2762,7 @@
    "off": "01316E",
    "len": 9,
    "jp": "      竜{end}",
-   "en": "",
+   "en": "            Ryu{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2770,7 +2770,7 @@
      "cell": "0128B0"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2779,7 +2779,7 @@
    "off": "013177",
    "len": 8,
    "jp": "    みずち{end}",
-   "en": "",
+   "en": "        Mizuchi{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2787,7 +2787,7 @@
      "cell": "0128B2"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2796,7 +2796,7 @@
    "off": "01317F",
    "len": 10,
    "jp": "     牛鬼{end}",
-   "en": "",
+   "en": "          Gyuki{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2804,7 +2804,7 @@
      "cell": "0128B4"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2813,7 +2813,7 @@
    "off": "013189",
    "len": 9,
    "jp": "  化けくじら{end}",
-   "en": "",
+   "en": "    Bake-kujira{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2821,7 +2821,7 @@
      "cell": "0128B6"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2830,7 +2830,7 @@
    "off": "013192",
    "len": 8,
    "jp": " がしゃどくろ{end}",
-   "en": "",
+   "en": "    Gashadokuro{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2838,7 +2838,7 @@
      "cell": "0128B8"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2847,7 +2847,7 @@
    "off": "01319A",
    "len": 9,
    "jp": "    大だこ{end}",
-   "en": "",
+   "en": "          Odako{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2855,7 +2855,7 @@
      "cell": "0128BA"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2864,7 +2864,7 @@
    "off": "0131A3",
    "len": 9,
    "jp": "    土グモ{end}",
-   "en": "",
+   "en": "     Tsuchigumo{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2872,7 +2872,7 @@
      "cell": "0128BC"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2881,7 +2881,7 @@
    "off": "0131AC",
    "len": 8,
    "jp": "   おとろし{end}",
-   "en": "",
+   "en": "       Otoroshi{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2889,7 +2889,7 @@
      "cell": "0128BE"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2898,7 +2898,7 @@
    "off": "0131B4",
    "len": 8,
    "jp": "    きりん{end}",
-   "en": "",
+   "en": "          Kirin{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2906,7 +2906,7 @@
      "cell": "0128C0"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2915,7 +2915,7 @@
    "off": "0131BC",
    "len": 8,
    "jp": "    バサン{end}",
-   "en": "",
+   "en": "          Basan{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2923,7 +2923,7 @@
      "cell": "0128C2"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2932,7 +2932,7 @@
    "off": "0131C4",
    "len": 10,
    "jp": "     百足{end}",
-   "en": "",
+   "en": "         Mukade{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2940,7 +2940,7 @@
      "cell": "0128C4"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2949,7 +2949,7 @@
    "off": "0131CE",
    "len": 11,
    "jp": "    一目連{end}",
-   "en": "",
+   "en": "    Ichimokuren{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2957,7 +2957,7 @@
      "cell": "0128C6"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2966,7 +2966,7 @@
    "off": "0131D9",
    "len": 9,
    "jp": "    大グモ{end}",
-   "en": "",
+   "en": "          Ogumo{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2974,7 +2974,7 @@
      "cell": "0128C8"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2983,7 +2983,7 @@
    "off": "0131E2",
    "len": 10,
    "jp": "     蛇神{end}",
-   "en": "",
+   "en": "         Jashin{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2991,7 +2991,7 @@
      "cell": "0128CA"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3000,7 +3000,7 @@
    "off": "0131EC",
    "len": 10,
    "jp": "     清姫{end}",
-   "en": "",
+   "en": "       Kiyohime{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3008,7 +3008,7 @@
      "cell": "0128CC"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3017,7 +3017,7 @@
    "off": "0131F6",
    "len": 10,
    "jp": "     木霊{end}",
-   "en": "",
+   "en": "         Kodama{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3025,7 +3025,7 @@
      "cell": "0128CE"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3034,7 +3034,7 @@
    "off": "013200",
    "len": 8,
    "jp": " たんころりん{end}",
-   "en": "",
+   "en": "     Tankororin{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3042,7 +3042,7 @@
      "cell": "0128D0"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3051,7 +3051,7 @@
    "off": "013208",
    "len": 10,
    "jp": "  一本ダタラ{end}",
-   "en": "",
+   "en": "   Ippon-datara{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3059,7 +3059,7 @@
      "cell": "0128D2"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3068,7 +3068,7 @@
    "off": "013212",
    "len": 8,
    "jp": " ぬらりひょん{end}",
-   "en": "",
+   "en": "     Nurarihyon{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3076,7 +3076,7 @@
      "cell": "0128D4"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3085,7 +3085,7 @@
    "off": "01321A",
    "len": 10,
    "jp": "     磯女{end}",
-   "en": "",
+   "en": "       Iso-onna{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3093,7 +3093,7 @@
      "cell": "0128D6"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3102,7 +3102,7 @@
    "off": "013224",
    "len": 9,
    "jp": "   おぼろ車{end}",
-   "en": "",
+   "en": "   Oboro-guruma{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3110,7 +3110,7 @@
      "cell": "0128D8"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3119,7 +3119,7 @@
    "off": "01322D",
    "len": 10,
    "jp": "   かに坊主{end}",
-   "en": "",
+   "en": "      Kani-bozu{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3127,7 +3127,7 @@
      "cell": "0128DA"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3136,7 +3136,7 @@
    "off": "013237",
    "len": 9,
    "jp": "   大かむろ{end}",
-   "en": "",
+   "en": "        Okamuro{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3144,7 +3144,7 @@
      "cell": "0128DC"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3153,7 +3153,7 @@
    "off": "013240",
    "len": 11,
    "jp": "    泥田坊{end}",
-   "en": "",
+   "en": "       Dorotabo{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3161,7 +3161,7 @@
      "cell": "0128DE"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3170,7 +3170,7 @@
    "off": "01324B",
    "len": 12,
    "jp": "   一目入道{end}",
-   "en": "",
+   "en": "Hitotsume-nyudo{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3178,7 +3178,7 @@
      "cell": "0128E0"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3187,7 +3187,7 @@
    "off": "013257",
    "len": 9,
    "jp": "   白うねり{end}",
-   "en": "",
+   "en": "     Shirouneri{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3195,7 +3195,7 @@
      "cell": "0128E2"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3204,7 +3204,7 @@
    "off": "013260",
    "len": 10,
    "jp": "     百目{end}",
-   "en": "",
+   "en": "        Hyakume{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3212,7 +3212,7 @@
      "cell": "0128E4"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3221,7 +3221,7 @@
    "off": "01326A",
    "len": 8,
    "jp": "     ぬえ{end}",
-   "en": "",
+   "en": "            Nue{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3229,7 +3229,7 @@
      "cell": "0128E6"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3238,7 +3238,7 @@
    "off": "013272",
    "len": 10,
    "jp": "     網切{end}",
-   "en": "",
+   "en": "        Amikiri{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3246,7 +3246,7 @@
      "cell": "0128E8"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3255,7 +3255,7 @@
    "off": "01327C",
    "len": 8,
    "jp": "     ばく{end}",
-   "en": "",
+   "en": "           Baku{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3263,7 +3263,7 @@
      "cell": "0128EA"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3272,7 +3272,7 @@
    "off": "013284",
    "len": 11,
    "jp": "    輪入道{end}",
-   "en": "",
+   "en": "        Wanyudo{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3280,7 +3280,7 @@
      "cell": "0128EC"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3289,7 +3289,7 @@
    "off": "01328F",
    "len": 11,
    "jp": "    雲外鏡{end}",
-   "en": "",
+   "en": "       Ungaikyo{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3297,7 +3297,7 @@
      "cell": "0128EE"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3306,7 +3306,7 @@
    "off": "01329A",
    "len": 8,
    "jp": "   ぬりかべ{end}",
-   "en": "",
+   "en": "       Nurikabe{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3314,7 +3314,7 @@
      "cell": "0128F0"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3323,7 +3323,7 @@
    "off": "0132A2",
    "len": 11,
    "jp": "    万年竹{end}",
-   "en": "",
+   "en": "     Mannendake{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3331,7 +3331,7 @@
      "cell": "0128F2"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3340,7 +3340,7 @@
    "off": "0132AD",
    "len": 10,
    "jp": "     川熊{end}",
-   "en": "",
+   "en": "       Kawakuma{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3348,7 +3348,7 @@
      "cell": "0128F4"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3357,7 +3357,7 @@
    "off": "0132B7",
    "len": 12,
    "jp": "   一反木綿{end}",
-   "en": "",
+   "en": "    Ittan-momen{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3365,7 +3365,7 @@
      "cell": "0128F6"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3374,7 +3374,7 @@
    "off": "0132C3",
    "len": 8,
    "jp": "   かみきり{end}",
-   "en": "",
+   "en": "       Kamikiri{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3382,7 +3382,7 @@
      "cell": "0128F8"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3391,7 +3391,7 @@
    "off": "0132CB",
    "len": 10,
    "jp": "     川姫{end}",
-   "en": "",
+   "en": "       Kawahime{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3399,7 +3399,7 @@
      "cell": "0128FA"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3408,7 +3408,7 @@
    "off": "0132D5",
    "len": 8,
    "jp": "  かまいたち{end}",
-   "en": "",
+   "en": "     Kamaitachi{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3416,7 +3416,7 @@
      "cell": "0128FC"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3425,7 +3425,7 @@
    "off": "0132DD",
    "len": 11,
    "jp": "    白坊主{end}",
-   "en": "",
+   "en": "      Shirobozu{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3433,7 +3433,7 @@
      "cell": "0128FE"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3442,7 +3442,7 @@
    "off": "0132E8",
    "len": 10,
    "jp": "    朱の盆{end}",
-   "en": "",
+   "en": "     Shu-no-bon{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3450,7 +3450,7 @@
      "cell": "012900"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3459,7 +3459,7 @@
    "off": "0132F2",
    "len": 8,
    "jp": " ぬっぺふほふ{end}",
-   "en": "",
+   "en": "    Nuppefuhofu{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3467,7 +3467,7 @@
      "cell": "012902"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3476,7 +3476,7 @@
    "off": "0132FA",
    "len": 9,
    "jp": "   キツネ火{end}",
-   "en": "",
+   "en": "      Kitsunebi{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3484,7 +3484,7 @@
      "cell": "012904"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3493,7 +3493,7 @@
    "off": "013303",
    "len": 9,
    "jp": "    うば火{end}",
-   "en": "",
+   "en": "          Ubabi{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3501,7 +3501,7 @@
      "cell": "012906"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3510,7 +3510,7 @@
    "off": "01330C",
    "len": 10,
    "jp": "  がんぎ小僧{end}",
-   "en": "",
+   "en": "     Gangi-kozo{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3518,7 +3518,7 @@
      "cell": "012908"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3527,7 +3527,7 @@
    "off": "013316",
    "len": 8,
    "jp": "  やたがらす{end}",
-   "en": "",
+   "en": "     Yatagarasu{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3535,7 +3535,7 @@
      "cell": "01290A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3544,7 +3544,7 @@
    "off": "01331E",
    "len": 10,
    "jp": "    枕返し{end}",
-   "en": "",
+   "en": "   Makuragaeshi{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3552,7 +3552,7 @@
      "cell": "01290C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3561,7 +3561,7 @@
    "off": "013328",
    "len": 8,
    "jp": "    さがり{end}",
-   "en": "",
+   "en": "         Sagari{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3569,7 +3569,7 @@
      "cell": "01290E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3578,7 +3578,7 @@
    "off": "013330",
    "len": 8,
    "jp": " あまのじゃく{end}",
-   "en": "",
+   "en": "      Amanojaku{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3586,7 +3586,7 @@
      "cell": "012910"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3595,7 +3595,7 @@
    "off": "013338",
    "len": 8,
    "jp": "     せこ{end}",
-   "en": "",
+   "en": "           Seko{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3603,7 +3603,7 @@
      "cell": "012912"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3612,7 +3612,7 @@
    "off": "013340",
    "len": 8,
    "jp": "    かぶそ{end}",
-   "en": "",
+   "en": "         Kabuso{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3620,7 +3620,7 @@
      "cell": "012914"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3629,7 +3629,7 @@
    "off": "013348",
    "len": 10,
    "jp": "    呼び子{end}",
-   "en": "",
+   "en": "         Yobiko{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3637,7 +3637,7 @@
      "cell": "012916"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3646,7 +3646,7 @@
    "off": "013352",
    "len": 9,
    "jp": "   山じじい{end}",
-   "en": "",
+   "en": "       Yamajiji{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3654,7 +3654,7 @@
      "cell": "012918"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3663,7 +3663,7 @@
    "off": "01335B",
    "len": 8,
    "jp": "  ひょうすえ{end}",
-   "en": "",
+   "en": "         Hyosue{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3671,7 +3671,7 @@
      "cell": "01291A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3680,7 +3680,7 @@
    "off": "013363",
    "len": 8,
    "jp": "  ひょうとく{end}",
-   "en": "",
+   "en": "        Hyotoku{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3688,7 +3688,7 @@
      "cell": "01291C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3697,7 +3697,7 @@
    "off": "01336B",
    "len": 10,
    "jp": "    手の目{end}",
-   "en": "",
+   "en": "       Te-no-me{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3705,7 +3705,7 @@
      "cell": "01291E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3714,7 +3714,7 @@
    "off": "013375",
    "len": 10,
    "jp": "   砂かけ婆{end}",
-   "en": "",
+   "en": "  Sunakake-baba{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3722,7 +3722,7 @@
      "cell": "012920"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3731,7 +3731,7 @@
    "off": "01337F",
    "len": 8,
    "jp": "     ザン{end}",
-   "en": "",
+   "en": "            Zan{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3739,7 +3739,7 @@
      "cell": "012922"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3748,7 +3748,7 @@
    "off": "013387",
    "len": 8,
    "jp": " こなきじじい{end}",
-   "en": "",
+   "en": "    Konaki-jiji{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3756,7 +3756,7 @@
      "cell": "012924"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3765,7 +3765,7 @@
    "off": "01338F",
    "len": 12,
    "jp": "   岩魚坊主{end}",
-   "en": "",
+   "en": "     Iwana-bozu{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3773,7 +3773,7 @@
      "cell": "012926"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3782,7 +3782,7 @@
    "off": "01339B",
    "len": 11,
    "jp": "   小豆洗い{end}",
-   "en": "",
+   "en": "      Azukiarai{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3790,7 +3790,7 @@
      "cell": "012928"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3799,7 +3799,7 @@
    "off": "0133A6",
    "len": 9,
    "jp": "   油すまし{end}",
-   "en": "",
+   "en": "  Abura-sumashi{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3807,7 +3807,7 @@
      "cell": "01292A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3816,7 +3816,7 @@
    "off": "0133AF",
    "len": 9,
    "jp": "     雨女{end}",
-   "en": "",
+   "en": "       Ame-onna{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3824,7 +3824,7 @@
      "cell": "01292C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3833,7 +3833,7 @@
    "off": "0133B8",
    "len": 10,
    "jp": "お歯黒べったり{end}",
-   "en": "",
+   "en": "Ohaguro-bettari{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3841,7 +3841,7 @@
      "cell": "01292E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3850,7 +3850,7 @@
    "off": "0133C2",
    "len": 8,
    "jp": "   なまはげ{end}",
-   "en": "",
+   "en": "       Namahage{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3858,7 +3858,7 @@
      "cell": "012930"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3867,7 +3867,7 @@
    "off": "0133CA",
    "len": 8,
    "jp": "    オゴメ{end}",
-   "en": "",
+   "en": "          Ogome{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3875,7 +3875,7 @@
      "cell": "012932"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3884,7 +3884,7 @@
    "off": "0133D2",
    "len": 9,
    "jp": "  化けぞうり{end}",
-   "en": "",
+   "en": "      Bake-zori{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3892,7 +3892,7 @@
      "cell": "012934"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3901,7 +3901,7 @@
    "off": "0133DB",
    "len": 8,
    "jp": "   カシャボ{end}",
-   "en": "",
+   "en": "        Kashabo{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3909,7 +3909,7 @@
      "cell": "012936"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3918,7 +3918,7 @@
    "off": "0133E3",
    "len": 8,
    "jp": " コロポックル{end}",
-   "en": "",
+   "en": "    Koropokkuru{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3926,7 +3926,7 @@
      "cell": "012938"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3935,7 +3935,7 @@
    "off": "0133EB",
    "len": 8,
    "jp": "     オボ{end}",
-   "en": "",
+   "en": "            Obo{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3943,7 +3943,7 @@
      "cell": "01293A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3952,7 +3952,7 @@
    "off": "0133F3",
    "len": 10,
    "jp": "     鬼火{end}",
-   "en": "",
+   "en": "          Onibi{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3960,7 +3960,7 @@
      "cell": "01293C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3969,7 +3969,7 @@
    "off": "0133FD",
    "len": 8,
    "jp": "     ガマ{end}",
-   "en": "",
+   "en": "           Gama{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -3977,7 +3977,7 @@
      "cell": "01293E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6757,7 +6757,7 @@
    "off": "0142C4",
    "len": 5,
    "jp": "ごう雷{end}",
-   "en": "",
+   "en": "Thunderclap{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6765,7 +6765,7 @@
      "cell": "012A86"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6774,7 +6774,7 @@
    "off": "0142C9",
    "len": 6,
    "jp": "しんきろう{end}",
-   "en": "",
+   "en": "Mirage{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6782,7 +6782,7 @@
      "cell": "012A88"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6791,7 +6791,7 @@
    "off": "0142CF",
    "len": 7,
    "jp": "子牛鬼{end}",
-   "en": "",
+   "en": "Little Gyuki{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6799,7 +6799,7 @@
      "cell": "012A8A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6808,7 +6808,7 @@
    "off": "0142D6",
    "len": 6,
    "jp": "骨かなづち{end}",
-   "en": "",
+   "en": "Bone Hammer{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6816,7 +6816,7 @@
      "cell": "012A8C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6825,7 +6825,7 @@
    "off": "0142DC",
    "len": 4,
    "jp": "骨なげ{end}",
-   "en": "",
+   "en": "Bone Toss{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6833,7 +6833,7 @@
      "cell": "012A8E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6842,7 +6842,7 @@
    "off": "0142E0",
    "len": 6,
    "jp": "大あらし{end}",
-   "en": "",
+   "en": "Great Storm{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6850,7 +6850,7 @@
      "cell": "012A90"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6859,7 +6859,7 @@
    "off": "0142E6",
    "len": 7,
    "jp": "しばりつける{end}",
-   "en": "",
+   "en": "Bind{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6867,7 +6867,7 @@
      "cell": "012A92"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6876,7 +6876,7 @@
    "off": "0142ED",
    "len": 6,
    "jp": "おしつぶす{end}",
-   "en": "",
+   "en": "Crush{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6884,7 +6884,7 @@
      "cell": "012A94"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6893,7 +6893,7 @@
    "off": "0142F3",
    "len": 8,
    "jp": "天災せんこく{end}",
-   "en": "",
+   "en": "Doom Decree{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6901,7 +6901,7 @@
      "cell": "012A96"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6910,7 +6910,7 @@
    "off": "0142FB",
    "len": 8,
    "jp": "炎のおたけび{end}",
-   "en": "",
+   "en": "Fire Roar{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6918,7 +6918,7 @@
      "cell": "012A98"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6927,7 +6927,7 @@
    "off": "014303",
    "len": 5,
    "jp": "かみつく{end}",
-   "en": "",
+   "en": "Bite{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6935,7 +6935,7 @@
      "cell": "012A9A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6944,7 +6944,7 @@
    "off": "014308",
    "len": 4,
    "jp": "暴風{end}",
-   "en": "",
+   "en": "Gale{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6952,7 +6952,7 @@
      "cell": "012A9C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6961,7 +6961,7 @@
    "off": "01430C",
    "len": 3,
    "jp": "吸血{end}",
-   "en": "",
+   "en": "Bloodsuck{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6969,7 +6969,7 @@
      "cell": "012A9E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6978,7 +6978,7 @@
    "off": "01430F",
    "len": 4,
    "jp": "しっぽ{end}",
-   "en": "",
+   "en": "Tail Whip{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -6986,7 +6986,7 @@
      "cell": "012AA0"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6995,7 +6995,7 @@
    "off": "014313",
    "len": 6,
    "jp": "こいの炎{end}",
-   "en": "",
+   "en": "Flame of Love{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7003,7 +7003,7 @@
      "cell": "012AA2"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7012,7 +7012,7 @@
    "off": "014319",
    "len": 7,
    "jp": "森のいかり{end}",
-   "en": "",
+   "en": "Forest's Wrath{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7020,7 +7020,7 @@
      "cell": "012AA4"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7029,7 +7029,7 @@
    "off": "014320",
    "len": 6,
    "jp": "カキつぶて{end}",
-   "en": "",
+   "en": "Persimmon Pelt{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7037,7 +7037,7 @@
      "cell": "012AA6"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7046,7 +7046,7 @@
    "off": "014326",
    "len": 5,
    "jp": "ふみつけ{end}",
-   "en": "",
+   "en": "Stomp{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7054,7 +7054,7 @@
      "cell": "012AA8"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7063,7 +7063,7 @@
    "off": "01432B",
    "len": 10,
    "jp": "仲間にならんか{end}",
-   "en": "",
+   "en": "Join Us!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7071,7 +7071,7 @@
      "cell": "012AAA"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7080,7 +7080,7 @@
    "off": "014335",
    "len": 3,
    "jp": "吸血{end}",
-   "en": "",
+   "en": "Bloodsuck{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7088,7 +7088,7 @@
      "cell": "012AAC"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7097,7 +7097,7 @@
    "off": "014338",
    "len": 6,
    "jp": "石になれ{end}",
-   "en": "",
+   "en": "Turn to Stone!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7105,7 +7105,7 @@
      "cell": "012AAE"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7114,7 +7114,7 @@
    "off": "01433E",
    "len": 6,
    "jp": "大ばさみ{end}",
-   "en": "",
+   "en": "Giant Pincers{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7122,7 +7122,7 @@
      "cell": "012AB0"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7131,7 +7131,7 @@
    "off": "014344",
    "len": 4,
    "jp": "ほえる{end}",
-   "en": "",
+   "en": "Howl{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7139,7 +7139,7 @@
      "cell": "012AB2"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7148,7 +7148,7 @@
    "off": "014348",
    "len": 8,
    "jp": "まっ赤な泥{end}",
-   "en": "",
+   "en": "Crimson Mud{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7156,7 +7156,7 @@
      "cell": "012AB4"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7165,7 +7165,7 @@
    "off": "014350",
    "len": 5,
    "jp": "怪力{end}",
-   "en": "",
+   "en": "Brute Force{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7173,7 +7173,7 @@
      "cell": "012AB6"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7182,7 +7182,7 @@
    "off": "014355",
    "len": 8,
    "jp": "くさったにおい{end}",
-   "en": "",
+   "en": "Rotten Stench{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7190,7 +7190,7 @@
      "cell": "012AB8"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7199,7 +7199,7 @@
    "off": "01435D",
    "len": 8,
    "jp": "百目とばし{end}",
-   "en": "",
+   "en": "Hyakume Volley{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7207,7 +7207,7 @@
      "cell": "012ABA"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7216,7 +7216,7 @@
    "off": "014365",
    "len": 5,
    "jp": "かみつく{end}",
-   "en": "",
+   "en": "Bite{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7224,7 +7224,7 @@
      "cell": "012ABC"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7233,7 +7233,7 @@
    "off": "01436A",
    "len": 4,
    "jp": "はさみ{end}",
-   "en": "",
+   "en": "Snip{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7241,7 +7241,7 @@
      "cell": "012ABE"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7250,7 +7250,7 @@
    "off": "01436E",
    "len": 7,
    "jp": "ゆめを食うぞ{end}",
-   "en": "",
+   "en": "Dream Eater!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7258,7 +7258,7 @@
      "cell": "012AC0"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7267,7 +7267,7 @@
    "off": "014375",
    "len": 5,
    "jp": "ひき逃げ{end}",
-   "en": "",
+   "en": "Hit and Run{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7275,7 +7275,7 @@
      "cell": "012AC2"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7284,7 +7284,7 @@
    "off": "01437A",
    "len": 7,
    "jp": "フウコン鏡{end}",
-   "en": "",
+   "en": "Soul Mirror{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7292,7 +7292,7 @@
      "cell": "012AC4"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7301,7 +7301,7 @@
    "off": "014381",
    "len": 5,
    "jp": "ぬりこむ{end}",
-   "en": "",
+   "en": "Wall In{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7309,7 +7309,7 @@
      "cell": "012AC6"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7318,7 +7318,7 @@
    "off": "014386",
    "len": 6,
    "jp": "キュウセイ{end}",
-   "en": "",
+   "en": "Life Drain{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7326,7 +7326,7 @@
      "cell": "012AC8"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7335,7 +7335,7 @@
    "off": "01438C",
    "len": 7,
    "jp": "てっぽう水{end}",
-   "en": "",
+   "en": "Flash Flood{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7343,7 +7343,7 @@
      "cell": "012ACA"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7352,7 +7352,7 @@
    "off": "014393",
    "len": 5,
    "jp": "まきつく{end}",
-   "en": "",
+   "en": "Coil{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7360,7 +7360,7 @@
      "cell": "012ACC"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7369,7 +7369,7 @@
    "off": "014398",
    "len": 4,
    "jp": "はさみ{end}",
-   "en": "",
+   "en": "Snip{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7377,7 +7377,7 @@
      "cell": "012ACE"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7386,7 +7386,7 @@
    "off": "01439C",
    "len": 7,
    "jp": "命をください{end}",
-   "en": "",
+   "en": "Give Me Life{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7394,7 +7394,7 @@
      "cell": "012AD0"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7403,7 +7403,7 @@
    "off": "0143A3",
    "len": 5,
    "jp": "大鎌{end}",
-   "en": "",
+   "en": "Great Sickle{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7411,7 +7411,7 @@
      "cell": "012AD2"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7420,7 +7420,7 @@
    "off": "0143A8",
    "len": 6,
    "jp": "かまいたち{end}",
-   "en": "",
+   "en": "Kamaitachi{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7428,7 +7428,7 @@
      "cell": "012AD4"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7437,7 +7437,7 @@
    "off": "0143AE",
    "len": 9,
    "jp": "こんなかおかい？{end}",
-   "en": "",
+   "en": "This Face?{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7445,7 +7445,7 @@
      "cell": "012AD6"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7454,7 +7454,7 @@
    "off": "0143B7",
    "len": 5,
    "jp": "肉つぶて{end}",
-   "en": "",
+   "en": "Flesh Pelt{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7462,7 +7462,7 @@
      "cell": "012AD8"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7471,7 +7471,7 @@
    "off": "0143BC",
    "len": 5,
    "jp": "火炎{end}",
-   "en": "",
+   "en": "Flame{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7479,7 +7479,7 @@
      "cell": "012ADA"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7488,7 +7488,7 @@
    "off": "0143C1",
    "len": 5,
    "jp": "火炎{end}",
-   "en": "",
+   "en": "Flame{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7496,7 +7496,7 @@
      "cell": "012ADC"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7505,7 +7505,7 @@
    "off": "0143C6",
    "len": 7,
    "jp": "バリバリ食う{end}",
-   "en": "",
+   "en": "Crunch Munch{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7513,7 +7513,7 @@
      "cell": "012ADE"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7522,7 +7522,7 @@
    "off": "0143CD",
    "len": 5,
    "jp": "くちばし{end}",
-   "en": "",
+   "en": "Beak{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7530,7 +7530,7 @@
      "cell": "012AE0"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7539,7 +7539,7 @@
    "off": "0143D2",
    "len": 6,
    "jp": "ねむり砂{end}",
-   "en": "",
+   "en": "Sleep Sand{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7547,7 +7547,7 @@
      "cell": "012AE2"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7556,7 +7556,7 @@
    "off": "0143D8",
    "len": 8,
    "jp": "あたまわるぞ！{end}",
-   "en": "",
+   "en": "Skull Crack!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7564,7 +7564,7 @@
      "cell": "012AE4"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7573,7 +7573,7 @@
    "off": "0143E0",
    "len": 5,
    "jp": "怪力{end}",
-   "en": "",
+   "en": "Brute Force{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7581,7 +7581,7 @@
      "cell": "012AE6"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7590,7 +7590,7 @@
    "off": "0143E5",
    "len": 5,
    "jp": "石なげ{end}",
-   "en": "",
+   "en": "Stone Toss{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7598,7 +7598,7 @@
      "cell": "012AE8"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7607,7 +7607,7 @@
    "off": "0143EA",
    "len": 7,
    "jp": "ひとりズモウ{end}",
-   "en": "",
+   "en": "Solo Sumo{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7615,7 +7615,7 @@
      "cell": "012AEA"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7624,7 +7624,7 @@
    "off": "0143F1",
    "len": 7,
    "jp": "死へのさそい{end}",
-   "en": "",
+   "en": "Call of Death{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7632,7 +7632,7 @@
      "cell": "012AEC"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7641,7 +7641,7 @@
    "off": "0143F8",
    "len": 5,
    "jp": "むさぼる{end}",
-   "en": "",
+   "en": "Devour{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7649,7 +7649,7 @@
      "cell": "012AEE"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7658,7 +7658,7 @@
    "off": "0143FD",
    "len": 6,
    "jp": "かっぱらい{end}",
-   "en": "",
+   "en": "Snatch{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7666,7 +7666,7 @@
      "cell": "012AF0"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7675,7 +7675,7 @@
    "off": "014403",
    "len": 5,
    "jp": "ゼニなげ{end}",
-   "en": "",
+   "en": "Coin Toss{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7683,7 +7683,7 @@
      "cell": "012AF2"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7692,7 +7692,7 @@
    "off": "014408",
    "len": 8,
    "jp": "手をいただく{end}",
-   "en": "",
+   "en": "Take a Hand{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7700,7 +7700,7 @@
      "cell": "012AF4"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7709,7 +7709,7 @@
    "off": "014410",
    "len": 5,
    "jp": "砂かけ{end}",
-   "en": "",
+   "en": "Sand Toss{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7717,7 +7717,7 @@
      "cell": "012AF6"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7726,7 +7726,7 @@
    "off": "014415",
    "len": 8,
    "jp": "ツナミせんこく{end}",
-   "en": "",
+   "en": "Tsunami Warning{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7734,7 +7734,7 @@
      "cell": "012AF8"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7743,7 +7743,7 @@
    "off": "01441D",
    "len": 5,
    "jp": "だきつく{end}",
-   "en": "",
+   "en": "Cling{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7751,7 +7751,7 @@
      "cell": "012AFA"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7760,7 +7760,7 @@
    "off": "014422",
    "len": 5,
    "jp": "せっぽう{end}",
-   "en": "",
+   "en": "Sermon{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7768,7 +7768,7 @@
      "cell": "012AFC"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7777,7 +7777,7 @@
    "off": "014427",
    "len": 7,
    "jp": "小豆なげ{end}",
-   "en": "",
+   "en": "Bean Toss{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7785,7 +7785,7 @@
      "cell": "012AFE"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7794,7 +7794,7 @@
    "off": "01442E",
    "len": 6,
    "jp": "すべり油{end}",
-   "en": "",
+   "en": "Slick Oil{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7802,7 +7802,7 @@
      "cell": "012B00"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7811,7 +7811,7 @@
    "off": "014434",
    "len": 4,
    "jp": "ごう雨{end}",
-   "en": "",
+   "en": "Downpour{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7819,7 +7819,7 @@
      "cell": "012B02"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7828,7 +7828,7 @@
    "off": "014438",
    "len": 8,
    "jp": "あたしキレイ？{end}",
-   "en": "",
+   "en": "Am I Pretty?{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7836,7 +7836,7 @@
      "cell": "012B04"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7845,7 +7845,7 @@
    "off": "014440",
    "len": 6,
    "jp": "ほうちょう{end}",
-   "en": "",
+   "en": "Kitchen Knife{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7853,7 +7853,7 @@
      "cell": "012B06"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7862,7 +7862,7 @@
    "off": "014446",
    "len": 7,
    "jp": "オゴメわらい{end}",
-   "en": "",
+   "en": "Ogome Cackle{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7870,7 +7870,7 @@
      "cell": "012B08"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7879,7 +7879,7 @@
    "off": "01444D",
    "len": 8,
    "jp": "ゆかいなおどり{end}",
-   "en": "",
+   "en": "Merry Dance{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7887,7 +7887,7 @@
      "cell": "012B0A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7896,7 +7896,7 @@
    "off": "014455",
    "len": 9,
    "jp": "あそんでくれよう{end}",
-   "en": "",
+   "en": "Play With Me!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7904,7 +7904,7 @@
      "cell": "012B0C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7913,7 +7913,7 @@
    "off": "01445E",
    "len": 7,
    "jp": "石をなげる{end}",
-   "en": "",
+   "en": "Throw Stones{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7921,7 +7921,7 @@
      "cell": "012B0E"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7930,7 +7930,7 @@
    "off": "014465",
    "len": 6,
    "jp": "からみつく{end}",
-   "en": "",
+   "en": "Entangle{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7938,7 +7938,7 @@
      "cell": "012B10"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7947,7 +7947,7 @@
    "off": "01446B",
    "len": 5,
    "jp": "火炎{end}",
-   "en": "",
+   "en": "Flame{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7955,7 +7955,7 @@
      "cell": "012B12"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7964,7 +7964,7 @@
    "off": "014470",
    "len": 5,
    "jp": "ねんえき{end}",
-   "en": "",
+   "en": "Slime{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -7972,7 +7972,7 @@
      "cell": "012B14"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {

@@ -72,7 +72,7 @@
    "off": "0250F7",
    "len": 6,
    "jp": "  ス カ{end}",
-   "en": "",
+   "en": "  Dud{end}",
    "slots": [
     {
      "table": "84:D09D",
@@ -80,7 +80,7 @@
      "cell": "02509D"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -89,7 +89,7 @@
    "off": "0250FD",
    "len": 7,
    "jp": "<icon_BE>みつめいし{end}",
-   "en": "",
+   "en": "<icon_BE>Three-Eye Stone{end}",
    "slots": [
     {
      "table": "84:D09D",
@@ -97,7 +97,7 @@
      "cell": "02509F"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -106,7 +106,7 @@
    "off": "025104",
    "len": 7,
    "jp": "<icon_BE>よつめいし{end}",
-   "en": "",
+   "en": "<icon_BE>Four-Eye Stone{end}",
    "slots": [
     {
      "table": "84:D09D",
@@ -114,7 +114,7 @@
      "cell": "0250A1"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -123,7 +123,7 @@
    "off": "02510B",
    "len": 8,
    "jp": "<icon_BE>いつつめいし{end}",
-   "en": "",
+   "en": "<icon_BE>Five-Eye Stone{end}",
    "slots": [
     {
      "table": "84:D09D",
@@ -131,7 +131,7 @@
      "cell": "0250A3"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,7 +140,7 @@
    "off": "025113",
    "len": 7,
    "jp": "<icon_BE>ごのおふだ{end}",
-   "en": "",
+   "en": "<icon_BE>Talisman of 5{end}",
    "slots": [
     {
      "table": "84:D09D",
@@ -148,7 +148,7 @@
      "cell": "0250A5"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -157,7 +157,7 @@
    "off": "02511A",
    "len": 8,
    "jp": "<icon_BE>ろくのおふだ{end}",
-   "en": "",
+   "en": "<icon_BE>Talisman of 6{end}",
    "slots": [
     {
      "table": "84:D09D",
@@ -165,7 +165,7 @@
      "cell": "0250A7"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -174,7 +174,7 @@
    "off": "025122",
    "len": 8,
    "jp": "<icon_BE>ななのおふだ{end}",
-   "en": "",
+   "en": "<icon_BE>Talisman of 7{end}",
    "slots": [
     {
      "table": "84:D09D",
@@ -182,7 +182,7 @@
      "cell": "0250A9"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,7 +191,7 @@
    "off": "02512A",
    "len": 9,
    "jp": "<icon_BE>とびうめのえだ{end}",
-   "en": "",
+   "en": "<icon_BE>Flying Plum Twig{end}",
    "slots": [
     {
      "table": "84:D09D",
@@ -199,7 +199,7 @@
      "cell": "0250AB"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -208,7 +208,7 @@
    "off": "025133",
    "len": 8,
    "jp": "<icon_BE>ひとつめいし{end}",
-   "en": "",
+   "en": "<icon_BE>One-Eye Stone{end}",
    "slots": [
     {
      "table": "84:D09D",
@@ -216,7 +216,7 @@
      "cell": "0250AD"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -225,7 +225,7 @@
    "off": "02513B",
    "len": 9,
    "jp": "<icon_BE>てんそうのいん{end}",
-   "en": "",
+   "en": "<icon_BE>Transfer Seal{end}",
    "slots": [
     {
      "table": "84:D09D",
@@ -233,7 +233,7 @@
      "cell": "0250AF"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,7 +242,7 @@
    "off": "025144",
    "len": 8,
    "jp": "<icon_BE>ひきよせあみ{end}",
-   "en": "",
+   "en": "<icon_BE>Pull-In Net{end}",
    "slots": [
     {
      "table": "84:D09D",
@@ -250,7 +250,7 @@
      "cell": "0250B1"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -259,7 +259,7 @@
    "off": "02514C",
    "len": 9,
    "jp": "<icon_BE>じごくのきっぷ{end}",
-   "en": "",
+   "en": "<icon_BE>Ticket to Hell{end}",
    "slots": [
     {
      "table": "84:D09D",
@@ -267,7 +267,7 @@
      "cell": "0250B3"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -276,7 +276,7 @@
    "off": "025155",
    "len": 8,
    "jp": "<icon_BE>ようきのこな{end}",
-   "en": "",
+   "en": "<icon_BE>Aura Powder{end}",
    "slots": [
     {
      "table": "84:D09D",
@@ -284,7 +284,7 @@
      "cell": "0250B5"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -293,7 +293,7 @@
    "off": "02515D",
    "len": 8,
    "jp": "<icon_BE>ようきのたま{end}",
-   "en": "",
+   "en": "<icon_BE>Aura Orb{end}",
    "slots": [
     {
      "table": "84:D09D",
@@ -301,7 +301,7 @@
      "cell": "0250B7"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -310,7 +310,7 @@
    "off": "025165",
    "len": 8,
    "jp": "<icon_BE>みがわりふだ{end}",
-   "en": "",
+   "en": "<icon_BE>Proxy Talisman{end}",
    "slots": [
     {
      "table": "84:D09D",
@@ -318,7 +318,7 @@
      "cell": "0250B9"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -327,7 +327,7 @@
    "off": "02516D",
    "len": 8,
    "jp": "<icon_BE>めざめのはり{end}",
-   "en": "",
+   "en": "<icon_BE>Waking Needle{end}",
    "slots": [
     {
      "table": "84:D09D",
@@ -335,7 +335,7 @@
      "cell": "0250BB"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -344,7 +344,7 @@
    "off": "025175",
    "len": 7,
    "jp": "<icon_BE>どくけしこ{end}",
-   "en": "",
+   "en": "<icon_BE>Antidote{end}",
    "slots": [
     {
      "table": "84:D09D",
@@ -352,7 +352,7 @@
      "cell": "0250BD"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -361,7 +361,7 @@
    "off": "02517C",
    "len": 9,
    "jp": "<icon_BE>やみのかたまり{end}",
-   "en": "",
+   "en": "<icon_BE>Lump of Darkness{end}",
    "slots": [
     {
      "table": "84:D09D",
@@ -369,7 +369,7 @@
      "cell": "0250BF"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -378,7 +378,7 @@
    "off": "025185",
    "len": 7,
    "jp": "<icon_BE>ちからふだ{end}",
-   "en": "",
+   "en": "<icon_BE>Power Talisman{end}",
    "slots": [
     {
      "table": "84:D09D",
@@ -386,7 +386,7 @@
      "cell": "0250C1"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -395,7 +395,7 @@
    "off": "02518C",
    "len": 9,
    "jp": "<icon_BE>ばけひるのふだ{end}",
-   "en": "",
+   "en": "<icon_BE>Leech Talisman{end}",
    "slots": [
     {
      "table": "84:D09D",
@@ -403,7 +403,7 @@
      "cell": "0250C3"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -412,7 +412,7 @@
    "off": "025195",
    "len": 9,
    "jp": "<icon_BE>ようかいびいむ{end}",
-   "en": "",
+   "en": "<icon_BE>Yokai Beam{end}",
    "slots": [
     {
      "table": "84:D09D",
@@ -420,7 +420,7 @@
      "cell": "0250C5"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -429,7 +429,7 @@
    "off": "02519E",
    "len": 8,
    "jp": "<icon_BE>さそいのはな{end}",
-   "en": "",
+   "en": "<icon_BE>Luring Flower{end}",
    "slots": [
     {
      "table": "84:D09D",
@@ -437,7 +437,7 @@
      "cell": "0250C7"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -446,7 +446,7 @@
    "off": "0251A6",
    "len": 8,
    "jp": "<icon_BE>しんぴのふだ{end}",
-   "en": "",
+   "en": "<icon_BE>Mystic Talisman{end}",
    "slots": [
     {
      "table": "84:D09D",
@@ -454,7 +454,7 @@
      "cell": "0250C9"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -463,7 +463,7 @@
    "off": "0251AE",
    "len": 9,
    "jp": "<icon_BE>さぎのくちばし{end}",
-   "en": "",
+   "en": "<icon_BE>Heron's Beak{end}",
    "slots": [
     {
      "table": "84:D09D",
@@ -471,7 +471,7 @@
      "cell": "0250CB"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -480,7 +480,7 @@
    "off": "0251B7",
    "len": 7,
    "jp": "<icon_BE>とりかぶと{end}",
-   "en": "",
+   "en": "<icon_BE>Wolfsbane{end}",
    "slots": [
     {
      "table": "84:D09D",
@@ -488,7 +488,7 @@
      "cell": "0250CD"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -497,7 +497,7 @@
    "off": "0251BE",
    "len": 8,
    "jp": "<icon_BE>ねむりきのこ{end}",
-   "en": "",
+   "en": "<icon_BE>Sleep Mushroom{end}",
    "slots": [
     {
      "table": "84:D09D",
@@ -505,7 +505,7 @@
      "cell": "0250CF"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -514,7 +514,7 @@
    "off": "0251C6",
    "len": 7,
    "jp": "<icon_BE>かくれみの{end}",
-   "en": "",
+   "en": "<icon_BE>Hiding Cloak{end}",
    "slots": [
     {
      "table": "84:D09D",
@@ -522,7 +522,7 @@
      "cell": "0250D1"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -531,7 +531,7 @@
    "off": "0251CD",
    "len": 9,
    "jp": "<icon_BE>うちでのこづち{end}",
-   "en": "",
+   "en": "<icon_BE>Magic Mallet{end}",
    "slots": [
     {
      "table": "84:D09D",
@@ -539,7 +539,7 @@
      "cell": "0250D3"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -548,7 +548,7 @@
    "off": "0251D6",
    "len": 8,
    "jp": "<icon_BE>ふるまいざけ{end}",
-   "en": "",
+   "en": "<icon_BE>Party Sake{end}",
    "slots": [
     {
      "table": "84:D09D",
@@ -556,7 +556,7 @@
      "cell": "0250D5"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -565,7 +565,7 @@
    "off": "0251DE",
    "len": 6,
    "jp": "<icon_BE>でんげき{end}",
-   "en": "",
+   "en": "<icon_BE>Shock{end}",
    "slots": [
     {
      "table": "84:D09D",
@@ -573,7 +573,7 @@
      "cell": "0250D7"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -582,7 +582,7 @@
    "off": "0251E4",
    "len": 6,
    "jp": "<icon_BE>らいげき{end}",
-   "en": "",
+   "en": "<icon_BE>Thunderbolt{end}",
    "slots": [
     {
      "table": "84:D09D",
@@ -590,7 +590,7 @@
      "cell": "0250D9"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -599,7 +599,7 @@
    "off": "0251EA",
    "len": 9,
    "jp": "<icon_BE>ひかるまがたま{end}",
-   "en": "",
+   "en": "<icon_BE>Shiny Magatama{end}",
    "slots": [
     {
      "table": "84:D09D",
@@ -607,7 +607,7 @@
      "cell": "0250DB"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -616,7 +616,7 @@
    "off": "0251F3",
    "len": 6,
    "jp": "<icon_BE>はごろも{end}",
-   "en": "",
+   "en": "<icon_BE>Feather Robe{end}",
    "slots": [
     {
      "table": "84:D09D",
@@ -624,7 +624,7 @@
      "cell": "0250DD"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -633,7 +633,7 @@
    "off": "0251F9",
    "len": 9,
    "jp": "<icon_BE>ひみこのゆびわ{end}",
-   "en": "",
+   "en": "<icon_BE>Himiko's Ring{end}",
    "slots": [
     {
      "table": "84:D09D",
@@ -641,7 +641,7 @@
      "cell": "0250DF"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -650,7 +650,7 @@
    "off": "025202",
    "len": 9,
    "jp": "<icon_BE>おうけのうつわ{end}",
-   "en": "",
+   "en": "<icon_BE>Royal Vessel{end}",
    "slots": [
     {
      "table": "84:D09D",
@@ -658,7 +658,7 @@
      "cell": "0250E1"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -667,7 +667,7 @@
    "off": "02520B",
    "len": 8,
    "jp": "<icon_BE>やさかのたま{end}",
-   "en": "",
+   "en": "<icon_BE>Yasaka Jewel{end}",
    "slots": [
     {
      "table": "84:D09D",
@@ -675,7 +675,7 @@
      "cell": "0250E3"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -684,7 +684,7 @@
    "off": "025213",
    "len": 8,
    "jp": "<icon_BE>やたのかがみ{end}",
-   "en": "",
+   "en": "<icon_BE>Yata Mirror{end}",
    "slots": [
     {
      "table": "84:D09D",
@@ -692,7 +692,7 @@
      "cell": "0250E5"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -701,7 +701,7 @@
    "off": "02521B",
    "len": 6,
    "jp": "<icon_BE>くさなぎ{end}",
-   "en": "",
+   "en": "<icon_BE>Kusanagi{end}",
    "slots": [
     {
      "table": "84:D09D",
@@ -709,7 +709,7 @@
      "cell": "0250E7"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -718,7 +718,7 @@
    "off": "025221",
    "len": 7,
    "jp": "<icon_BE>すいしょう{end}",
-   "en": "",
+   "en": "<icon_BE>Crystal{end}",
    "slots": [
     {
      "table": "84:D09D",
@@ -726,7 +726,7 @@
      "cell": "0250E9"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -735,7 +735,7 @@
    "off": "025228",
    "len": 5,
    "jp": "<icon_BE>ひすい{end}",
-   "en": "",
+   "en": "<icon_BE>Jade{end}",
    "slots": [
     {
      "table": "84:D09D",
@@ -743,7 +743,7 @@
      "cell": "0250EB"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -752,7 +752,7 @@
    "off": "02522D",
    "len": 7,
    "jp": "<icon_BE>せきぎょく{end}",
-   "en": "",
+   "en": "<icon_BE>Garnet{end}",
    "slots": [
     {
      "table": "84:D09D",
@@ -760,7 +760,7 @@
      "cell": "0250ED"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -769,7 +769,7 @@
    "off": "025234",
    "len": 7,
    "jp": "<icon_BE>こうぎょく{end}",
-   "en": "",
+   "en": "<icon_BE>Ruby{end}",
    "slots": [
     {
      "table": "84:D09D",
@@ -777,7 +777,7 @@
      "cell": "0250EF"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -786,7 +786,7 @@
    "off": "02523B",
    "len": 8,
    "jp": "<icon_BE>こんごうせき{end}",
-   "en": "",
+   "en": "<icon_BE>Diamond{end}",
    "slots": [
     {
      "table": "84:D09D",
@@ -794,7 +794,7 @@
      "cell": "0250F1"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -803,7 +803,7 @@
    "off": "025243",
    "len": 8,
    "jp": "<icon_BE>ようきのつぶ{end}",
-   "en": "",
+   "en": "<icon_BE>Aura Grain{end}",
    "slots": [
     {
      "table": "84:D09D",
@@ -811,7 +811,7 @@
      "cell": "0250F3"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -820,7 +820,7 @@
    "off": "02524B",
    "len": 9,
    "jp": "<icon_BE>ようきどりんく{end}",
-   "en": "",
+   "en": "<icon_BE>Aura Drink{end}",
    "slots": [
     {
      "table": "84:D09D",
@@ -828,7 +828,7 @@
      "cell": "0250F5"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {

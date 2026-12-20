@@ -1,0 +1,123 @@
+# What each {str_...} variable draws, per entry (read from context; batches.py VAR_PX gives the widest value).
+# Kinds: P player name 24px (4 keys), Y yokai name 88px, I item/charm name with icon 96px, L place 54px,
+# N number 36px (6 digits), A attack name 180px. A variable not listed here counts 96px.
+# id	variables	main id / note
+82:0173FF	{str_7028}=Y	V0C who recovered
+82:017412	{str_7028}=Y	V0D
+82:017449	{str_7028}=Y	V11
+82:017456	{str_9E14}=Y	V12 friendship with a yokai
+82:017467	{str_7028}=Y {str_9E14}=Y	V13
+82:017477	{str_9E14}=Y {str_7028}=P	V14 yokai left the player
+82:01749B	{str_7028}=Y {str_9E14}=P	V15 yokai defected to a player
+82:0174DA	{str_7028}=Y {str_9E14}=Y	V18
+82:0174EB	{str_7028}=Y {str_9E14}=Y	V19
+82:012BE9	{str_9E14}=N {str_9E28}=N	007 attack/defence
+82:012C95	{str_9E28}=N {str_9E14}=N	012 level / help count
+82:012F3C	{str8:00}=P {str8:01}=P {str8:02}=P {str8:03}=P	072 file rows
+82:013109	{str8:00}=P	078
+82:013111	{str8:00}=P	079
+82:013119	{str8:01}=P	07A
+82:013121	{str8:01}=P	07B
+82:013129	{str8:02}=P	07C
+82:013131	{str8:02}=P	07D
+82:013139	{str8:03}=P	07E
+82:013141	{str8:03}=P	07F
+82:01342A	{str_9E14}=N	0CD
+82:013448	{str_7028}=P	0CF whose turn
+82:01351D	{str_A36A}=N	0DB
+82:013534	{str_9E28}=Y	0DC
+82:0135F6	{str_9E28}=Y {str_A36A}=N	0E2
+82:013615	{str_9E28}=Y	0E3
+82:013638	{str_9E28}=Y {str_A36A}=N	0E4
+82:013665	{str_9E28}=Y	0E5
+82:0136A0	{str_9E28}=Y {str_7028}=P	0E7
+82:0136B3	{str_9E28}=Y	0E8
+82:0136C0	{str_9E28}=Y	0E9
+82:0136CE	{str_9E28}=Y	0EA
+82:0136DC	{str_A36A}=N	0EB
+82:0136EC	{str_9E14}=P {str_9E28}=Y	0EC
+82:013739	{str_A36A}=Y	0EE
+82:013745	{str_7028}=Y {str_A36A}=A	0EF attacker, attack name
+82:013755	{str_9DEC}=Y {str_9E14}=N {str_9E00}=Y {str_9E28}=N {str_7028}=Y	0F0
+82:013859	{str_9DEC}=I	100 charm
+82:013871	{str_A36A}=Y	101 helping yokai
+82:01388D	{str_7028}=P	102
+82:0138B4	{str_9DEC}=I	104
+82:0138C6	{str_A36A}=Y	105
+82:0138DF	{str_7028}=P	106
+82:0138EE	{str_7028}=P	107
+82:0138FC	{str_7028}=P	108
+82:01390B	{str_9DEC}=I	109
+82:013924	{str_A36A}=Y	10A
+82:01393F	{str_7028}=P	10B
+82:013955	{str_9DEC}=I	10D
+82:01396A	{str_A36A}=Y	10E
+82:01397C	{str_7028}=P	10F
+82:013991	{str_9DEC}=I	110
+82:0139BC	{str_7028}=P {str_9DEC}=I	113
+82:0139C8	{str_7028}=P {str_9DEC}=I	114
+82:0139D4	{str_A36A}=N	115
+82:0139E1	{str_A36A}=N	116
+82:0139EE	{str_7028}=P {str_A36A}=N	117
+82:0139FF	{str_A36A}=N	118
+82:013A14	{str8:3A}=P {str_A36A}=N	119
+82:013A24	{str_A36A}=N	11A
+82:013A37	{str_A36A}=N	11B day number
+82:013AE2	{str_7028}=P {str_A36A}=N	123
+82:013B15	{str_7028}=P {str_A36A}=N	124
+82:013B48	{str_7028}=P {str_A36A}=N	125
+82:013B7B	{str_7028}=P {str_A36A}=N	126
+82:013C57	{str_7028}=P	129
+82:013C9E	{str_9E28}=N {str_9E14}=N	12A
+82:013CA1	{str_9E28}=N {str_9E14}=N	12B
+82:013CA8	{str_9E28}=N	12C
+82:013CC8	{str_9E28}=Y {str_9E14}=N	133
+82:013CEC	{str_9E28}=Y {str_9E14}=I	134
+82:013D12	{str_9E28}=Y {str_9E14}=Y	135
+82:013D37	{str_9E28}=Y	136
+82:013D79	{str_9E28}=Y	138
+82:013D8B	{str_9E28}=Y	139
+82:013DBD	{str_9E28}=Y	13A
+82:013DF2	{str_9E28}=Y	13B
+82:013E25	{str_9E14}=N	13C
+82:013E7B	{str_9E14}=L	140 the shop's place
+82:013F1F	{str_9DEC}=P {str_9E00}=P	149 rival choice
+82:013F38	{str_9E28}=L {str_9E14}=Y	14B
+82:013F71	{str_9E28}=L {str_9E14}=Y	14C
+82:013FB7	{str_9E28}=L {str_9E14}=Y	14D
+82:013FF6	{str_9E28}=L {str_9E14}=Y	14E
+82:01403E	{str_9E28}=L {str_9E14}=Y	14F
+82:014093	{str_9E28}=L {str_9E14}=Y	150
+82:0140DB	{str_9E28}=L {str_9E14}=Y	151
+82:01411A	{str_9E28}=L {str_9E14}=Y	152
+82:014160	{str_9E28}=L {str_9E14}=Y	153
+82:014255	{str_A36A}=N	165
+82:014278	{str_9E14}=N {str_9E28}=N	167
+82:01427E	{str_9E14}=N {str_9E28}=N	168
+82:014286	{str_9E14}=L	169 region
+82:01428D	{str_9E14}=N {str_9E28}=N	16A
+82:01429E	{str_9E14}=N {str_9E28}=N	16B
+82:01479D	{str_7028}=P	1E2
+82:0147AD	{str_7028}=P	1E3
+82:0147BF	{str_7028}=P	1E4
+82:0147CB	{str_7028}=P	1E5
+82:0147D5	{str_7028}=P	1E6
+82:0147EC	{str_7028}=P	1E7
+82:0147FC	{str_7028}=P	1E8
+82:01480D	{str_7028}=P	1E9
+82:01482D	{str_9DEC}=Y {str_9E14}=N {str_9E00}=Y {str_9E28}=N	1EC
+82:014849	{str_9E14}=I	1ED charm
+82:01485A	{str_9E28}=N {str_9DEC}=N {str_9E14}=N {str_A36A}=N {str_9E00}=N {str_7028}=N	1EE
+82:014893	{str_9DEC}=I {str_A36A}=N	1F0
+82:0148A1	{str_9E28}=N {str_9DEC}=N {str_9E14}=N {str_A36A}=N {str_9E00}=N {str_7028}=N	1F1
+82:0148DB	{str_9DEC}=L	1F3 goal prefecture
+82:0148E1	{str_9E28}=Y {str_9E00}=N {str_9E14}=N	1F4
+82:01491D	{str_9DEC}=Y {str_7028}=N	1F5
+82:014954	{str_9DEC}=P {str_A36A}=L	1F7
+82:014967	{str_A36A}=Y {str_9DEC}=N	1F8
+82:014979	{str_9DEC}=P	1F9
+82:014999	{str_9DEC}=P	1FA
+82:0149BB	{str_9E14}=P {str_9E00}=P {str_9DEC}=N	1FB
+82:014A30	{str_9E28}=P {str_9E14}=N {str_9E00}=P {str_9DEC}=N	200
+82:014AFC	{str_9DEC}=Y {str_A36A}=N	203
+82:014B14	{str_9DEC}=Y {str_9E14}=N {str_9E00}=Y {str_9E28}=N {str_A36A}=Y {str_7028}=Y	204

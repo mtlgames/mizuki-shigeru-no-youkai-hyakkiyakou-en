@@ -1,0 +1,17 @@
+# id	JP term	reason (batches.py waived(): this glossary row is not enforced on this entry)
+80:0002EE	ゆきんこ	4-byte high-score name: Yuki
+80:0002FE	かっぱ	4-byte high-score name: Kapa
+80:00030E	ひとつめ	4-byte high-score name: Hito
+80:00031E	からかさ	4-byte high-score name: Kasa
+80:00032E	ゆきんこ	4-byte high-score name: Yuki
+82:012E68	砂かけ	the yokai name Sunakake-baba, not the attack
+84:0211C6	砂かけ	the yokai name Sunakake-baba, not the attack
+84:020E88	妖怪	type label in a 48px field: Earth
+84:020E88	地の妖怪	type label in a 48px field: Earth
+84:020E95	妖怪	type label in a 48px field: Water
+84:020E95	水の妖怪	type label in a 48px field: Water
+84:020EA2	妖怪	type label in a 48px field: Wind
+84:020EA2	風の妖怪	type label in a 48px field: Wind
+84:020EAF	妖怪	type label in a 48px field: Fire
+84:020EAF	火の妖怪	type label in a 48px field: Fire
+82:013375	砂かけ	the nameplate of Sunakake-baba, not the attack

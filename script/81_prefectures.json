@@ -189,7 +189,7 @@
    "off": "00F9CB",
    "len": 7,
    "jp": "北海道{end}",
-   "en": "",
+   "en": "Hokkaido{end}",
    "slots": [
     {
      "table": "81:F9BD",
@@ -197,7 +197,7 @@
      "cell": "00F9BD"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -206,7 +206,7 @@
    "off": "00F9D2",
    "len": 5,
    "jp": "青森{end}",
-   "en": "",
+   "en": "Aomori{end}",
    "slots": [
     {
      "table": "81:F9BD",
@@ -214,7 +214,7 @@
      "cell": "00F9BF"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -223,7 +223,7 @@
    "off": "00F9D7",
    "len": 5,
    "jp": "秋田{end}",
-   "en": "",
+   "en": "Akita{end}",
    "slots": [
     {
      "table": "81:F9BD",
@@ -231,7 +231,7 @@
      "cell": "00F9C1"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -240,7 +240,7 @@
    "off": "00F9DC",
    "len": 5,
    "jp": "岩手{end}",
-   "en": "",
+   "en": "Iwate{end}",
    "slots": [
     {
      "table": "81:F9BD",
@@ -248,7 +248,7 @@
      "cell": "00F9C3"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -257,7 +257,7 @@
    "off": "00F9E1",
    "len": 5,
    "jp": "山形{end}",
-   "en": "",
+   "en": "Yamagata{end}",
    "slots": [
     {
      "table": "81:F9BD",
@@ -265,7 +265,7 @@
      "cell": "00F9C5"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -274,7 +274,7 @@
    "off": "00F9E6",
    "len": 5,
    "jp": "宮城{end}",
-   "en": "",
+   "en": "Miyagi{end}",
    "slots": [
     {
      "table": "81:F9BD",
@@ -282,7 +282,7 @@
      "cell": "00F9C7"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -291,7 +291,7 @@
    "off": "00F9EB",
    "len": 5,
    "jp": "福島{end}",
-   "en": "",
+   "en": "Fukushima{end}",
    "slots": [
     {
      "table": "81:F9BD",
@@ -299,7 +299,7 @@
      "cell": "00F9C9"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,7 +308,7 @@
    "off": "00F9FE",
    "len": 5,
    "jp": "栃木{end}",
-   "en": "",
+   "en": "Tochigi{end}",
    "slots": [
     {
      "table": "81:F9F0",
@@ -316,7 +316,7 @@
      "cell": "00F9F0"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -325,7 +325,7 @@
    "off": "00FA03",
    "len": 5,
    "jp": "群馬{end}",
-   "en": "",
+   "en": "Gunma{end}",
    "slots": [
     {
      "table": "81:F9F0",
@@ -333,7 +333,7 @@
      "cell": "00F9F2"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -342,7 +342,7 @@
    "off": "00FA08",
    "len": 5,
    "jp": "茨城{end}",
-   "en": "",
+   "en": "Ibaraki{end}",
    "slots": [
     {
      "table": "81:F9F0",
@@ -350,7 +350,7 @@
      "cell": "00F9F4"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -359,7 +359,7 @@
    "off": "00FA0D",
    "len": 5,
    "jp": "埼玉{end}",
-   "en": "",
+   "en": "Saitama{end}",
    "slots": [
     {
      "table": "81:F9F0",
@@ -367,7 +367,7 @@
      "cell": "00F9F6"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -376,7 +376,7 @@
    "off": "00FA12",
    "len": 5,
    "jp": "東京{end}",
-   "en": "",
+   "en": "Tokyo{end}",
    "slots": [
     {
      "table": "81:F9F0",
@@ -384,7 +384,7 @@
      "cell": "00F9F8"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -393,7 +393,7 @@
    "off": "00FA17",
    "len": 7,
    "jp": "神奈川{end}",
-   "en": "",
+   "en": "Kanagawa{end}",
    "slots": [
     {
      "table": "81:F9F0",
@@ -401,7 +401,7 @@
      "cell": "00F9FA"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -410,7 +410,7 @@
    "off": "00FA1E",
    "len": 5,
    "jp": "千葉{end}",
-   "en": "",
+   "en": "Chiba{end}",
    "slots": [
     {
      "table": "81:F9F0",
@@ -418,7 +418,7 @@
      "cell": "00F9FC"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -427,7 +427,7 @@
    "off": "00FA33",
    "len": 5,
    "jp": "新潟{end}",
-   "en": "",
+   "en": "Niigata{end}",
    "slots": [
     {
      "table": "81:FA23",
@@ -435,7 +435,7 @@
      "cell": "00FA23"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -444,7 +444,7 @@
    "off": "00FA38",
    "len": 5,
    "jp": "富山{end}",
-   "en": "",
+   "en": "Toyama{end}",
    "slots": [
     {
      "table": "81:FA23",
@@ -452,7 +452,7 @@
      "cell": "00FA25"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -461,7 +461,7 @@
    "off": "00FA3D",
    "len": 10,
    "jp": "石川・福井{end}",
-   "en": "",
+   "en": "Ishi/Fuku{end}",
    "slots": [
     {
      "table": "81:FA23",
@@ -469,7 +469,7 @@
      "cell": "00FA27"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -478,7 +478,7 @@
    "off": "00FA47",
    "len": 5,
    "jp": "長野{end}",
-   "en": "",
+   "en": "Nagano{end}",
    "slots": [
     {
      "table": "81:FA23",
@@ -486,7 +486,7 @@
      "cell": "00FA29"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -495,7 +495,7 @@
    "off": "00FA4C",
    "len": 5,
    "jp": "岐阜{end}",
-   "en": "",
+   "en": "Gifu{end}",
    "slots": [
     {
      "table": "81:FA23",
@@ -503,7 +503,7 @@
      "cell": "00FA2B"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -512,7 +512,7 @@
    "off": "00FA51",
    "len": 5,
    "jp": "山梨{end}",
-   "en": "",
+   "en": "Yamanashi{end}",
    "slots": [
     {
      "table": "81:FA23",
@@ -520,7 +520,7 @@
      "cell": "00FA2D"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -529,7 +529,7 @@
    "off": "00FA56",
    "len": 5,
    "jp": "静岡{end}",
-   "en": "",
+   "en": "Shizuoka{end}",
    "slots": [
     {
      "table": "81:FA23",
@@ -537,7 +537,7 @@
      "cell": "00FA2F"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -546,7 +546,7 @@
    "off": "00FA5B",
    "len": 5,
    "jp": "愛知{end}",
-   "en": "",
+   "en": "Aichi{end}",
    "slots": [
     {
      "table": "81:FA23",
@@ -554,7 +554,7 @@
      "cell": "00FA31"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -563,7 +563,7 @@
    "off": "00FA6E",
    "len": 5,
    "jp": "京都{end}",
-   "en": "",
+   "en": "Kyoto{end}",
    "slots": [
     {
      "table": "81:FA60",
@@ -571,7 +571,7 @@
      "cell": "00FA60"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -580,7 +580,7 @@
    "off": "00FA73",
    "len": 5,
    "jp": "兵庫{end}",
-   "en": "",
+   "en": "Hyogo{end}",
    "slots": [
     {
      "table": "81:FA60",
@@ -588,7 +588,7 @@
      "cell": "00FA62"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -597,7 +597,7 @@
    "off": "00FA78",
    "len": 5,
    "jp": "滋賀{end}",
-   "en": "",
+   "en": "Shiga{end}",
    "slots": [
     {
      "table": "81:FA60",
@@ -605,7 +605,7 @@
      "cell": "00FA64"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -614,7 +614,7 @@
    "off": "00FA7D",
    "len": 5,
    "jp": "三重{end}",
-   "en": "",
+   "en": "Mie{end}",
    "slots": [
     {
      "table": "81:FA60",
@@ -622,7 +622,7 @@
      "cell": "00FA66"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -631,7 +631,7 @@
    "off": "00FA82",
    "len": 5,
    "jp": "奈良{end}",
-   "en": "",
+   "en": "Nara{end}",
    "slots": [
     {
      "table": "81:FA60",
@@ -639,7 +639,7 @@
      "cell": "00FA68"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -648,7 +648,7 @@
    "off": "00FA87",
    "len": 5,
    "jp": "大阪{end}",
-   "en": "",
+   "en": "Osaka{end}",
    "slots": [
     {
      "table": "81:FA60",
@@ -656,7 +656,7 @@
      "cell": "00FA6A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -665,7 +665,7 @@
    "off": "00FA8C",
    "len": 7,
    "jp": "和歌山{end}",
-   "en": "",
+   "en": "Wakayama{end}",
    "slots": [
     {
      "table": "81:FA60",
@@ -673,7 +673,7 @@
      "cell": "00FA6C"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -682,7 +682,7 @@
    "off": "00FAA3",
    "len": 5,
    "jp": "鳥取{end}",
-   "en": "",
+   "en": "Tottori{end}",
    "slots": [
     {
      "table": "81:FA93",
@@ -690,7 +690,7 @@
      "cell": "00FA93"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -699,7 +699,7 @@
    "off": "00FAA8",
    "len": 5,
    "jp": "島根{end}",
-   "en": "",
+   "en": "Shimane{end}",
    "slots": [
     {
      "table": "81:FA93",
@@ -707,7 +707,7 @@
      "cell": "00FA95"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -716,7 +716,7 @@
    "off": "00FAAD",
    "len": 5,
    "jp": "岡山{end}",
-   "en": "",
+   "en": "Okayama{end}",
    "slots": [
     {
      "table": "81:FA93",
@@ -724,7 +724,7 @@
      "cell": "00FA97"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -733,7 +733,7 @@
    "off": "00FAB2",
    "len": 5,
    "jp": "広島{end}",
-   "en": "",
+   "en": "Hiroshima{end}",
    "slots": [
     {
      "table": "81:FA93",
@@ -741,7 +741,7 @@
      "cell": "00FA99"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -750,7 +750,7 @@
    "off": "00FAB7",
    "len": 5,
    "jp": "山口{end}",
-   "en": "",
+   "en": "Yamaguchi{end}",
    "slots": [
     {
      "table": "81:FA93",
@@ -758,7 +758,7 @@
      "cell": "00FA9B"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -767,7 +767,7 @@
    "off": "00FABC",
    "len": 10,
    "jp": "香川・徳島{end}",
-   "en": "",
+   "en": "Kaga/Toku{end}",
    "slots": [
     {
      "table": "81:FA93",
@@ -775,7 +775,7 @@
      "cell": "00FA9D"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -784,7 +784,7 @@
    "off": "00FAC6",
    "len": 5,
    "jp": "高知{end}",
-   "en": "",
+   "en": "Kochi{end}",
    "slots": [
     {
      "table": "81:FA93",
@@ -792,7 +792,7 @@
      "cell": "00FA9F"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -801,7 +801,7 @@
    "off": "00FACB",
    "len": 5,
    "jp": "愛媛{end}",
-   "en": "",
+   "en": "Ehime{end}",
    "slots": [
     {
      "table": "81:FA93",
@@ -809,7 +809,7 @@
      "cell": "00FAA1"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -818,7 +818,7 @@
    "off": "00FAE0",
    "len": 5,
    "jp": "福岡{end}",
-   "en": "",
+   "en": "Fukuoka{end}",
    "slots": [
     {
      "table": "81:FAD0",
@@ -826,7 +826,7 @@
      "cell": "00FAD0"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -835,7 +835,7 @@
    "off": "00FAE5",
    "len": 5,
    "jp": "佐賀{end}",
-   "en": "",
+   "en": "Saga{end}",
    "slots": [
     {
      "table": "81:FAD0",
@@ -843,7 +843,7 @@
      "cell": "00FAD2"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -852,7 +852,7 @@
    "off": "00FAEA",
    "len": 5,
    "jp": "大分{end}",
-   "en": "",
+   "en": "Oita{end}",
    "slots": [
     {
      "table": "81:FAD0",
@@ -860,7 +860,7 @@
      "cell": "00FAD4"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -869,7 +869,7 @@
    "off": "00FAEF",
    "len": 5,
    "jp": "熊本{end}",
-   "en": "",
+   "en": "Kumamoto{end}",
    "slots": [
     {
      "table": "81:FAD0",
@@ -877,7 +877,7 @@
      "cell": "00FAD6"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -886,7 +886,7 @@
    "off": "00FAF4",
    "len": 5,
    "jp": "宮崎{end}",
-   "en": "",
+   "en": "Miyazaki{end}",
    "slots": [
     {
      "table": "81:FAD0",
@@ -894,7 +894,7 @@
      "cell": "00FAD8"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -903,7 +903,7 @@
    "off": "00FAF9",
    "len": 7,
    "jp": "鹿児島{end}",
-   "en": "",
+   "en": "Kagoshima{end}",
    "slots": [
     {
      "table": "81:FAD0",
@@ -911,7 +911,7 @@
      "cell": "00FADA"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -920,7 +920,7 @@
    "off": "00FB00",
    "len": 5,
    "jp": "長崎{end}",
-   "en": "",
+   "en": "Nagasaki{end}",
    "slots": [
     {
      "table": "81:FAD0",
@@ -928,7 +928,7 @@
      "cell": "00FADC"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -937,7 +937,7 @@
    "off": "00FB05",
    "len": 5,
    "jp": "沖縄{end}",
-   "en": "",
+   "en": "Okinawa{end}",
    "slots": [
     {
      "table": "81:FAD0",
@@ -945,7 +945,7 @@
      "cell": "00FADE"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   },
   {
@@ -954,7 +954,7 @@
    "off": "00FB0C",
    "len": 5,
    "jp": "地獄{end}",
-   "en": "",
+   "en": "Hell{end}",
    "slots": [
     {
      "table": "81:FB0A",
@@ -962,7 +962,7 @@
      "cell": "00FB0A"
     }
    ],
-   "status": "extracted",
+   "status": "done",
    "notes": ""
   }
  ]
