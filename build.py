@@ -1,9 +1,11 @@
 """Build the English ROM: build/hyakkiyakou_en.sfc from rom/hyakkiyakou.sfc.
 
-    python -X utf8 build.py [--marker]
+    python -X utf8 build.py [--identity | --marker]
 
-Checks the dump against rom.sha1 first, then unpacks and repacks the asset directory. With no
-edits the output is byte-identical to the dump. --marker builds the VWF stress ROM separately.
+Checks the dump against rom.sha1 first, then unpacks and repacks the asset directory.
+Default: builds the full English ROM (text, Latin VWF font, hooks, and redrawn graphics).
+--identity: unpack/repack with no edits (byte-identical to the dump, phase 3 check).
+--marker: builds the phase 5 VWF stress ROM separately.
 """
 import argparse
 import os
@@ -19,9 +21,10 @@ import romimg  # noqa: E402
 
 SRC = os.path.join(ROOT, "rom", "hyakkiyakou.sfc")
 OUT = os.path.join(ROOT, "build", "hyakkiyakou_en.sfc")
+MARKER = Path(ROOT) / "build" / "hyakkiyakou_marker.sfc"
 
 
-def build(out=OUT, src=SRC):
+def build_identity(out=OUT, src=SRC):
     check_rom.check()
     rom = open(src, "rb").read()
     entries, blocks = romimg.unpack(rom)
@@ -32,7 +35,27 @@ def build(out=OUT, src=SRC):
     return image, stats
 
 
-MARKER = Path(ROOT) / "build" / "hyakkiyakou_marker.sfc"
+def build_en(out=OUT, src=SRC, export=None, slots=None, writes=None):
+    import insert
+    out = Path(out)
+    out.parent.mkdir(exist_ok=True, parents=True)
+    out.unlink(missing_ok=True)
+    export = Path(export) if export else out.with_suffix(".tsv")
+    slots = Path(slots) if slots else out.parent / "slots.tsv"
+    writes = Path(writes) if writes else out.parent / "writes.txt"
+    with TemporaryDirectory(dir=out.parent) as tmp:
+        base_path = Path(tmp) / "base.sfc"
+        base, stats = build_identity(str(base_path), src=src)
+        image, write_entries = insert.insert(base, export_path=export, slots_path=slots, writes_path=writes)
+        tmp_out = Path(tmp) / "en.sfc"
+        tmp_out.write_bytes(image)
+        tmp_out.rename(out)
+    stats = dict(stats, writes=len(write_entries))
+    return image, stats
+
+
+# Backwards-compatible alias for the default English build
+build = build_en
 
 
 def build_marker(out=MARKER):
@@ -42,7 +65,7 @@ def build_marker(out=MARKER):
     out.unlink(missing_ok=True)
     with TemporaryDirectory(dir=out.parent) as tmp:
         path = Path(tmp) / "marker.sfc"
-        image, stats = build(path)
+        image, stats = build_identity(str(path))
         path.write_bytes(marker.insert(image, out.with_suffix(".tsv")))
         marker.assemble(path)
         path.rename(out)
@@ -51,9 +74,19 @@ def build_marker(out=MARKER):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--marker", action="store_true")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--marker", action="store_true")
+    mode.add_argument("--identity", action="store_true")
     args = parser.parse_args()
-    image, stats = build_marker() if args.marker else build()
-    print(f"built {os.path.relpath(MARKER if args.marker else OUT, ROOT)} ({len(image)} bytes; "
+    if args.marker:
+        image, stats = build_marker()
+        target = MARKER
+    elif args.identity:
+        image, stats = build_identity()
+        target = OUT
+    else:
+        image, stats = build_en()
+        target = OUT
+    print(f"built {os.path.relpath(target, ROOT)} ({len(image)} bytes; "
           f"{stats['packed_blocks']} packed blocks, {stats['raw_blocks']} raw, "
           f"{stats['entries']} directory entries)")

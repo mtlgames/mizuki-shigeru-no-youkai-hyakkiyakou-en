@@ -194,18 +194,30 @@ def set_banks(rom):
             rom[off] = new
 
 
+WINDOW_WIDENS = (
+    # (file_off, expected_orig_bytes, new_bytes, label)
+    (0x1170C, b"\x06\x00", b"\x0A\x00", "win 01 count w=6->10"),
+    (0x11914, b"\x09\x00\x06\x00\x16\x00", b"\x0B\x00\x06\x00\x14\x00", "win 42 detail_back w=9->11 x=22->20"),
+    (0x11ADC, b"\x11\x00", b"\x13\x00", "win 7B attributes w=17->19"),
+)
+
+
+def patch_windows(rom, put=None):
+    for off, old, new, label in WINDOW_WIDENS:
+        assert bytes(rom[off:off + len(old)]) == old, f"{label} mismatch at {off:#x}"
+        if put:
+            put(rom, off, new, label)
+        else:
+            rom[off:off + len(new)] = new
+
+
 def insert(image, export):
     rom = bytearray(image)
     rom.extend(b"\xff" * (0x200000-len(rom)))
     assert rom[0x7FD7] == 11
     set_banks(rom)
     latin.install(rom)
-    # Inline prefix/suffix operands in the status, movement and day-selection formatters.
-    for pos in (0xE4D3, 0xE908):
-        rom[pos:pos+2] = encode("In")
-        rom[pos+8] = latin.CODES[" "]
-    for pos in (0xE4E2, 0x22820):
-        rom[pos:pos+2] = encode(" d")
+    patch_windows(rom)
     # The original detail copy is only 38 bytes. Allow two full 20-character rows
     # plus breaks and terminator in the shared $A36A list buffer.
     assert rom[0xA84C:0xA84F] == b"\xa0\x24\x00"

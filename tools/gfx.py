@@ -243,7 +243,7 @@ def title(rom, assets, t):
     # right border = old columns 109-111; columns 104-124 take the plain plate column 60 (fill B inside)
     cv = [row[:104] + [row[60] if y < 4 or y > 11 else 0xB for _ in range(21)] + row[109:112]
           for y, row in enumerate(old)]
-    for y in range(4, 12):
+    for y in range(3, 12):
         for x in range(40, 125):
             cv[y][x] = 0xB
     w = draw(cv, t[("G6", "rest")], 42, 4, ink=0xF, shadow=None, small=True)
@@ -572,16 +572,21 @@ def patches(names=None):
     return {n: f(rom, assets, t) for n, f in ROWS.items() if not names or n in names}
 
 
-def apply(rom, patch, relocate=None):
+def apply(rom, patch, relocate=None, put=None):
     """Write a patch onto rom: raw writes, then each asset recompressed into its original stream's space.
 
     A stream that no longer fits is handed to relocate(rom, index, stream) -> bytes (the build's free-space
-    writer); without one it is an error.
+    writer); without one it is an error. Optional put(rom, off, data, by) logs every write.
     """
     import kss
     out = bytearray(rom)
+    def write(off, data, by):
+        if put:
+            put(out, off, data, by)
+        else:
+            out[off:off + len(data)] = data
     for off, data in patch.rom:
-        out[off:off + len(data)] = data
+        write(off, data, f"gfx:raw:{off:06X}")
     entries, blocks = romimg.unpack(rom)
     for index, data in patch.assets.items():
         block = blocks[entries[index].addr]
@@ -594,7 +599,7 @@ def apply(rom, patch, relocate=None):
             assert mask is None or len(mask) == len(data), f"asset {index:03X}: length changed under a skip mask"
         stream = kss.compress(data, mask)
         if len(stream) <= len(block.stream):
-            out[block.off:block.off + len(stream)] = stream
+            write(block.off, stream, f"gfx:asset:{index:03X}")
         elif relocate:
             out = bytearray(relocate(bytes(out), index, stream))
         else:
@@ -608,25 +613,30 @@ def apply(rom, patch, relocate=None):
 GFX_POOL = ((0x190000, 0x1A0000), (0x1F0000, 0x200000))
 
 
-def pool_relocator(pool=GFX_POOL):
+def pool_relocator(pool=GFX_POOL, put=None):
     """relocate() for apply(): first-fit streams into the pool's banks (no bank crossing), repoint the directory."""
     free = [[b, b + 0x8000] for lo, hi in pool for b in range(lo, hi, 0x8000)]  # [next, end] per bank
     end = max(hi for _, hi in pool)
 
     def relocate(rom, index, stream):
         out = bytearray(rom) + bytes(max(0, end - len(rom)))
+        def write(off, data, by):
+            if put:
+                put(out, off, data, by)
+            else:
+                out[off:off + len(data)] = data
         bank = next((f for f in free if f[0] + len(stream) <= f[1]), None)
         if bank is None:
             raise ValueError("graphics pool full")
         at = bank[0]
-        out[at:at + len(stream)] = stream
+        write(at, stream, f"gfx:reloc:{index:03X}")
         entries = romimg.directory(rom)
         old = entries[index].addr
         addr = 0x800000 | (at // 0x8000) << 16 | 0x8000 | (at & 0x7FFF)
         for e in entries:
             if e.in_rom and e.addr == old:
-                struct.pack_into("<HH", out, e.entry_off, addr & 0xFFFF, e.w2)
-                struct.pack_into("<H", out, e.entry_off + 6, (e.bank & 0xFF00) | addr >> 16)
+                write(e.entry_off, struct.pack("<HH", addr & 0xFFFF, e.w2), f"gfx:dir:{e.index:03X}")
+                write(e.entry_off + 6, struct.pack("<H", (e.bank & 0xFF00) | addr >> 16), f"gfx:dirbank:{e.index:03X}")
         bank[0] = at + len(stream)
         import kss
         assert kss.decompress(out, at)[0] == kss.decompress(stream, 0)[0]
@@ -655,11 +665,68 @@ def png(path, cvs, pal, zoom=2, gap=8):
                      + chunk(b"IDAT", zlib.compress(bytes(raw), 9)) + chunk(b"IEND", b""))
 
 
+def check_bounds():
+    """Run rectcover boundary checks across all redrawn graphics that share artwork with the original.
+
+    Documented intentional art overlaps (rectcover joins_art=True):
+    - G11 plates: the 6-tile/10-tile plates share bevel borders on the packed 128x64 sheet; checked by ensuring
+      zero pixels change outside the plate+element columns (x=0..112).
+    - G11_elements: each 16x16 stone cell has a textured border around (1,1,14,13); verified both zero pixels
+      changed outside (1,1,14,13) and zero residual kanji ink/shadow indices (1,9,A,E,F) outside the pictogram.
+    - G13 signs: the dark wood grain and floor cut diagonally across the sign borders (joins_art=True in
+      rectcover.spill); verified zero pixels changed outside the two sign interior bands x=10..30 and x=49..71.
+    - G2, G3, G4, G9, G10: full-canvas rebuilt maps/banners with no preserved original pixels.
+    Returns list of error strings (empty = OK).
+    """
+    from skill import SCRIPTS
+    if SCRIPTS not in sys.path:
+        sys.path.append(SCRIPTS)
+    import rectcover
+
+    ps = patches()
+    errs = []
+    # G6: title copyright plate preserves (c)1995 art (x < 40), clears (40,3,68,9) completely with zero spill
+    g6_old, g6_new = ps["title"].previews[0][1:3]
+    l, rt, tp, bt, art = rectcover.spill(g6_old, (40, 3, 68, 9), pad=4, diff=0)
+    if (l or rt or tp or bt) and not art:
+        errs.append(f"G6: original text spills past (40,3,68,9): l={l} r={rt} t={tp} b={bt}")
+    bad = rectcover.outside(g6_old, g6_new, [(40, 0, 88, 16)])
+    if bad:
+        errs.append(f"G6: {len(bad)} pixels changed inside preserved (c)1995 art: {bad[:5]}")
+
+    # G11: packed tile sheet — only plates (x=0..95) and the four element interiors (x=97..110, y=1..13+16k) change
+    s_old, s_new = ps["shop"].previews[0][1:3]
+    rects = [(0, 0, 96, 64)] + [(97, k * 16 + 1, 14, 13) for k in range(4)]
+    bad = rectcover.outside(s_old, s_new, rects)
+    if bad:
+        errs.append(f"G11: {len(bad)} pixels changed outside plates and element interiors: {bad[:5]}")
+    el_old, el_new = ps["shop"].previews[1][1:3]
+    for k, (t0, name) in enumerate(((0x0C, "Earth"), (0x2C, "Water"), (0x4C, "Wind"), (0x6C, "Fire"))):
+        art_rows = ELEMENTS[t0]
+        leftover = [(x, y, el_new[k * 16 + y][x]) for y in range(16) for x in range(16)
+                    if art_rows[y][x] == "." and el_new[k * 16 + y][x] in (0x1, 0x9, 0xA, 0xE, 0xF)]
+        if leftover:
+            errs.append(f"G11 {name}: residual kanji pixels {leftover[:5]}")
+
+    # G13: wooden signs — only the two sign interior bands x=10..30 and x=49..71 change
+    r_old, r_new = ps["signs"].previews[0][1:3]
+    bad = rectcover.outside(r_old, r_new, [(10, 0, 21, 80), (49, 0, 23, 80)])
+    if bad:
+        errs.append(f"G13: {len(bad)} pixels changed outside sign interiors: {bad[:5]}")
+    return errs
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cmd", choices=["preview", "list", "rom"])
+    ap.add_argument("cmd", choices=["preview", "list", "rom", "check"])
     ap.add_argument("rows", nargs="*")
     a = ap.parse_args()
+    if a.cmd == "check":
+        errs = check_bounds()
+        for e in errs:
+            print("FAIL:", e)
+        print("gfx bounds:", "OK" if not errs else f"{len(errs)} failures")
+        sys.exit(1 if errs else 0)
     OUT.mkdir(parents=True, exist_ok=True)
     if a.cmd == "rom":
         # graphics-only test ROM (Japanese text): build/hyakkiyakou_gfx.sfc

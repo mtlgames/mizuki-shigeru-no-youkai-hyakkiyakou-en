@@ -552,7 +552,7 @@
    "off": "012BBA",
    "len": 12,
    "jp": "２人{nl}３人{nl}４人{end}",
-   "en": "2P{nl}3P{nl}4P{end}",
+   "en": "2 Players{nl}3 Players{nl}4 Players{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -671,7 +671,7 @@
    "off": "012BE9",
    "len": 8,
    "jp": "攻{str_9E14} 防{str_9E28}{end}",
-   "en": "Atk{str_9E14} Def{str_9E28}{end}",
+   "en": "Attack {str_9E14} Defense {str_9E28}{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -858,7 +858,7 @@
    "off": "012C95",
    "len": 15,
    "jp": "ＬＶ：{str_9E28}  協力：{str_9E14}回{end}",
-   "en": "LV:{str_9E28}  Assist{str_9E14}{end}",
+   "en": "LV:{str_9E28}  Assists: {str_9E14}{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -2575,7 +2575,7 @@
    "off": "0130FB",
    "len": 14,
    "jp": "名前を入れてください{end}",
-   "en": "Enter a name.{end}",
+   "en": "Name (Select: page){end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -4003,7 +4003,7 @@
    "off": "013413",
    "len": 12,
    "jp": "他の妖怪{nl}もどる{end}",
-   "en": "Yokai{nl}Back{end}",
+   "en": "Other Yokai{nl}Back{end}",
    "slots": [
     {
      "table": "82:A7AC",

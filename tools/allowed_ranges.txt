@@ -1,0 +1,108 @@
+# Allowed ROM byte ranges (headerless LoROM file offsets, inclusive hex) for the English build.
+# Every changed byte must be covered BOTH by a logged write in build/writes.txt AND by a range below.
+
+# High-score default 4-byte names ($80:82EE, +16 stride x5)
+0002EE-0002F1
+0002FE-000301
+00030E-000311
+00031E-000321
+00032E-000331
+
+# Bank immediates: $82->$B0, $82->$B1, $84->$B1, $81->$B1, $A5->$B1
+001AD1
+001B93
+001C0F
+001CB5
+008AB7
+00A844
+00A874
+00A969
+00E523
+00E882
+00E8C6
+00F112
+00F122
+00F18E
+00F19D
+00F219
+00F228
+011C82
+011D1D
+011DBC
+012318
+012357
+022DE3
+
+# Boot credit x/y/w/h operands (G2/G3: $80:AAE7, $80:AB31)
+002AF2-002B02
+002B3C-002B4C
+
+# Asar hooks: menu 0D cursor ($81:9A96), inline formatters ($81:E4C6, $81:E8FB, $84:A81F), VWF ($82:A02F/A0F5/A5C0/A755)
+009A96-009A9B
+00E4C6-00E4CB
+00E8FB-00E900
+01202F-012035
+0120F5-0120FB
+0125C0-0125C6
+012755-01275B
+02281F-022824
+
+# Detail copy buffer count ($81:A84D: 38 -> 50 bytes)
+00A84D
+
+# Title copyright plate sprite list (G6: $82:8682)
+010682-0106B9
+
+# Hour banner buffer address operand (G10: $82:905E)
+01105E-01105F
+
+# Play-days scratch window 27 initial msg ($82:95A6 -> FFFF)
+0115A6-0115A7
+
+# Widened window descriptors ($82:9704: win 01, win 42, win 7B)
+01170C-01170D
+011914-011919
+011ADC-011ADD
+
+# Direct 16-bit text pointer tables (in place; strings relocated to $B0/$B1)
+0127AC-012BB9  # $82:A7AC main messages (519)
+017311-017348  # $82:F311 event/level-up lines (28)
+01753E-01759B  # $82:F53E charm descriptions (47)
+02509D-0250F6  # $84:D09D item names (45)
+02526C-0252C9  # $84:D26C charm names (47)
+02573A-0257D9  # $84:D73A battle skills (80)
+12E35C-12E3EB  # $A5:E35C yokai abilities (72)
+
+# Shop tilemaps (G11: $82:CCAD and its copy $8B:D5C9)
+014D15-014D20
+014D55-014D60
+015011-015024
+015051-015064
+05D649-05D654
+05D689-05D694
+05D945-05D958
+05D985-05D998
+
+# Empty-input default names ($84:B7CD) and Latin keyboard keycode tables ($84:BA8C, 3x55 bytes)
+0237CD-0237EC
+023A8C-023B30
+
+# Asset directory ($8C:8000, repointed entries for relocated graphics assets)
+060000-0615A7
+
+# In-place recompressed graphics assets (only those whose English stream fits within the original stream)
+0A69C0-0A6A9D  # asset 220 (hour banner suffix)
+0F6C20-0F71EB  # asset 237 (boot credits + KSS logo)
+0F8000-0F976F  # asset 238 (boot prologue)
+11AEA7-11CD40  # asset 213 (staff credits font)
+
+# Staff credit maps (G9: $A5:9D5C..$A5:DC5C, 10x $700 bytes)
+129D5C-12E35B
+
+# Boot credit and prologue maps (G2/G3/G4: $A6:81D4, $A6:82B4, $A6:8394)
+1301D4-130253
+1302B4-130333
+130394-130A93
+
+# Expanded ROM banks $B0-$BF (text pools $B0-$B1, gfx pool $B2-$B3/$BE-$BF, font $B4-$BB, widths $BC, VWF/hooks $BD)
+180000-1FFFFF

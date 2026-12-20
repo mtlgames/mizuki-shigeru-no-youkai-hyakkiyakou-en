@@ -2,7 +2,7 @@
 dialogue	px	192	work/qa/marker/opening/final.png	3 lines. Window 00 at x32, page cursor outside text.
 shop_text	px	200	work/qa/marker/ev_shop_menu/final.png	3 lines. Window 4F at x24, inset choices by 24.
 battle_text	px	192	work/qa/marker/ev_battle_attack/final.png	3 lines. Window 06 at x32.
-count	px	24	work/qa/marker/player_count/final.png	3 lines. 01 x24.
+count	px	56	work/qa/marker/player_count/final.png	3 lines. 01 x24 (widened w=6->10).
 title	px	72	work/qa/marker/title_menu/final.png	4 lines. 21 x96.
 mode	px	48	work/qa/marker/human_cpu/final.png	2 lines. 20 x40.
 levels	px	56	work/qa/marker/cpu_level/final.png	5 lines. 56 and 79.
@@ -32,7 +32,7 @@ uses	px	64	work/qa/marker/party_detail/final.png	1 line. 63 x64.
 region	px	96	work/qa/marker/party_detail/final.png	1 line. 64 x136.
 stats	px	168	work/qa/marker/party_detail/final.png	1 line. 65 x64, reserve final tile under frame.
 points	px	136	work/qa/marker/party_detail/final.png	4 lines. 66 x64.
-detail_back	px	48	work/qa/marker/party_detail/final.png	2 lines. 42 x192.
+detail_back	px	64	work/qa/marker/party_detail/final.png	2 lines. 42 x176 (widened x=22->20, w=9->11).
 place	px	56	work/qa/marker/look_around/final.png	1 line. 4E (7 tiles) or 69 (8 tiles). 9 bytes plus end.
 inventory	px	96	work/qa/marker/ofuda_use/final.png	1 line. 0B x144, seven rows. Includes 8px icon.
 item	px	96	work/qa/marker/item_list/final.png	1 line. 0B x144, item below equipped charm, includes icon.
@@ -44,7 +44,7 @@ attack	px	192	work/qa/marker/ev_battle_attack/final.png	1 line. EF second row, i
 player_hp	px	128	work/qa/marker/board_status/final.png	1 line. 4C x112.
 power	px	136	work/qa/marker/board_status/final.png	1 line. 4D or 7A x24.
 goal	px	112	work/qa/marker/board_status/final.png	1 line. 72 x24.
-attributes	px	112	work/qa/marker/board_status/final.png	1 line. 7B x24.
+attributes	px	128	work/qa/marker/board_status/final.png	1 line. 7B x24 (widened w=17->19).
 music	px	64	work/qa/marker/sound_windows/final.png	1 line. 6A x112.
 sounds	px	64	work/qa/marker/sound_windows/final.png	1 line. 6C x112.
 catalog	px	104	work/qa/marker/info_windows/final.png	1 line. 67 x80.

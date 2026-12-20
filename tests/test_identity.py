@@ -29,7 +29,7 @@ WANT_STATS = {
 
 def test_identity_build_is_byte_identical(tmp_path):
     out = tmp_path / "identity.sfc"
-    image, stats = buildmod.build(str(out))
+    image, stats = buildmod.build_identity(str(out))
     orig = open(SRC, "rb").read()
     assert stats == WANT_STATS
     assert image == orig

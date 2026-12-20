@@ -16,7 +16,7 @@ Fixes go through `python -X utf8 tools/batches.py fix FILE`.
 - [ ] 82:0143B7 - "Flesh Pelt" -> "Flesh Pellets" (also 84:0258CD, glossary row)
 - [ ] 82:014455 - "Play With Me!" -> "Play With Mee!" (also 84:02596B, glossary row)
 
-- [ ] 82:012C95 - "Assist{n}" runs label and number together; "Assists: {n}" if phase 7 widens the 68px half
+- [x] 82:012C95 - fixed in phase 7 (`work/review/fix6.tsv`): `LV:{str_9E28}  Assists: {str_9E14}{end}` (1-digit counts proven at `$81:8932/$81:8949`, divider padded to exact x=68)
 - [ ] 82:012ECC - five !!!!! and "or the like"; "!!! WARNING !!! ... a mouse or similar devices"
 - [ ] 82:013482 - "Move ahead the number you rolled" -> "Move as many spaces as you rolled."
 - [ ] 82:0134CB - "your talismans" (also 82:0134F2 "your allies")
@@ -32,12 +32,12 @@ Fixes go through `python -X utf8 tools/batches.py fix FILE`.
 - [ ] 82:0144F2 - "You swap places with a rival!"
 
 ## Waived Important findings
-- [x] 82:012BBA, 82:012BE9, 82:013413 - abbreviations in cells too narrow for the full term; waived: D10 (phase 7 tries widening first)
+- [x] 82:012BBA, 82:012BE9, 82:013413 - fixed in phase 7 (`work/review/fix6.tsv`, windows `01`, `7B`, `42` widened; D10 resolved with full terms)
 - [x] 82:013534 - fixed to `Release "X"?` / Release / Cancel (glossary menu term)
 - [x] 82:014886 - reviewer read かえる/かえない as 替える (change/keep); waived: the charm shop uses 買う (かう/かわない) one line on, so かえる is 買える, an affordability legend ("Can buy / Can't buy"). Open question (phase 6 review, Minor): the unreferenced お守りをとりかえますか？ (82:014878) just before it fits the reading Change / Keep / Difference beside the stat comparison. Phase 8 must trace the caller of main slot 1EF and what each row does, and switch to `Change{nl}Keep{nl}Difference{end}` if it is an equipment choice.
 - [ ] 82:012ECC - Warning against connecting a mouse or similar device - "or the like" sounds stiff for younger players, and the warning exceeds the glossary's three-exclamation limit - `!!! WARNING !!!{nl}Do not connect a mouse or similar{nl}device to the Multiplayer 5.{end}`
-- [ ] 82:012BE9 - Attack and Defense stats - Abbreviated labels clash with the full "Attack" labels at 82:012EF9 and the glossary's full-term ruling - `Attack {str_9E14} Defense {str_9E28}{end}`
-- [ ] 82:013413 - Other yokai / Back - "Yokai" loses the distinction between the current yokai and others. - `Other Yokai{nl}Back{end}`
+- [x] 82:012BE9 - fixed in phase 7 (`work/review/fix6.tsv`, window `7B` widened to 128px): `Attack {str_9E14} Defense {str_9E28}{end}`
+- [x] 82:013413 - fixed in phase 7 (`work/review/fix6.tsv`, window `42` widened to 64px, menu `0D` cursor shifted): `Other Yokai{nl}Back{end}`
 - [ ] 82:0134CB, 82:0134F2 - What to do with your talismans or allies - Both prompts sound slightly impersonal alongside the host's direct address elsewhere. - `What will you do with your talismans?{end}` / `What will you do with your allies?{end}`
 - [ ] 82:013D62 - A yokai appears! What's your move? - The isolated "Now!" makes the host's excited challenge sound stiff. - `A yokai appeared!!{nl}What's your move!?{end}`
 - [ ] 82:01388D / 82:01480D - Poison neutralized, normal movement restored - The two recovery messages use different wording for the same event, and 01388D shifts from third person to second person mid-message. - `{str_7028} shook off the poison!!{nl}They can move normally again!!{end}` / `Lucky!!{wait}{str_7028} shook off the poison!!{end}`
@@ -47,12 +47,15 @@ Fixes go through `python -X utf8 tools/batches.py fix FILE`.
 - [ ] 82:017511 - Higher rolls earn more Spirit Power, followed by an excited countdown - "Your slots number" and "Slots, start!!" sound stiff for the host - `The higher you roll,{nl}the more Spirit Power you get!{nl}Let 'em spin!!{end}`
 - [x] 82:013FB7 - The host playfully reins in the winner's excitement - fixed: `Easy, easy!{nl}Don't get carried away!` (work/review/fix5.tsv; Important in the phase-6 story re-review)
 - [ ] 82:013BD5 / 82:014A42 - The host concludes the report and Enma commends everyone's efforts - The two versions of the same ceremony vary unnecessarily in register and wording. Preserve the extra "Hmm." in the first version - `That's all!{wait}` and `Enma: I commend you all{nl}      for your hard work.{wait}` in both.
-- [ ] 82:012BBA - Number of players - The abbreviated choices clash with the full player labels that follow. - `2 Players{nl}3 Players{nl}4 Players{end}`
-- [ ] 82:012BE9 - Attack and Defense stats - Unapproved abbreviations weaken consistency with the glossary. - `Attack {str_9E14} Defense {str_9E28}{end}`
-- [ ] 82:012C95 - Level and remaining assists - "Assist" runs directly into the count, making the stat harder to read. - `LV:{str_9E28}  Assists: {str_9E14}{end}`
+- [x] 82:012BBA - fixed in phase 7 (`work/review/fix6.tsv`, window `01` widened to 56px): `2 Players{nl}3 Players{nl}4 Players{end}`
+- [x] 82:012BE9 - fixed in phase 7 (`work/review/fix6.tsv`, window `7B` widened to 128px): `Attack {str_9E14} Defense {str_9E28}{end}`
+- [x] 82:012C95 - fixed in phase 7 (`work/review/fix6.tsv`, divider bearing-padded to x=68): `LV:{str_9E28}  Assists: {str_9E14}{end}`
 - [ ] 82:012ECC - Multiplayer 5 connection warning - "Or the like" sounds stiff for younger players, and the heading exceeds the three-exclamation limit. - `!!! WARNING !!!{nl}Do not connect a mouse or similar{nl}device to the Multiplayer 5.{end}`
 - [ ] 82:014475, 82:014480, 82:01448B - Increase the number of reels to 3, 4 or 5 - "Your reels go up to 5!" sounds too similar to the following talismans that increase the maximum number on each reel. Make the distinction clearer across both item families. - `You get 3 reels!{end}` / `You get 4 reels!{end}` / `You get 5 reels!{end}`
 - [ ] 82:013BAE - The host draws out the time-up announcement - "Time's up!!" loses the game-show flourish that marks the end of play - `Tiiime's uuup!!{nl}Now, Enma-sama awaits us!!{nl}Let's go!!{end}`
 - [ ] 82:013BD5 / 82:014A42 - Two versions of the same closing report and royal judgment - The English varies the host's sign-off and Enma's commendation despite identical Japanese wording. Keep the extra "Hmm." unique to 013BD5 - Use `That is all.` and `Enma: I commend you all{nl}      for your hard work.` in both versions.
 - [ ] 82:013BAE - Drawn-out time's-up announcement - The host loses the playful, exaggerated game-show call. - `Tiiime's up!!{nl}Now, Enma-sama awaits us!!{nl}Let's go!!{end}`
 - [ ] 82:013BD5 / 82:014A42 - The host concludes the report and Enma commends everyone - The two versions vary in formality and phrasing despite nearly identical Japanese. Standardize the shared lines while preserving Enma's extra "Hmm." in 013BD5. - `That's all, sir!` / `Enma: I commend you all{nl}      for your hard work.`
+- [ ] 82:012ECC - Warning against connecting a mouse or similar device to the Multiplayer 5 - "Or the like" sounds stiff for a kid-friendly game, and the five exclamation marks on each side exceed the glossary limit - `!!! WARNING !!!{nl}Do not connect a mouse or similar{nl}device to the Multiplayer 5.{end}`
+- [ ] 82:0130FB - Please enter your name - The bare label loses the direct, friendly instruction used elsewhere in setup - `Enter name (Select: next page){end}`
+- [ ] 82:013D37, 82:013DF2 - Win a showdown to recruit the yokai - The repeated three-line split interrupts the advisor's natural rhythm before the key condition. - `To recruit it, you must{nl}win a showdown.{end}`

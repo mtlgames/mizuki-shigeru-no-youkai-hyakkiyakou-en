@@ -1,6 +1,6 @@
 # What each {str_...} variable draws, per entry (read from context; batches.py VAR_PX gives the widest value).
 # Kinds: P player name 24px (4 keys), Y yokai name 88px, I item/charm name with icon 96px, L place 54px,
-# N number 36px (6 digits), D count 12px (2 digits: ally uses), A attack name 180px. A variable not listed here counts 96px.
+# N number 36px (6 digits), T stat 18px (3 digits, $84:AEF2 clamped 999), D count 12px (1-2 digits), A attack name 180px. A variable not listed here counts 96px.
 # id	variables	main id / note
 82:0173FF	{str_7028}=Y	V0C who recovered
 82:017412	{str_7028}=Y	V0D
@@ -11,8 +11,8 @@
 82:01749B	{str_7028}=Y {str_9E14}=P	V15 yokai defected to a player
 82:0174DA	{str_7028}=Y {str_9E14}=Y	V18
 82:0174EB	{str_7028}=Y {str_9E14}=Y	V19
-82:012BE9	{str_9E14}=N {str_9E28}=N	007 attack/defence
-82:012C95	{str_9E28}=N {str_9E14}=N	012 level / help count
+82:012BE9	{str_9E14}=T {str_9E28}=T	007 attack/defence ($84:AEF2, max 999)
+82:012C95	{str_9E28}=D {str_9E14}=D	012 level / help count ($81:8932/$81:8949, 1 digit)
 82:012F3C	{str8:00}=P {str8:01}=P {str8:02}=P {str8:03}=P	072 file rows
 82:013109	{str8:00}=P	078
 82:013111	{str8:00}=P	079

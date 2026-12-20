@@ -59,7 +59,7 @@ def main():
             bad.append(f"block {b.addr:06X}: original stream does not decode to the unpacked data")
     with tempfile.TemporaryDirectory() as td:
         out = os.path.join(td, "identity.sfc")
-        image, stats = buildmod.build(out)
+        image, stats = buildmod.build_identity(out)
         written = open(out, "rb").read()
     for k, v in WANT.items():
         if stats.get(k) != v:
