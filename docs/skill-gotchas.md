@@ -30,3 +30,5 @@
 - pipeline.md: prefix both boxes.py TSV headers with #. An uncommented header is parsed as a data row.
 - platform-snes.md: a copy of 38 bytes into a list buffer cut off the second line even though it fit the pixel budget. Test both row endings.
 - emulator-qa.md: the status port hit by the name keyboard also polls during transitions. Wait for the page to settle before sending Select.
+- graphics.md: the survey row named the wrong source for the boot credits (BG3 asset 0x238; really BG1 4bpp 0x237, shared with the logo). Before redrawing, render the map with the tiles it actually uses from a VRAM dump at that frame.
+- graphics.md: a fixed-width OBJ plate can grow without code: a sprite list's unused records (blank tiles) can be moved onto the plate row.
