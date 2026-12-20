@@ -36,7 +36,7 @@ def test_every_entry_roundtrips_against_rom():
             assert e["len"] == len(tbl.encode(e["jp"]))
             assert "en" in e and "status" in e and isinstance(e["slots"], list)
             total += 1
-    assert total == 966
+    assert total == 970
 
 
 def test_pointer_slots_point_at_their_entry():

@@ -1,13 +1,15 @@
 """Build the English ROM: build/hyakkiyakou_en.sfc from rom/hyakkiyakou.sfc.
 
-    python -X utf8 build.py
+    python -X utf8 build.py [--marker]
 
 Checks the dump against rom.sha1 first, then unpacks and repacks the asset directory. With no
-edits yet the output is byte-identical to the dump (the identity build); insertion steps are
-added as the project reaches them.
+edits the output is byte-identical to the dump. --marker builds the VWF stress ROM separately.
 """
+import argparse
 import os
 import sys
+from pathlib import Path
+from tempfile import TemporaryDirectory
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 sys.path.append(os.path.join(ROOT, "tools"))
@@ -30,8 +32,28 @@ def build(out=OUT, src=SRC):
     return image, stats
 
 
+MARKER = Path(ROOT) / "build" / "hyakkiyakou_marker.sfc"
+
+
+def build_marker(out=MARKER):
+    import marker
+    out = Path(out)
+    out.parent.mkdir(exist_ok=True, parents=True)
+    out.unlink(missing_ok=True)
+    with TemporaryDirectory(dir=out.parent) as tmp:
+        path = Path(tmp) / "marker.sfc"
+        image, stats = build(path)
+        path.write_bytes(marker.insert(image, out.with_suffix(".tsv")))
+        marker.assemble(path)
+        path.rename(out)
+    return out.read_bytes(), stats
+
+
 if __name__ == "__main__":
-    image, stats = build()
-    print(f"built {os.path.relpath(OUT, ROOT)} ({len(image)} bytes; "
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--marker", action="store_true")
+    args = parser.parse_args()
+    image, stats = build_marker() if args.marker else build()
+    print(f"built {os.path.relpath(MARKER if args.marker else OUT, ROOT)} ({len(image)} bytes; "
           f"{stats['packed_blocks']} packed blocks, {stats['raw_blocks']} raw, "
           f"{stats['entries']} directory entries)")

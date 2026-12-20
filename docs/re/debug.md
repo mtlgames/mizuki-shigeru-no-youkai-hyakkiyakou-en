@@ -73,7 +73,9 @@ drawn) and then presses on a timeout.
 
 ## Ending (verified: `ending*` scenes)
 Hour 11 on the last day: the round ends into Enma's throne room (0x202, 0x1FF-0x1FC), the yokai crowd (0x128,
-0x129), a staff/credits text page, then the results screen (PLAYER 1-4 bars, scores), then the boot sequence again.
+0x129), ten staff/credits pages, then the results screen (PLAYER 1-4 bars, scores), then the boot sequence again.
+Phase 5 replaced fixed waits with execution gates at $84:E2A4 and $84:E2D2. This corrects the old
+ending_staff shot (crowd) and ending_results shot (staff). See `work/qa/marker/` for updated proofs.
 
 ## Event screens: text waits, not WAIT_PCS
 Shop, battle and greeting text stops at the printer's `{wait}` without a WAIT_PCS loop, so warp.lua's gated `press`

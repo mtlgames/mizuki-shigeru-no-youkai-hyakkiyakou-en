@@ -119,14 +119,14 @@ BLOCKS = [
     {
         "file": "84_yokai.json",
         "bank": 0x84,
-        "title": "Yokai names and kana readings (bank $84: $84:8EBC, 72 entries)",
-        "ranges": [(0x020F4C, 0x021281)],
+        "title": "Yokai types ($84:8E80) and names with readings ($84:8EBC)",
+        "ranges": [(0x020E88, 0x020EBC), (0x020F4C, 0x021281)],
         "tables": [
+            {"off": 0x020E80, "count": 4},
             {"off": 0x020EBC, "count": 72},
         ],
         "nontext": [],
-        "notes": "Read by the yokai detail routine at $81:A7C3 (LDA $84:8EBC,x at $81:A83E; each entry is kanji name + {nl} + kana reading). "
-                 "Not reached by the phase-2 scene list because that screen needs a party yokai; reader is static-verified.",
+        "notes": "Detail screen uses ADC #$8EBC at $81:A83E for the name and ADC #$8E80 at $81:A86E for the type.",
     },
     {
         "file": "84_items.json",
@@ -176,10 +176,7 @@ BLOCKS = [
             {"off": 0x012E35C, "count": 72},
         ],
         "nontext": [],
-        "notes": "Only reader: LDA $A5E35C,x at $82:9D16 inside $82:9C93, but that branch runs only when A < 0x48. "
-                 "All four JSL $829C93 call sites pass A >= 0x48 (0xDB, 0xE8, 0xEF, or 0x1B4+item_id), which takes "
-                 "the JMP $82:A104 image branch; runtime probe never hit $82:9D16. Dead/leftover in this ROM revision; "
-                 "extracted and checked for completeness.",
+        "notes": "Party menu $81:8A23 calls $82:9CD0 with a yokai index below $48. LDA $A5E35C,x at $82:9D16.",
     },
     {
         "file": "80_names.json",

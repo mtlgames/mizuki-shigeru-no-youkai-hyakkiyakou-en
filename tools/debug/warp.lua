@@ -76,7 +76,7 @@ local function stage_steps(name, o)
   elseif name == "p2level" then return P("a")
   elseif name == "days" then return cat({ { "msg", 0x008 } }, o.days == 2 and P("up", "a") or P("a"))  -- 01/02
   elseif name == "file" then return cat({ { "msg", 0x073 } }, o.save and P("a") or P("down", "down", "a"))
-  elseif name == "confirm" then return cat({ { "msg", 0x00F } }, P("a"))       -- はい
+  elseif name == "confirm" then return { { "msg", 0x00F }, { "press", "a", 180 } } -- three full lines
   end
   return {}
 end
@@ -92,6 +92,8 @@ end
 local function NEWGAME(o) return AT("game", o) end
 -- After NEWGAME with a human p1: A through the opening dialogue to p1's board menu (いどう なかま おふだ まわり せってい)
 local BOARD = { { "until", "a", { msg = 0x00A } }, { "exec", 0x84DA59 } }
+-- Give yokai 1 to player 1. $84:8231 derives the party list from the owner byte of each 8-byte record.
+local PARTY = { { "poke", 0x7F7893, 0 } }
 
 -- A human-p1 new game with p1 moved to (area, x, y) as soon as the game's player init ($84:A9B4-AA29: hour 0,
 -- everyone in hell at fixed squares) has run, before the first board loads.
@@ -139,21 +141,30 @@ local SCENES = {
   char_select      = H(cat(AT("p1char"), { { "msg", 0x003 } }), 60),
   human_cpu        = H(cat(AT("p1type"), { { "exec", 0x84DA59 } }), 60),
   cpu_level        = H(cat(AT("p1level"), { { "exec", 0x84DA59 } }), 60),
-  name_entry       = H(cat(AT("p1name"), { { "exec", 0x84B5DE } }, P("a")), 60),
-  name_entry_kata  = H(cat(AT("p1name"), { { "exec", 0x84B5DE } }, P("select")), 60),
-  name_entry_daku  = H(cat(AT("p1name"), { { "exec", 0x84B5DE } }, P("select", "select")), 60),
+  name_entry       = H(cat(AT("p1name"), { { "exec", 0x84B5DE }, { "wait", 100 } }, P("a")), 60),
+  name_entry_kata  = H(cat(AT("p1name"), { { "exec", 0x84B5DE }, { "wait", 120 } }, P("select")), 80),
+  name_entry_daku  = H(cat(AT("p1name"), { { "exec", 0x84B5DE }, { "wait", 120 } }, P("select"),
+                       { { "wait", 80 } }, P("select")), 80),
   char_select_p2   = H(cat(AT("p2char"), { { "msg", 0x004 } }), 60),
   play_days        = H(cat(AT("days"), { { "msg", 0x008 } }), 60),
   file_select      = H(cat(AT("file"), { { "msg", 0x073 } }), 60),
   -- all-CPU game on file 1: the game writes the battery save as it plays (run with NOSTOP=1 to let it go on)
   saved_game       = H(cat(NEWGAME({ save = true }), { { "msg", 0x0CF } }), 60),
-  confirm          = H(cat(AT("confirm"), { { "msg", 0x00F } }), 60),
+  confirm          = H(cat(AT("confirm"), { { "msg", 0x00F } }), 150),
   opening          = H(cat(NEWGAME({ p1 = "human" }), { { "msg", 0x14B } }), 120),
+  opening_page2    = H(cat(NEWGAME({ p1 = "human" }), { { "msg", 0x14B }, { "twait" },
+                       { "wait", 16 }, { "tap", "a" } }), 150),
   turn_start       = H(cat(NEWGAME({ p1 = "human" }), { { "until", "a", { msg = 0x0CF } } }), 60),
   board_menu       = H(cat(NEWGAME({ p1 = "human" }), BOARD), 60),
   move_menu        = H(cat(NEWGAME({ p1 = "human" }), BOARD, P("a"), { { "msg", 0x147 } }), 60),
   slot             = H(cat(NEWGAME({ p1 = "human" }), BOARD, P("a"), { { "msg", 0x147 } }, P("a")), 60),
   party_menu       = H(cat(NEWGAME({ p1 = "human" }), BOARD, P("down", "a")), 60),
+  party_effect     = H(cat(NEWGAME({ p1 = "human" }), BOARD, PARTY, P("down", "a", "a"),
+                           { { "exec", 0x829D16 } }), 80),
+  party_detail     = H(cat(NEWGAME({ p1 = "human" }), BOARD, PARTY, P("down", "a", "down", "a"),
+                           { { "exec", 0x829D16 }, { "wait", 60 }, { "until", "a", 0x81A83E } }), 100),
+  level_event      = H(cat(NEWGAME(), { { "land", 0xB05F }, { "exec", 0x82A311 } }), 42),
+  board_status     = H(cat(NEWGAME({ p1 = "human" }), BOARD, P("b"), { { "exec", 0x81E578 } }), 80),
   ofuda_menu       = H(cat(NEWGAME({ p1 = "human" }), BOARD, P("down", "down", "a")), 60),
   look_around      = H(cat(NEWGAME({ p1 = "human" }), BOARD, P("down", "down", "down", "a")), 60),
   settings         = H(cat(NEWGAME({ p1 = "human" }), BOARD, P("down", "down", "down", "down", "a")), 60),
@@ -178,15 +189,16 @@ local SCENES = {
   ending           = H(cat(NEWGAME(), { { "msg", 0x0CF }, { "poke", HOUR, 11 }, { "msg", 0x202 } }), 120),
   ending_crowd     = H(cat(NEWGAME(), { { "msg", 0x0CF }, { "poke", HOUR, 11 }, { "msg", 0x128 } }), 120),
   ending_yokai     = H(cat(NEWGAME(), { { "msg", 0x0CF }, { "poke", HOUR, 11 }, { "msg", 0x129 }, { "wait", 400 } }), 1),
-  ending_staff     = H(cat(NEWGAME(), { { "msg", 0x0CF }, { "poke", HOUR, 11 }, { "msg", 0x129 }, { "wait", 1050 } }), 1),
-  ending_results   = H(cat(NEWGAME(), { { "msg", 0x0CF }, { "poke", HOUR, 11 }, { "msg", 0x129 }, { "wait", 2300 } }), 1),
+  -- Longer text changes when the crowd and the ten credit maps finish. Wait on the actual fades.
+  ending_staff     = H(cat(NEWGAME(), { { "msg", 0x0CF }, { "poke", HOUR, 11 }, { "exec", 0x84E2A4 } }), 50),
+  ending_results   = H(cat(NEWGAME(), { { "msg", 0x0CF }, { "poke", HOUR, 11 }, { "exec", 0x84E2D2 } }), 50),
   -- a 2-day game: the end of day 1 gives the mid-game report (0x11B)
   day_report       = H(cat(NEWGAME({ days = 2 }), { { "msg", 0x0CF }, { "poke", HOUR, 11 }, { "msg", 0x11B } }), 90),
   -- sub-screens
   -- Event screens print through the message printer's own {wait} (not a WAIT_PCS loop), so their presses repeat
   -- until the next message id shows (tools/probes/textwait.lua + msglog.lua): shop menu labels 0x12F-0x131,
   -- buy 0x0F4; battle 0x0E8 > attack 0x0EF > result 0x0F0 > 0x1FB; greeting 0x0EB > 0x1F5.
-  ev_shop_menu     = event("shop", nil, SHOP_MENU),
+  ev_shop_menu     = event("shop", nil, cat(SHOP_MENU, { { "exec", 0x84DA59 } })),
   ev_shop_buy      = event("shop", nil, cat(SHOP_MENU, { { "until", "a", { msg = 0x0F4 } }, { "wait", 40 } })),
   ev_shop_sell     = event("shop", nil, cat(SHOP_MENU, P("down", "a"), { { "wait", 90 } })),
   ev_battle_attack = event("yokai", nil, { { "msg", 0x155 }, { "until", "a", { msg = 0x0EF } }, { "wait", 60 } }),
@@ -200,6 +212,10 @@ local SCENES = {
   party_part       = H(cat(NEWGAME({ p1 = "human" }), BOARD, P("down", "a"), { { "exec", 0x84DA59 } },
                        P("down", "down", "a")), 60),
   ofuda_use        = H(cat(NEWGAME({ p1 = "human" }), BOARD, P("down", "down", "a"), { { "exec", 0x84DA59 } }, P("a")), 60),
+  item_list        = H(cat(NEWGAME({ p1 = "human" }), BOARD,
+                       { { "poke", 0x7F9E55, 6 }, { "poke", 0x7F9E56, 0xFF }, { "poke", 0x7F9E74, 2, true } },
+                       P("down", "down", "a"), { { "exec", 0x84DA59 } }, P("a"),
+                       { { "exec", 0x81F221 } }), 90),
   ofuda_discard    = H(cat(NEWGAME({ p1 = "human" }), BOARD, P("down", "down", "a"), { { "exec", 0x84DA59 } },
                        P("down", "a")), 60),
   settings_move    = H(cat(NEWGAME({ p1 = "human" }), BOARD, P("down", "down", "down", "down", "a"),
@@ -211,6 +227,27 @@ local SCENES = {
   settings_control = H(cat(NEWGAME({ p1 = "human" }), BOARD, P("down", "down", "down", "down", "a"),
                        { { "exec", 0x84DA59 } }, P("down", "down", "down", "a")), 60),
 }
+
+-- Exercise rare layouts with their real print routines, sizes and coordinates. Redirect the
+-- initial title-menu draw in emulator memory only. Return to the title's normal input wait.
+local windows = {
+  sample_inventory = { 0x0B },
+  sound_windows = { 0x6A, 0x6C },
+  info_windows = { 0x67, 0x5A, 0x47, 0x45 },
+  slot_window = { 0x44 },
+}
+if windows[SCENE] then
+  -- 00E is an inline five-item list. Normal play builds the list in WRAM and uses 011 instead.
+  if SCENE == "sample_inventory" then patch(0x82956E, { 0x0E, 0 }) end
+  local code = {}
+  for _, index in ipairs(windows[SCENE]) do
+    for _, b in ipairs({ 0xA9, index, 0x10, 0x22, 0x93, 0x92, 0x82 }) do code[#code + 1] = b end
+  end
+  code[#code + 1] = 0x6B
+  patch(0x82FC40, code)
+  patch(0x84A374, { 0x22, 0x40, 0xFC, 0x82, 0xEA, 0xEA, 0xEA })
+  SCENES[SCENE] = H(TITLE_MENU, 60)
+end
 
 -- Engine ------------------------------------------------------------------------------------------------------
 -- scene_states.py --sav-cases boots each save with only SCENE_FLAG set: prove it loads by continuing file 1

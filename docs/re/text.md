@@ -27,8 +27,8 @@ No earlier fan patch exists (web search 2026-12-20). The game is a sugoroku boar
   to WRAM $7E:8000-$7E:FFFF from asset 0x058 (`$91:8000`, file 0x88000-0x8C906, compressed) by the WRAM decoder
   (store at $80:D6DC) on boot-route frames 1521-1568 (verified: `tools/kss.py dump 88000` equals the WRAM dump;
   format in `compression.md`).
-- Second font: asset 0x213 (`$A3:AEA7`, 16 KiB decompressed): the same glyph order drawn 8x16 (32 bytes per glyph).
-  Which screens use it is not traced yet (phase 2/5).
+- Second font: asset 0x213 (`$A3:AEA7`, 16 KiB decompressed) is loaded for the ten prebuilt staff maps.
+  See G9 in graphics.md. Their tile indices are separate from the bitmap text encoding.
 - The renderer draws into a 2bpp bitmap at $7E:2000 with x in pixels ($D818; tests x&7 for sub-tile shift), so a
   VWF needs only a width table and a smaller advance: good news for phase 5.
 
@@ -63,6 +63,7 @@ two-level index, a 1-entry table, and icon-heavy strings); the phase-4 manifest 
 | 0x0F9CB-0x0FB10 (`$81`) | two-level: index `$81:F9AF` (7 slots) -> subtables `$81:F9BD` (7), `$81:F9F0` (7), `$81:FA23` (8), `$81:FA60` (7), `$81:FA93` (8), `$81:FAD0` (8), `$81:FB0A` (1) | prefecture names per region (北海道..沖縄) plus `$81:FB0A[0]` -> 0xFB0C 地獄. Note: `0xFB0A` is a pointer word (`0C FB` = 0xFB0C), not the text "別{br}地獄"; the real string at 0xFB0C is `地獄` (5 bytes). |
 | 0x12BBA-0x14B74 (`$82`) | `$82:A7AC` (0x207 / 519) | main messages; see above |
 | 0x17349-0x17C3E (`$82`) | `$82:F311` (28 entries, cells 0x17311-0x17349; includes `$82:F341` = entries 0x18-0x1B) and `$82:F53E` (47, cells 0x1753E-0x1759C) | level-up/event/item-effect lines, empty slot 0x17 (`{end}` at 0x174D9), poison/sleep/no-encounter lines (0x18-0x1B), おまもり equip-stat descriptions |
+| 0x20E88-0x20EBB (`$84`) | `$84:8E80` (4) | level and elemental type on party detail, byte 3 replaced with a digit at runtime |
 | 0x20F4C-0x21280 (`$84`) | `$84:8EBC` (72) | yokai names with kana readings: `竜{nl}りゅう` |
 | 0x250F7-0x2526B (`$84`) | `$84:D09D` (45, cells 0x2509D-0x250F7) | item / ofuda names, `<icon_BE>` prefix. Includes 0x25228 `<icon_BE>ひすい` (slot 39). Three extra names follow the table with no pointer slots: `0x25254` `<icon_BE>ようきばくだん`, `0x2525D` `<icon_BE>かなしばり`, `0x25264` `<icon_BE>しかけはなび` (status `unreferenced`) |
 | 0x252CA-0x2541D (`$84`) | `$84:D26C` (47, cells 0x2526C-0x252CA; `$84:D294` = +0x28 = entry 0x14 of the same table) | charm (おまもり) / kami names, `<icon_BF>` prefix: さるたひこ .. いざなぎ, あまてらす, かぜのまもり .. だいちのまもり |
@@ -83,10 +84,9 @@ happens to decode); the scan's `packed` test still lets those through.
 - `$82:F53E` charm stats (47): reader routine `$82:9C3D` called from `$81:8B2F` in the ofuda/charm menu.
   Corrupt-and-boot: cell 0x17594 (slot 0x2B) pointer changed from 0x17BEA (attack+2) to 0x17C26 (defense+2);
   `ofuda_use` bottom description changed `攻撃が２あがります` -> `防御が２あがります`.
-- `$84:8EBC` yokai names/readings (72): reader `LDA $84:8EBC,x` at `$81:A83E` inside the yokai detail routine
-  starting `$81:A7C3` (loads yokai index from `$7F:9E7E,y`). **Static-verified only**: probe on 28 scenes never
-  entered `$81:A7C3` (the detail screen needs a party yokai, absent in the stock new-game scenes); not
-  corrupt-and-booted yet.
+- `$84:8EBC` names/readings (72) and `$84:8E80` types (4) verified with markers in `party_detail`.
+  The instructions at `$81:A83E` and `$81:A86E` add the base to twice the index, then dereference through
+  [$70]. Give player 1 a yokai via its owner byte at `$7F:7893` before `$84:8231` builds the party.
 - `$84:D09D` item names (45+3): read/format via `$81:F11B`/`$81:F197`/`$81:F222` (`LDA $84D09D,x`).
   Corrupt-and-boot: cell 0x250A9 (slot 6, ななのおふだ) -> slot 4; `ev_ofuda_slot` showed `ごのおふだ`.
 - `$84:D26C` charm names (47): read/format via `$81:F10B`/`$81:F188`/`$81:F213` (`LDA $84D26C,x`).
@@ -94,12 +94,8 @@ happens to decode); the scan's `packed` test still lets those through.
   changed from さるたひこ).
 - `$84:D73A` skill names (80): reader `LDA $84D73A,x` at `$80:9CAE`.
   Corrupt-and-boot: cell 0x257CA (slot 0x48 ふぶき) -> slot 0x47 ねんえき; `ev_battle_attack` showed `「ねんえき！！」`.
-- `$A5:E35C` ability lines (72): the only reference is `LDA $A5E35C,x` at `$82:9D16` inside `$82:9C93`, in the
-  branch taken only when A < 0x48 (CMP #$0048 / BCC at `$82:9D0B`). All four `JSL $829C93` call sites pass
-  A >= 0x48 (`0x00DB` at file 0x8A03, `0x00E8` at 0x1BB4, `0x00EF` at 0x1CDA, `0x01B4+item` at 0x8B40) and take
-  the `JMP $82:A104` image branch instead. Runtime probe confirmed `$82:9C93` is entered
-  (`ev_battle_attack`/`ev_battle_end`/`day_report`) but `$82:9D16` never executes. The table and branch are dead /
-  leftover in this ROM revision; extracted for completeness, status not translated-priority.
+- `$A5:E35C` ability lines (72) verified in `party_effect`. The four calls to `$82:9C93` print main messages,
+  but `$81:8A23` calls the next routine at `$82:9CD0` with A < 0x48, reaching `$82:9D16`.
 - `$81:F9AF` prefecture index + subtables: board-location label routine `$81:E86B` reads index at `$81:E87B` (and
   `$81:E51C`, `$81:E8BF` in other panels); yokai detail routine also reads it at `$81:A962`.
   Corrupt-and-boot: (a) cell 0xFB0A (index slot 6's 1-entry cell) changed from 0xFB0C to 0xFA12 -> `look_around`

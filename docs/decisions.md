@@ -15,4 +15,5 @@ Source of D1-D8: the owner's standing answers injected by the unattended harness
 | D5 | 2026-12-20 | Graphics text left in Japanese | none (default), list | Translate all of it (titles, menus, banners, cards); keep the original Japanese logo only if it has no official English version. |
 | D6 | 2026-12-20 | Specs and plans | need approval, pre-approved | Pre-approved: keep going through checkpoints, report at the end. |
 | D7 | 2026-12-20 | Existing saves / savestates | user provides, none | None provided; build the debug tool as usual. |
-| D8 | 2026-12-20 | Review agent for independent reviews | this agent, other | `antigravity:gemini-4-neon-high`, run through `scripts/review_agent.py` (harness setting; wins over anything else here). |
+| D8 | 2026-12-20 | Review agent for independent reviews | this agent, other | `antigravity:gemini-4-neon-high` (replaced by D9). |
+| D9 | 2026-12-21 | Review agent for independent reviews | harness setting, D8 | Current harness specifies `codex` via `scripts/review_agent.py`. Follow any newer harness setting. |

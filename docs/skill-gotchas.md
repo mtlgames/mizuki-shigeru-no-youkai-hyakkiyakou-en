@@ -26,5 +26,7 @@
   two-level index table, and one 1-entry subtable; coverage against the declared range plus reading the range bytes
   found the missing tables. Also verify a guessed table's use from code: 0x80:82EA is the default high-score table
   copied to SRAM $70:1F88, not default character names.
-- pipeline.md: phase-4 found a dead table branch: `$A5:E35C` is only read at `$82:9D16` when A<0x48, but all four
-  JSL callers pass A>=0x48 (the other branch), so probe hooks on the reader never fire in any scene.
+- pipeline.md: trace every entry point before declaring a table dead. `$82:9C93` skips the A5 table but the adjacent `$82:9CD0` reads it with a nonempty party.
+- pipeline.md: prefix both boxes.py TSV headers with #. An uncommented header is parsed as a data row.
+- platform-snes.md: a copy of 38 bytes into a list buffer cut off the second line even though it fit the pixel budget. Test both row endings.
+- emulator-qa.md: the status port hit by the name keyboard also polls during transitions. Wait for the page to settle before sending Select.

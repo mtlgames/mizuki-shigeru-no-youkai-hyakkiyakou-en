@@ -16,17 +16,22 @@ uncompressed glyph graphics: every graphics-text source is a compressed asset (`
 | G4 | boot, f830-1140 | prologue ―閻魔― こよい集まってもらったのは ほかでもない (typed in) | BG3 2bpp | asset 0x238, map `$A6:8394` 32x28 (VRAM dump f960, BG3 render) | same; check the type-in reveal order with English |
 | G5 | title | logo 水木しげるの 妖怪百鬼夜行 | BG1 4bpp | tiles asset 0x239 (`$9F:9771`, VRAM word `$2000`), maps `$A6:EC94`/`$A6:F394`/`$A6:FA94` (maplog.lua; BG1 render f1380) | keep Japanese (D5: no official English logo exists); optional English subtitle is a phase-6 call |
 | G6 | title | ©1995 水木プロ/KSS | OBJ 16x16, tiles 0xA0-0xAC, 0xC0-0xCC | asset 0x23A (`$9F:D9A2`) bytes 0x1400-0x17BF (`vramfind.py` on the f1380 VRAM dump) | redraw "©1995 Mizuki Pro/KSS" |
-| G7 | name entry | SELECT / 次ページ label | text font cells E4/E5 | main font asset 0x058 glyphs 0xE4-0xE5 (fontsheet) | redraw "SELECT: Next" in the new font |
+| G7 | name entry | SELECT / 次ページ label | original font cells E4/E5 | asset 0x058 | marker uses Latin keys and a Select hint. Retain it and explain Select in 077. |
 | G8 | menus, board, status | one-cell kanji icons 罠 HP 進 鵺 食 眠 毒 引 → 番 後 別 探 的 and E6-EF (雨 死 骨 災 吸 血 進 命..) | text font cells 01-0F, E6-EF | asset 0x058 (fontsheet; codes in `tbl/jp.tbl`) | English icons or short labels in the new font (phase 5 font plan) |
-| G9 | not yet seen | 8x16 copy of the text font | ? | asset 0x213 (`$A3:AEA7`, fontsheet: same glyph order, 32 bytes a glyph) | find its screen with the debug tool; replace with the English font |
+| G9 | staff credits | 10 credit pages | BG3 maps | asset 0x213 (`$A3:AEA7`), loaded at `$84:E269`. `$84:E30C` contains ten long addresses (stride 4) to 32×28 word maps at `$A5:9D5C` through `$A5:DC5C` inclusive, stride $700. | D3 English. Rebuild the tile sheet and all ten maps together. |
+| G10 | board, start of each hour | 子ノ刻 through 亥ノ刻 | BG3 2bpp | `$82:9067` selects asset 0x221 + hour ($7F:70F4), then `$82:9080` loads common 0x220. Exact VRAM matches for 子 and ノ刻 in marker turn_start f2840. | redraw suffix and twelve prefixes |
+| G11 | shop, inventory, elemental panels | 所持霊力 お品書き お値段 持ち物 地 水 風 火 | BG2 4bpp | matching tile ranges in assets 0xED/0xEF (`$93:9363`, shared) and 0xEE (`$9C:9970`). `ev_shop_buy` BG2 map byte $F000. | Redraw both sources. Each shop label is 6×2 tiles. See offsets below. |
+| G12 | battle and results | attacker, opponent, skill, HP digits, PLAYER 1-4 | bitmap and graphics | marker ev_battle_attack shows 002, 06F then 082+ in nameplates and 0EF with D73A attack, all through the bitmap printer | translate via script and player names. Check results numerals at QA. |
+| G13 | results backdrop | dark vertical lettering on two signs behind scores | BG1 | `$84:9982` loads 0x24B (`$A0:835B`, 32 KiB 4bpp) and 0x24C. BG1 map `$84:9BCD` at x7-9 and x11-14 near y6-12. | Inspect the unobscured background with its palette for redraw. Leave the English PLAYER labels. |
 
-| G10 | board, start of each hour | hour banner (子ノ刻 ... 亥ノ刻) | ? | source not found yet; seen in phase 2 runs (`turn_start`, cpu2 game) | find the source in phase 5; redraw |
-| G11 | shop (`ev_shop*`) | window labels お品書き / お値段 / 所持霊力 | ? | guess: tiles (framed label style like G10); not checked against msglog | find the source in phase 5; redraw if tiles |
-| G12 | battle (`ev_battle*`), results (`ending_results`) | battle panels; results "PLAYER 1-4" (already Latin) | ? | seen in phase 2 proof shots | check in phase 5 which parts are Japanese tiles |
+## Phase 5 tile measurements
+G11 uses a 16-tile-wide sheet. Start at decompressed byte $4000, VRAM byte $8000. The shop labels
+start at relative tile indices $00 (power), $06 (stock), $20 (price), $26 (inventory). Add $10 for the
+second row. The four elements occupy two columns each starting at $0C, $2C, $4C and $6C.
+`work/qa/marker/ev_shop_buy/panel.vram.bin` is dumped by the marker tour.
 
-## Not yet reached (add rows when the debug tool / marker tour shows them)
-Phase 2 reached the battle screen, Japan areas 0-5, the shop, party/ofuda/settings menus, the ending and results
-screens and the high-score screen (states in `work/states/`, list in `tools/debug/scenes.tsv`): G10-G12 above came
-from them. Still to check tile by tile in phase 5's marker tour (`jp_left.py` can't see tiles): prefecture banners,
-staff credits page (`ending_staff`), game over. The static sweep found no other Japanese glyph sheets in any asset, so
-text on those screens is expected to come from the font (strings) or from G2-G12 sources.
+The ten G9 screens use the dedicated font and tilemaps. The entire 16 KiB asset matched VRAM at
+byte $A000 in `work/qa/marker/ending_staff/panel.vram.bin`. The previous ending_results warp actually
+stopped on the first staff page. Wait on the post-fade calls at $84:E2A4 (staff) and $84:E2D2 (results).
+The board location label is a variable (12E) fed by the $81 prefecture table. Check any other banners,
+including any game-over variant, in the final graphics tour.

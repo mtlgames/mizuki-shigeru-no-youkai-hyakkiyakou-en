@@ -2,8 +2,19 @@
  "_meta": {
   "file": "84_yokai.json",
   "bank": "84",
-  "title": "Yokai names and kana readings (bank $84: $84:8EBC, 72 entries)",
+  "title": "Yokai types ($84:8E80) and names with readings ($84:8EBC)",
   "tables": [
+   {
+    "name": "84:8E80",
+    "off": "020E80",
+    "count": 4,
+    "strings": [
+     "020E88",
+     "020E95",
+     "020EA2",
+     "020EAF"
+    ]
+   },
    {
     "name": "84:8EBC",
     "off": "020EBC",
@@ -86,14 +97,86 @@
   ],
   "ranges": [
    [
+    "020E88",
+    "020EBC"
+   ],
+   [
     "020F4C",
     "021281"
    ]
   ],
   "nontext": [],
-  "notes": "Read by the yokai detail routine at $81:A7C3 (LDA $84:8EBC,x at $81:A83E; each entry is kanji name + {nl} + kana reading). Not reached by the phase-2 scene list because that screen needs a party yokai; reader is static-verified."
+  "notes": "Detail screen uses ADC #$8EBC at $81:A83E for the name and ADC #$8E80 at $81:A86E for the type."
  },
  "entries": [
+  {
+   "id": "84:020E88",
+   "bank": "84",
+   "off": "020E88",
+   "len": 13,
+   "jp": "ＬＶ：０{nl}地の妖怪{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:8E80",
+     "index": 0,
+     "cell": "020E80"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:020E95",
+   "bank": "84",
+   "off": "020E95",
+   "len": 13,
+   "jp": "ＬＶ：０{nl}水の妖怪{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:8E80",
+     "index": 1,
+     "cell": "020E82"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:020EA2",
+   "bank": "84",
+   "off": "020EA2",
+   "len": 13,
+   "jp": "ＬＶ：０{nl}風の妖怪{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:8E80",
+     "index": 2,
+     "cell": "020E84"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:020EAF",
+   "bank": "84",
+   "off": "020EAF",
+   "len": 13,
+   "jp": "ＬＶ：０{nl}火の妖怪{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:8E80",
+     "index": 3,
+     "cell": "020E86"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
   {
    "id": "84:020F4C",
    "bank": "84",

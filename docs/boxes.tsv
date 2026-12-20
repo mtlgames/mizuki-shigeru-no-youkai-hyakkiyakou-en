@@ -1,0 +1,54 @@
+#group	wrap	line_max	shot	note
+dialogue	px	192	work/qa/marker/opening/final.png	3 lines. Window 00 at x32, page cursor outside text.
+shop_text	px	200	work/qa/marker/ev_shop_menu/final.png	3 lines. Window 4F at x24, inset choices by 24.
+battle_text	px	192	work/qa/marker/ev_battle_attack/final.png	3 lines. Window 06 at x32.
+count	px	24	work/qa/marker/player_count/final.png	3 lines. 01 x24.
+title	px	72	work/qa/marker/title_menu/final.png	4 lines. 21 x96.
+mode	px	48	work/qa/marker/human_cpu/final.png	2 lines. 20 x40.
+levels	px	56	work/qa/marker/cpu_level/final.png	5 lines. 56 and 79.
+grid	px	232	work/qa/marker/name_entry/final.png	5 lines. 1D-1F start x16. Fixed cursor grid.
+name_prompt	px	120	work/qa/marker/name_entry/final.png	1 line. 25 x96.
+file	px	72	work/qa/marker/file_select/final.png	3 lines. 24 x96.
+save	px	168	work/qa/marker/continue_empty/final.png	2 lines. 22 x48.
+chosen_file	px	72	work/qa/marker/confirm/final.png	1 line. 3B-3D x96.
+player	px	48	work/qa/marker/confirm/final.png	2 lines. 28-39.
+scores	px	24	work/qa/marker/highscore/final.png	1 line. Four single-byte glyphs per record.
+board	px	48	work/qa/marker/board_menu/final.png	5 lines. 07 x24.
+party	px	40	work/qa/marker/party_effect/final.png	3 lines. 08 x96, count frame at x136.
+ofuda	px	40	work/qa/marker/ofuda_use/final.png	2 lines. 09 x96, list overlaps at x136.
+options	px	48	work/qa/marker/settings/final.png	4 lines. 0C x96.
+speed	px	48	work/qa/marker/settings_move/final.png	3 lines. 3F x168.
+move	px	56	work/qa/marker/move_menu/final.png	2 lines. 59 x96.
+encounter	px	56	work/qa/marker/ev_yokai_choice/final.png	2 lines. 5B x184.
+ally	px	88	work/qa/marker/party_effect/final.png	1 line. 0A x152, four list rows.
+battle_name	px	88	work/qa/marker/ev_battle_attack/final.png	1 line. 1B/1C x144, 15 bytes plus end.
+party_size	px	88	work/qa/marker/party_effect/final.png	1 line. 5C x152.
+level	px	136	work/qa/marker/party_effect/final.png	1 line. 5F x104.
+ability	px	192	work/qa/marker/party_effect/final.png	3 lines. 9CD0 panel.
+detail	px	120	work/qa/marker/party_detail/final.png	2 lines. 60 x64 next column x184.
+element	px	48	work/qa/marker/party_detail/final.png	2 lines. 61 x184. Level digit at byte 3.
+hp	px	112	work/qa/marker/party_detail/final.png	1 line. 62 x64.
+uses	px	64	work/qa/marker/party_detail/final.png	1 line. 63 x64.
+region	px	96	work/qa/marker/party_detail/final.png	1 line. 64 x136.
+stats	px	168	work/qa/marker/party_detail/final.png	1 line. 65 x64, reserve final tile under frame.
+points	px	136	work/qa/marker/party_detail/final.png	4 lines. 66 x64.
+detail_back	px	48	work/qa/marker/party_detail/final.png	2 lines. 42 x192.
+place	px	56	work/qa/marker/look_around/final.png	1 line. 4E (7 tiles) or 69 (8 tiles). 9 bytes plus end.
+inventory	px	96	work/qa/marker/ofuda_use/final.png	1 line. 0B x144, seven rows. Includes 8px icon.
+item	px	96	work/qa/marker/item_list/final.png	1 line. 0B x144, item below equipped charm, includes icon.
+item_list	px	96	work/qa/marker/sample_inventory/final.png	7 lines. 0B list buffer. Each row includes an icon.
+shop_item	px	96	work/qa/marker/ev_shop_buy/final.png	1 line. 48 x16, seven rows. Includes icon.
+charm_stat	px	192	work/qa/marker/ofuda_use/final.png	3 lines. 9C3D bottom panel.
+event	px	192	work/qa/marker/level_event/final.png	3 lines. A2D3 timed panel.
+attack	px	192	work/qa/marker/ev_battle_attack/final.png	1 line. EF second row, includes any quotes.
+player_hp	px	128	work/qa/marker/board_status/final.png	1 line. 4C x112.
+power	px	136	work/qa/marker/board_status/final.png	1 line. 4D or 7A x24.
+goal	px	112	work/qa/marker/board_status/final.png	1 line. 72 x24.
+attributes	px	112	work/qa/marker/board_status/final.png	1 line. 7B x24.
+music	px	64	work/qa/marker/sound_windows/final.png	1 line. 6A x112.
+sounds	px	64	work/qa/marker/sound_windows/final.png	1 line. 6C x112.
+catalog	px	104	work/qa/marker/info_windows/final.png	1 line. 67 x80.
+yes_no	px	40	work/qa/marker/info_windows/final.png	2 lines. 5A x200.
+level_help	px	112	work/qa/marker/info_windows/final.png	2 lines. 47 x24.
+return	px	48	work/qa/marker/info_windows/final.png	1 line. 45 x192.
+slot_title	px	184	work/qa/marker/slot_window/final.png	1 line. 44 x40.
