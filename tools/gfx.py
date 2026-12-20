@@ -446,7 +446,7 @@ def shop(rom, assets, t):
             for x in range(16):
                 yy, xx = ty * 8 + y, tx * 8 + x
                 v = new[yy][xx]
-                if 1 <= y <= 13 and 1 <= x <= 13 and v in (0x1, 0x9, 0xA, 0xE, 0xF):
+                if 1 <= y <= 13 and 1 <= x <= 14 and v in (0x1, 0x9, 0xA, 0xE, 0xF):
                     new[yy][xx] = 0xC
                 c = art[y][x]
                 if c == "#":
