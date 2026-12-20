@@ -1,0 +1,969 @@
+{
+ "_meta": {
+  "file": "81_prefectures.json",
+  "bank": "81",
+  "title": "Prefecture / area names (bank $81)",
+  "tables": [
+   {
+    "name": "81:F9AF",
+    "off": "00F9AF",
+    "count": 7,
+    "targets": [
+     {
+      "index": 0,
+      "kind": "table",
+      "off": "00F9BD"
+     },
+     {
+      "index": 1,
+      "kind": "table",
+      "off": "00F9F0"
+     },
+     {
+      "index": 2,
+      "kind": "table",
+      "off": "00FA23"
+     },
+     {
+      "index": 3,
+      "kind": "table",
+      "off": "00FA60"
+     },
+     {
+      "index": 4,
+      "kind": "table",
+      "off": "00FA93"
+     },
+     {
+      "index": 5,
+      "kind": "table",
+      "off": "00FAD0"
+     },
+     {
+      "index": 6,
+      "kind": "table",
+      "off": "00FB0A"
+     }
+    ]
+   },
+   {
+    "name": "81:F9BD",
+    "off": "00F9BD",
+    "count": 7,
+    "strings": [
+     "00F9CB",
+     "00F9D2",
+     "00F9D7",
+     "00F9DC",
+     "00F9E1",
+     "00F9E6",
+     "00F9EB"
+    ]
+   },
+   {
+    "name": "81:F9F0",
+    "off": "00F9F0",
+    "count": 7,
+    "strings": [
+     "00F9FE",
+     "00FA03",
+     "00FA08",
+     "00FA0D",
+     "00FA12",
+     "00FA17",
+     "00FA1E"
+    ]
+   },
+   {
+    "name": "81:FA23",
+    "off": "00FA23",
+    "count": 8,
+    "strings": [
+     "00FA33",
+     "00FA38",
+     "00FA3D",
+     "00FA47",
+     "00FA4C",
+     "00FA51",
+     "00FA56",
+     "00FA5B"
+    ]
+   },
+   {
+    "name": "81:FA60",
+    "off": "00FA60",
+    "count": 7,
+    "strings": [
+     "00FA6E",
+     "00FA73",
+     "00FA78",
+     "00FA7D",
+     "00FA82",
+     "00FA87",
+     "00FA8C"
+    ]
+   },
+   {
+    "name": "81:FA93",
+    "off": "00FA93",
+    "count": 8,
+    "strings": [
+     "00FAA3",
+     "00FAA8",
+     "00FAAD",
+     "00FAB2",
+     "00FAB7",
+     "00FABC",
+     "00FAC6",
+     "00FACB"
+    ]
+   },
+   {
+    "name": "81:FAD0",
+    "off": "00FAD0",
+    "count": 8,
+    "strings": [
+     "00FAE0",
+     "00FAE5",
+     "00FAEA",
+     "00FAEF",
+     "00FAF4",
+     "00FAF9",
+     "00FB00",
+     "00FB05"
+    ]
+   },
+   {
+    "name": "81:FB0A",
+    "off": "00FB0A",
+    "count": 1,
+    "strings": [
+     "00FB0C"
+    ]
+   }
+  ],
+  "ranges": [
+   [
+    "00F9CB",
+    "00FB11"
+   ]
+  ],
+  "nontext": [
+   [
+    "00F9F0",
+    "00F9FE",
+    "pointer table 81:F9F0 cells"
+   ],
+   [
+    "00FA23",
+    "00FA33",
+    "pointer table 81:FA23 cells"
+   ],
+   [
+    "00FA60",
+    "00FA6E",
+    "pointer table 81:FA60 cells"
+   ],
+   [
+    "00FA93",
+    "00FAA3",
+    "pointer table 81:FA93 cells"
+   ],
+   [
+    "00FAD0",
+    "00FAE0",
+    "pointer table 81:FAD0 cells"
+   ],
+   [
+    "00FB0A",
+    "00FB0C",
+    "1-entry pointer table 81:FB0A (hell) -> 0xFB0C"
+   ]
+  ],
+  "notes": "Two-level table: index 81:F9AF (7 region slots) -> per-region pointer tables -> strings. Byte 0xFB0A is a pointer word (0xFB0C), not text; the string starting at 0xFB0C is 地獄."
+ },
+ "entries": [
+  {
+   "id": "81:00F9CB",
+   "bank": "81",
+   "off": "00F9CB",
+   "len": 7,
+   "jp": "北海道{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "81:F9BD",
+     "index": 0,
+     "cell": "00F9BD"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "81:00F9D2",
+   "bank": "81",
+   "off": "00F9D2",
+   "len": 5,
+   "jp": "青森{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "81:F9BD",
+     "index": 1,
+     "cell": "00F9BF"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "81:00F9D7",
+   "bank": "81",
+   "off": "00F9D7",
+   "len": 5,
+   "jp": "秋田{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "81:F9BD",
+     "index": 2,
+     "cell": "00F9C1"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "81:00F9DC",
+   "bank": "81",
+   "off": "00F9DC",
+   "len": 5,
+   "jp": "岩手{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "81:F9BD",
+     "index": 3,
+     "cell": "00F9C3"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "81:00F9E1",
+   "bank": "81",
+   "off": "00F9E1",
+   "len": 5,
+   "jp": "山形{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "81:F9BD",
+     "index": 4,
+     "cell": "00F9C5"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "81:00F9E6",
+   "bank": "81",
+   "off": "00F9E6",
+   "len": 5,
+   "jp": "宮城{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "81:F9BD",
+     "index": 5,
+     "cell": "00F9C7"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "81:00F9EB",
+   "bank": "81",
+   "off": "00F9EB",
+   "len": 5,
+   "jp": "福島{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "81:F9BD",
+     "index": 6,
+     "cell": "00F9C9"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "81:00F9FE",
+   "bank": "81",
+   "off": "00F9FE",
+   "len": 5,
+   "jp": "栃木{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "81:F9F0",
+     "index": 0,
+     "cell": "00F9F0"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "81:00FA03",
+   "bank": "81",
+   "off": "00FA03",
+   "len": 5,
+   "jp": "群馬{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "81:F9F0",
+     "index": 1,
+     "cell": "00F9F2"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "81:00FA08",
+   "bank": "81",
+   "off": "00FA08",
+   "len": 5,
+   "jp": "茨城{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "81:F9F0",
+     "index": 2,
+     "cell": "00F9F4"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "81:00FA0D",
+   "bank": "81",
+   "off": "00FA0D",
+   "len": 5,
+   "jp": "埼玉{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "81:F9F0",
+     "index": 3,
+     "cell": "00F9F6"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "81:00FA12",
+   "bank": "81",
+   "off": "00FA12",
+   "len": 5,
+   "jp": "東京{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "81:F9F0",
+     "index": 4,
+     "cell": "00F9F8"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "81:00FA17",
+   "bank": "81",
+   "off": "00FA17",
+   "len": 7,
+   "jp": "神奈川{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "81:F9F0",
+     "index": 5,
+     "cell": "00F9FA"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "81:00FA1E",
+   "bank": "81",
+   "off": "00FA1E",
+   "len": 5,
+   "jp": "千葉{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "81:F9F0",
+     "index": 6,
+     "cell": "00F9FC"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "81:00FA33",
+   "bank": "81",
+   "off": "00FA33",
+   "len": 5,
+   "jp": "新潟{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "81:FA23",
+     "index": 0,
+     "cell": "00FA23"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "81:00FA38",
+   "bank": "81",
+   "off": "00FA38",
+   "len": 5,
+   "jp": "富山{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "81:FA23",
+     "index": 1,
+     "cell": "00FA25"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "81:00FA3D",
+   "bank": "81",
+   "off": "00FA3D",
+   "len": 10,
+   "jp": "石川・福井{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "81:FA23",
+     "index": 2,
+     "cell": "00FA27"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "81:00FA47",
+   "bank": "81",
+   "off": "00FA47",
+   "len": 5,
+   "jp": "長野{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "81:FA23",
+     "index": 3,
+     "cell": "00FA29"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "81:00FA4C",
+   "bank": "81",
+   "off": "00FA4C",
+   "len": 5,
+   "jp": "岐阜{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "81:FA23",
+     "index": 4,
+     "cell": "00FA2B"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "81:00FA51",
+   "bank": "81",
+   "off": "00FA51",
+   "len": 5,
+   "jp": "山梨{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "81:FA23",
+     "index": 5,
+     "cell": "00FA2D"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "81:00FA56",
+   "bank": "81",
+   "off": "00FA56",
+   "len": 5,
+   "jp": "静岡{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "81:FA23",
+     "index": 6,
+     "cell": "00FA2F"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "81:00FA5B",
+   "bank": "81",
+   "off": "00FA5B",
+   "len": 5,
+   "jp": "愛知{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "81:FA23",
+     "index": 7,
+     "cell": "00FA31"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "81:00FA6E",
+   "bank": "81",
+   "off": "00FA6E",
+   "len": 5,
+   "jp": "京都{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "81:FA60",
+     "index": 0,
+     "cell": "00FA60"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "81:00FA73",
+   "bank": "81",
+   "off": "00FA73",
+   "len": 5,
+   "jp": "兵庫{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "81:FA60",
+     "index": 1,
+     "cell": "00FA62"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "81:00FA78",
+   "bank": "81",
+   "off": "00FA78",
+   "len": 5,
+   "jp": "滋賀{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "81:FA60",
+     "index": 2,
+     "cell": "00FA64"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "81:00FA7D",
+   "bank": "81",
+   "off": "00FA7D",
+   "len": 5,
+   "jp": "三重{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "81:FA60",
+     "index": 3,
+     "cell": "00FA66"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "81:00FA82",
+   "bank": "81",
+   "off": "00FA82",
+   "len": 5,
+   "jp": "奈良{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "81:FA60",
+     "index": 4,
+     "cell": "00FA68"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "81:00FA87",
+   "bank": "81",
+   "off": "00FA87",
+   "len": 5,
+   "jp": "大阪{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "81:FA60",
+     "index": 5,
+     "cell": "00FA6A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "81:00FA8C",
+   "bank": "81",
+   "off": "00FA8C",
+   "len": 7,
+   "jp": "和歌山{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "81:FA60",
+     "index": 6,
+     "cell": "00FA6C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "81:00FAA3",
+   "bank": "81",
+   "off": "00FAA3",
+   "len": 5,
+   "jp": "鳥取{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "81:FA93",
+     "index": 0,
+     "cell": "00FA93"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "81:00FAA8",
+   "bank": "81",
+   "off": "00FAA8",
+   "len": 5,
+   "jp": "島根{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "81:FA93",
+     "index": 1,
+     "cell": "00FA95"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "81:00FAAD",
+   "bank": "81",
+   "off": "00FAAD",
+   "len": 5,
+   "jp": "岡山{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "81:FA93",
+     "index": 2,
+     "cell": "00FA97"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "81:00FAB2",
+   "bank": "81",
+   "off": "00FAB2",
+   "len": 5,
+   "jp": "広島{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "81:FA93",
+     "index": 3,
+     "cell": "00FA99"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "81:00FAB7",
+   "bank": "81",
+   "off": "00FAB7",
+   "len": 5,
+   "jp": "山口{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "81:FA93",
+     "index": 4,
+     "cell": "00FA9B"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "81:00FABC",
+   "bank": "81",
+   "off": "00FABC",
+   "len": 10,
+   "jp": "香川・徳島{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "81:FA93",
+     "index": 5,
+     "cell": "00FA9D"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "81:00FAC6",
+   "bank": "81",
+   "off": "00FAC6",
+   "len": 5,
+   "jp": "高知{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "81:FA93",
+     "index": 6,
+     "cell": "00FA9F"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "81:00FACB",
+   "bank": "81",
+   "off": "00FACB",
+   "len": 5,
+   "jp": "愛媛{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "81:FA93",
+     "index": 7,
+     "cell": "00FAA1"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "81:00FAE0",
+   "bank": "81",
+   "off": "00FAE0",
+   "len": 5,
+   "jp": "福岡{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "81:FAD0",
+     "index": 0,
+     "cell": "00FAD0"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "81:00FAE5",
+   "bank": "81",
+   "off": "00FAE5",
+   "len": 5,
+   "jp": "佐賀{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "81:FAD0",
+     "index": 1,
+     "cell": "00FAD2"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "81:00FAEA",
+   "bank": "81",
+   "off": "00FAEA",
+   "len": 5,
+   "jp": "大分{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "81:FAD0",
+     "index": 2,
+     "cell": "00FAD4"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "81:00FAEF",
+   "bank": "81",
+   "off": "00FAEF",
+   "len": 5,
+   "jp": "熊本{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "81:FAD0",
+     "index": 3,
+     "cell": "00FAD6"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "81:00FAF4",
+   "bank": "81",
+   "off": "00FAF4",
+   "len": 5,
+   "jp": "宮崎{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "81:FAD0",
+     "index": 4,
+     "cell": "00FAD8"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "81:00FAF9",
+   "bank": "81",
+   "off": "00FAF9",
+   "len": 7,
+   "jp": "鹿児島{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "81:FAD0",
+     "index": 5,
+     "cell": "00FADA"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "81:00FB00",
+   "bank": "81",
+   "off": "00FB00",
+   "len": 5,
+   "jp": "長崎{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "81:FAD0",
+     "index": 6,
+     "cell": "00FADC"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "81:00FB05",
+   "bank": "81",
+   "off": "00FB05",
+   "len": 5,
+   "jp": "沖縄{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "81:FAD0",
+     "index": 7,
+     "cell": "00FADE"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "81:00FB0C",
+   "bank": "81",
+   "off": "00FB0C",
+   "len": 5,
+   "jp": "地獄{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "81:FB0A",
+     "index": 0,
+     "cell": "00FB0A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  }
+ ]
+}

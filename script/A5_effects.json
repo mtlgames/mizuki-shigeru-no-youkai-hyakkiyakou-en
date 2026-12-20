@@ -1,0 +1,1322 @@
+{
+ "_meta": {
+  "file": "A5_effects.json",
+  "bank": "A5",
+  "title": "Item/skill effect lines (bank $A5: $A5:E35C, 72 entries)",
+  "tables": [
+   {
+    "name": "A5:E35C",
+    "off": "12E35C",
+    "count": 72,
+    "strings": [
+     "12E3EC",
+     "12E404",
+     "12E41C",
+     "12E436",
+     "12E450",
+     "12E467",
+     "12E480",
+     "12E49A",
+     "12E4B3",
+     "12E4CF",
+     "12E4E9",
+     "12E501",
+     "12E519",
+     "12E52F",
+     "12E546",
+     "12E55F",
+     "12E579",
+     "12E591",
+     "12E5A8",
+     "12E5C6",
+     "12E5DB",
+     "12E5F4",
+     "12E60D",
+     "12E625",
+     "12E63F",
+     "12E657",
+     "12E671",
+     "12E68B",
+     "12E6A4",
+     "12E6BC",
+     "12E6D6",
+     "12E6ED",
+     "12E707",
+     "12E71F",
+     "12E738",
+     "12E751",
+     "12E768",
+     "12E77E",
+     "12E798",
+     "12E7AF",
+     "12E7C9",
+     "12E7E4",
+     "12E7FC",
+     "12E813",
+     "12E82B",
+     "12E846",
+     "12E85F",
+     "12E878",
+     "12E894",
+     "12E8AC",
+     "12E8C3",
+     "12E8DD",
+     "12E8F7",
+     "12E90F",
+     "12E928",
+     "12E940",
+     "12E95A",
+     "12E972",
+     "12E98C",
+     "12E9A5",
+     "12E9BE",
+     "12E9D7",
+     "12E9F0",
+     "12EA07",
+     "12EA21",
+     "12EA3A",
+     "12EA53",
+     "12EA6E",
+     "12EA8B",
+     "12EAA5",
+     "12EABD",
+     "12EAD5"
+    ]
+   }
+  ],
+  "ranges": [
+   [
+    "12E3EC",
+    "12EAED"
+   ]
+  ],
+  "nontext": [],
+  "notes": "Only reader: LDA $A5E35C,x at $82:9D16 inside $82:9C93, but that branch runs only when A < 0x48. All four JSL $829C93 call sites pass A >= 0x48 (0xDB, 0xE8, 0xEF, or 0x1B4+item_id), which takes the JMP $82:A104 image branch; runtime probe never hit $82:9D16. Dead/leftover in this ROM revision; extracted and checked for completeness."
+ },
+ "entries": [
+  {
+   "id": "A5:12E3EC",
+   "bank": "A5",
+   "off": "12E3EC",
+   "len": 24,
+   "jp": "せんとう ：ごう雷{nl}フィールド：ななのおふだ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 0,
+     "cell": "12E35C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E404",
+   "bank": "A5",
+   "off": "12E404",
+   "len": 24,
+   "jp": "せんとう ：しんきろう{nl}フィールド：みつめいし{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 1,
+     "cell": "12E35E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E41C",
+   "bank": "A5",
+   "off": "12E41C",
+   "len": 26,
+   "jp": "せんとう ：子牛鬼{nl}フィールド：いつつめいし{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 2,
+     "cell": "12E360"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E436",
+   "bank": "A5",
+   "off": "12E436",
+   "len": 26,
+   "jp": "せんとう ：骨かなづち{nl}フィールド：じごくのきっぷ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 3,
+     "cell": "12E362"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E450",
+   "bank": "A5",
+   "off": "12E450",
+   "len": 23,
+   "jp": "せんとう ：骨なげ{nl}フィールド：ひとつめいし{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 4,
+     "cell": "12E364"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E467",
+   "bank": "A5",
+   "off": "12E467",
+   "len": 25,
+   "jp": "せんとう ：大あらし{nl}フィールド：ひきよせあみ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 5,
+     "cell": "12E366"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E480",
+   "bank": "A5",
+   "off": "12E480",
+   "len": 26,
+   "jp": "せんとう ：しばりつける{nl}フィールド：ななのおふだ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 6,
+     "cell": "12E368"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E49A",
+   "bank": "A5",
+   "off": "12E49A",
+   "len": 25,
+   "jp": "せんとう ：おしつぶす{nl}フィールド：ねむりきのこ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 7,
+     "cell": "12E36A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E4B3",
+   "bank": "A5",
+   "off": "12E4B3",
+   "len": 28,
+   "jp": "せんとう ：天災せんこく{nl}フィールド：やみのかたまり{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 8,
+     "cell": "12E36C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E4CF",
+   "bank": "A5",
+   "off": "12E4CF",
+   "len": 26,
+   "jp": "せんとう ：炎のおたけび{nl}フィールド：ちからふだ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 9,
+     "cell": "12E36E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E4E9",
+   "bank": "A5",
+   "off": "12E4E9",
+   "len": 24,
+   "jp": "せんとう ：かみつく{nl}フィールド：ななのおふだ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 10,
+     "cell": "12E370"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E501",
+   "bank": "A5",
+   "off": "12E501",
+   "len": 24,
+   "jp": "せんとう ：暴風{nl}フィールド：てんそうのいん{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 11,
+     "cell": "12E372"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E519",
+   "bank": "A5",
+   "off": "12E519",
+   "len": 22,
+   "jp": "せんとう ：吸血{nl}フィールド：ろくのおふだ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 12,
+     "cell": "12E374"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E52F",
+   "bank": "A5",
+   "off": "12E52F",
+   "len": 23,
+   "jp": "せんとう ：しっぽ{nl}フィールド：めざめのはり{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 13,
+     "cell": "12E376"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E546",
+   "bank": "A5",
+   "off": "12E546",
+   "len": 25,
+   "jp": "せんとう ：こいの炎{nl}フィールド：しんぴのふだ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 14,
+     "cell": "12E378"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E55F",
+   "bank": "A5",
+   "off": "12E55F",
+   "len": 26,
+   "jp": "せんとう ：森のいかり{nl}フィールド：みがわりふだ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 15,
+     "cell": "12E37A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E579",
+   "bank": "A5",
+   "off": "12E579",
+   "len": 24,
+   "jp": "せんとう ：カキつぶて{nl}フィールド：とりかぶと{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 16,
+     "cell": "12E37C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E591",
+   "bank": "A5",
+   "off": "12E591",
+   "len": 23,
+   "jp": "せんとう ：ふみつけ{nl}フィールド：かくれみの{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 17,
+     "cell": "12E37E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E5A8",
+   "bank": "A5",
+   "off": "12E5A8",
+   "len": 30,
+   "jp": "せんとう ：仲間にならんか{nl}フィールド：ばけひるのふだ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 18,
+     "cell": "12E380"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E5C6",
+   "bank": "A5",
+   "off": "12E5C6",
+   "len": 21,
+   "jp": "せんとう ：吸血{nl}フィールド：かくれみの{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 19,
+     "cell": "12E382"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E5DB",
+   "bank": "A5",
+   "off": "12E5DB",
+   "len": 25,
+   "jp": "せんとう ：石になれ{nl}フィールド：いつつめいし{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 20,
+     "cell": "12E384"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E5F4",
+   "bank": "A5",
+   "off": "12E5F4",
+   "len": 25,
+   "jp": "せんとう ：大ばさみ{nl}フィールド：ようきのこな{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 21,
+     "cell": "12E386"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E60D",
+   "bank": "A5",
+   "off": "12E60D",
+   "len": 24,
+   "jp": "せんとう ：ほえる{nl}フィールド：とびうめのえだ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 22,
+     "cell": "12E388"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E625",
+   "bank": "A5",
+   "off": "12E625",
+   "len": 26,
+   "jp": "せんとう ：まっ赤な泥{nl}フィールド：かくれみの{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 23,
+     "cell": "12E38A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E63F",
+   "bank": "A5",
+   "off": "12E63F",
+   "len": 24,
+   "jp": "せんとう ：怪力{nl}フィールド：ひとつめいし{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 24,
+     "cell": "12E38C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E657",
+   "bank": "A5",
+   "off": "12E657",
+   "len": 26,
+   "jp": "せんとう ：くさったにおい{nl}フィールド：ごのおふだ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 25,
+     "cell": "12E38E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E671",
+   "bank": "A5",
+   "off": "12E671",
+   "len": 26,
+   "jp": "せんとう ：百目とばし{nl}フィールド：ごのおふだ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 26,
+     "cell": "12E390"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E68B",
+   "bank": "A5",
+   "off": "12E68B",
+   "len": 25,
+   "jp": "せんとう ：かみつく{nl}フィールド：てんそうのいん{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 27,
+     "cell": "12E392"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E6A4",
+   "bank": "A5",
+   "off": "12E6A4",
+   "len": 24,
+   "jp": "せんとう ：はさみ{nl}フィールド：とびうめのえだ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 28,
+     "cell": "12E394"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E6BC",
+   "bank": "A5",
+   "off": "12E6BC",
+   "len": 26,
+   "jp": "せんとう ：ゆめを食うぞ{nl}フィールド：めざめのはり{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 29,
+     "cell": "12E396"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E6D6",
+   "bank": "A5",
+   "off": "12E6D6",
+   "len": 23,
+   "jp": "せんとう ：ひき逃げ{nl}フィールド：よつめいし{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 30,
+     "cell": "12E398"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E6ED",
+   "bank": "A5",
+   "off": "12E6ED",
+   "len": 26,
+   "jp": "せんとう ：フウコン鏡{nl}フィールド：ようきのたま{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 31,
+     "cell": "12E39A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E707",
+   "bank": "A5",
+   "off": "12E707",
+   "len": 24,
+   "jp": "せんとう ：ぬりこむ{nl}フィールド：しんぴのふだ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 32,
+     "cell": "12E39C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E71F",
+   "bank": "A5",
+   "off": "12E71F",
+   "len": 25,
+   "jp": "せんとう ：キュウセイ{nl}フィールド：ようきのこな{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 33,
+     "cell": "12E39E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E738",
+   "bank": "A5",
+   "off": "12E738",
+   "len": 25,
+   "jp": "せんとう ：てっぽう水{nl}フィールド：どくけしこ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 34,
+     "cell": "12E3A0"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E751",
+   "bank": "A5",
+   "off": "12E751",
+   "len": 23,
+   "jp": "せんとう ：まきつく{nl}フィールド：よつめいし{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 35,
+     "cell": "12E3A2"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E768",
+   "bank": "A5",
+   "off": "12E768",
+   "len": 22,
+   "jp": "せんとう ：はさみ{nl}フィールド：みつめいし{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 36,
+     "cell": "12E3A4"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E77E",
+   "bank": "A5",
+   "off": "12E77E",
+   "len": 26,
+   "jp": "せんとう ：命をください{nl}フィールド：ようきのたま{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 37,
+     "cell": "12E3A6"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E798",
+   "bank": "A5",
+   "off": "12E798",
+   "len": 23,
+   "jp": "せんとう ：大鎌{nl}フィールド：どくけしこ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 38,
+     "cell": "12E3A8"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E7AF",
+   "bank": "A5",
+   "off": "12E7AF",
+   "len": 26,
+   "jp": "せんとう ：かまいたち{nl}フィールド：ばけひるのふだ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 39,
+     "cell": "12E3AA"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E7C9",
+   "bank": "A5",
+   "off": "12E7C9",
+   "len": 27,
+   "jp": "せんとう ：こんなかおかい？{nl}フィールド：とりかぶと{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 40,
+     "cell": "12E3AC"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E7E4",
+   "bank": "A5",
+   "off": "12E7E4",
+   "len": 24,
+   "jp": "せんとう ：肉つぶて{nl}フィールド：みがわりふだ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 41,
+     "cell": "12E3AE"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E7FC",
+   "bank": "A5",
+   "off": "12E7FC",
+   "len": 23,
+   "jp": "せんとう ：火炎{nl}フィールド：みつめいし{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 42,
+     "cell": "12E3B0"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E813",
+   "bank": "A5",
+   "off": "12E813",
+   "len": 24,
+   "jp": "せんとう ：火炎{nl}フィールド：ろくのおふだ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 43,
+     "cell": "12E3B2"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E82B",
+   "bank": "A5",
+   "off": "12E82B",
+   "len": 27,
+   "jp": "せんとう ：バリバリ食う{nl}フィールド：やみのかたまり{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 44,
+     "cell": "12E3B4"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E846",
+   "bank": "A5",
+   "off": "12E846",
+   "len": 25,
+   "jp": "せんとう ：くちばし{nl}フィールド：とびうめのえだ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 45,
+     "cell": "12E3B6"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E85F",
+   "bank": "A5",
+   "off": "12E85F",
+   "len": 25,
+   "jp": "せんとう ：ねむり砂{nl}フィールド：ねむりきのこ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 46,
+     "cell": "12E3B8"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E878",
+   "bank": "A5",
+   "off": "12E878",
+   "len": 28,
+   "jp": "せんとう ：あたまわるぞ！{nl}フィールド：じごくのきっぷ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 47,
+     "cell": "12E3BA"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E894",
+   "bank": "A5",
+   "off": "12E894",
+   "len": 24,
+   "jp": "せんとう ：怪力{nl}フィールド：ひきよせあみ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 48,
+     "cell": "12E3BC"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E8AC",
+   "bank": "A5",
+   "off": "12E8AC",
+   "len": 23,
+   "jp": "せんとう ：石なげ{nl}フィールド：とりかぶと{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 49,
+     "cell": "12E3BE"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E8C3",
+   "bank": "A5",
+   "off": "12E8C3",
+   "len": 26,
+   "jp": "せんとう ：ひとりズモウ{nl}フィールド：めざめのはり{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 50,
+     "cell": "12E3C0"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E8DD",
+   "bank": "A5",
+   "off": "12E8DD",
+   "len": 26,
+   "jp": "せんとう ：死へのさそい{nl}フィールド：ひきよせあみ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 51,
+     "cell": "12E3C2"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E8F7",
+   "bank": "A5",
+   "off": "12E8F7",
+   "len": 24,
+   "jp": "せんとう ：むさぼる{nl}フィールド：ろくのおふだ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 52,
+     "cell": "12E3C4"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E90F",
+   "bank": "A5",
+   "off": "12E90F",
+   "len": 25,
+   "jp": "せんとう ：かっぱらい{nl}フィールド：ひとつめいし{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 53,
+     "cell": "12E3C6"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E928",
+   "bank": "A5",
+   "off": "12E928",
+   "len": 24,
+   "jp": "せんとう ：ゼニなげ{nl}フィールド：ようきのこな{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 54,
+     "cell": "12E3C8"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E940",
+   "bank": "A5",
+   "off": "12E940",
+   "len": 26,
+   "jp": "せんとう ：手をいただく{nl}フィールド：ごのおふだ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 55,
+     "cell": "12E3CA"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E95A",
+   "bank": "A5",
+   "off": "12E95A",
+   "len": 24,
+   "jp": "せんとう ：砂かけ{nl}フィールド：ねむりきのこ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 56,
+     "cell": "12E3CC"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E972",
+   "bank": "A5",
+   "off": "12E972",
+   "len": 26,
+   "jp": "せんとう ：ツナミせんこく{nl}フィールド：よつめいし{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 57,
+     "cell": "12E3CE"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E98C",
+   "bank": "A5",
+   "off": "12E98C",
+   "len": 25,
+   "jp": "せんとう ：だきつく{nl}フィールド：てんそうのいん{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 58,
+     "cell": "12E3D0"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E9A5",
+   "bank": "A5",
+   "off": "12E9A5",
+   "len": 25,
+   "jp": "せんとう ：せっぽう{nl}フィールド：とびうめのえだ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 59,
+     "cell": "12E3D2"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E9BE",
+   "bank": "A5",
+   "off": "12E9BE",
+   "len": 25,
+   "jp": "せんとう ：小豆なげ{nl}フィールド：ごのおふだ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 60,
+     "cell": "12E3D4"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E9D7",
+   "bank": "A5",
+   "off": "12E9D7",
+   "len": 25,
+   "jp": "せんとう ：すべり油{nl}フィールド：いつつめいし{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 61,
+     "cell": "12E3D6"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12E9F0",
+   "bank": "A5",
+   "off": "12E9F0",
+   "len": 23,
+   "jp": "せんとう ：ごう雨{nl}フィールド：みがわりふだ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 62,
+     "cell": "12E3D8"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12EA07",
+   "bank": "A5",
+   "off": "12EA07",
+   "len": 26,
+   "jp": "せんとう ：あたしキレイ？{nl}フィールド：よつめいし{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 63,
+     "cell": "12E3DA"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12EA21",
+   "bank": "A5",
+   "off": "12EA21",
+   "len": 25,
+   "jp": "せんとう ：ほうちょう{nl}フィールド：しんぴのふだ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 64,
+     "cell": "12E3DC"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12EA3A",
+   "bank": "A5",
+   "off": "12EA3A",
+   "len": 25,
+   "jp": "せんとう ：オゴメわらい{nl}フィールド：どくけしこ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 65,
+     "cell": "12E3DE"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12EA53",
+   "bank": "A5",
+   "off": "12EA53",
+   "len": 27,
+   "jp": "せんとう ：ゆかいなおどり{nl}フィールド：ねむりきのこ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 66,
+     "cell": "12E3E0"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12EA6E",
+   "bank": "A5",
+   "off": "12EA6E",
+   "len": 29,
+   "jp": "せんとう ：あそんでくれよう{nl}フィールド：やみのかたまり{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 67,
+     "cell": "12E3E2"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12EA8B",
+   "bank": "A5",
+   "off": "12EA8B",
+   "len": 26,
+   "jp": "せんとう ：やめてくれよぉ{nl}フィールド：ちからふだ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 68,
+     "cell": "12E3E4"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12EAA5",
+   "bank": "A5",
+   "off": "12EAA5",
+   "len": 24,
+   "jp": "せんとう ：からみつく{nl}フィールド：みつめいし{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 69,
+     "cell": "12E3E6"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12EABD",
+   "bank": "A5",
+   "off": "12EABD",
+   "len": 24,
+   "jp": "せんとう ：火炎{nl}フィールド：ようきのこな{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 70,
+     "cell": "12E3E8"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "A5:12EAD5",
+   "bank": "A5",
+   "off": "12EAD5",
+   "len": 24,
+   "jp": "せんとう ：ねんえき{nl}フィールド：ようきのたま{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "A5:E35C",
+     "index": 71,
+     "cell": "12E3EA"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  }
+ ]
+}

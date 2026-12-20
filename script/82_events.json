@@ -1,0 +1,1377 @@
+{
+ "_meta": {
+  "file": "82_events.json",
+  "bank": "82",
+  "title": "Level-up / charm-stat messages and event lines (bank $82)",
+  "tables": [
+   {
+    "name": "82:F311",
+    "off": "017311",
+    "count": 28,
+    "strings": [
+     "017349",
+     "017349",
+     "017355",
+     "017361",
+     "01736D",
+     "01737C",
+     "01738B",
+     "01739A",
+     "0173AF",
+     "0173C8",
+     "0173D7",
+     "0173EB",
+     "0173FF",
+     "017412",
+     "017425",
+     "017431",
+     "01743D",
+     "017449",
+     "017456",
+     "017467",
+     "017477",
+     "01749B",
+     "0174BE",
+     "0174D9",
+     "0174DA",
+     "0174EB",
+     "0174FD",
+     "017511"
+    ]
+   },
+   {
+    "name": "82:F53E",
+    "off": "01753E",
+    "count": 47,
+    "strings": [
+     "01759C",
+     "0175C0",
+     "0175E4",
+     "017608",
+     "01762C",
+     "017650",
+     "017674",
+     "017698",
+     "0176BC",
+     "0176E0",
+     "017704",
+     "017729",
+     "01774E",
+     "017772",
+     "017796",
+     "0177BA",
+     "0177DF",
+     "017804",
+     "017829",
+     "01784E",
+     "017873",
+     "01789A",
+     "0178C0",
+     "0178E6",
+     "01790C",
+     "017932",
+     "017957",
+     "01797C",
+     "0179A2",
+     "0179C8",
+     "0179EF",
+     "017A16",
+     "017A3D",
+     "017A64",
+     "017A8B",
+     "017AB2",
+     "017AD9",
+     "017B00",
+     "017B27",
+     "017B4E",
+     "017B75",
+     "017B9C",
+     "017BC3",
+     "017BEA",
+     "017C03",
+     "017C1A",
+     "017C26"
+    ]
+   }
+  ],
+  "ranges": [
+   [
+    "017349",
+    "017C3F"
+   ]
+  ],
+  "nontext": [
+   [
+    "01753E",
+    "01759C",
+    "pointer table 82:F53E cells"
+   ]
+  ],
+  "notes": "82:F341 is not a separate table: it is 82:F311 + 0x30 (entries 0x18..0x1B)."
+ },
+ "entries": [
+  {
+   "id": "82:017349",
+   "bank": "82",
+   "off": "017349",
+   "len": 12,
+   "jp": "ドラムが３つになった！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F311",
+     "index": 0,
+     "cell": "017311"
+    },
+    {
+     "table": "82:F311",
+     "index": 1,
+     "cell": "017313"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:017355",
+   "bank": "82",
+   "off": "017355",
+   "len": 12,
+   "jp": "ドラムが４つになった！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F311",
+     "index": 2,
+     "cell": "017315"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:017361",
+   "bank": "82",
+   "off": "017361",
+   "len": 12,
+   "jp": "ドラムが５つになった！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F311",
+     "index": 3,
+     "cell": "017317"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01736D",
+   "bank": "82",
+   "off": "01736D",
+   "len": 15,
+   "jp": "いどうりょくが５までふえた！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F311",
+     "index": 4,
+     "cell": "017319"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01737C",
+   "bank": "82",
+   "off": "01737C",
+   "len": 15,
+   "jp": "いどうりょくが６までふえた！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F311",
+     "index": 5,
+     "cell": "01731B"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01738B",
+   "bank": "82",
+   "off": "01738B",
+   "len": 15,
+   "jp": "いどうりょくが７までふえた！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F311",
+     "index": 6,
+     "cell": "01731D"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01739A",
+   "bank": "82",
+   "off": "01739A",
+   "len": 21,
+   "jp": "さて、どこにワープするか？{wait}わーーぷぅ！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F311",
+     "index": 7,
+     "cell": "01731F"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0173AF",
+   "bank": "82",
+   "off": "0173AF",
+   "len": 25,
+   "jp": "だれかのスロットを{nl}１こにしちゃえ！{wait}それは…{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F311",
+     "index": 8,
+     "cell": "017321"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0173C8",
+   "bank": "82",
+   "off": "0173C8",
+   "len": 15,
+   "jp": "ライバルといちをかえちゃえ！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F311",
+     "index": 9,
+     "cell": "017323"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0173D7",
+   "bank": "82",
+   "off": "0173D7",
+   "len": 20,
+   "jp": "なんかさみしいな。{wait}みんな、おいでー！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F311",
+     "index": 10,
+     "cell": "017325"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0173EB",
+   "bank": "82",
+   "off": "0173EB",
+   "len": 20,
+   "jp": "だれかが地獄おくりだ！{wait}それは…{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F311",
+     "index": 11,
+     "cell": "017327"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0173FF",
+   "bank": "82",
+   "off": "0173FF",
+   "len": 19,
+   "jp": "{str_7028}は{nl}体力がすこしかいふくした！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F311",
+     "index": 12,
+     "cell": "017329"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:017412",
+   "bank": "82",
+   "off": "017412",
+   "len": 19,
+   "jp": "{str_7028}は{nl}体力がすごくかいふくした！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F311",
+     "index": 13,
+     "cell": "01732B"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:017425",
+   "bank": "82",
+   "off": "017425",
+   "len": 12,
+   "jp": "別に  していますね。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F311",
+     "index": 14,
+     "cell": "01732D"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:017431",
+   "bank": "82",
+   "off": "017431",
+   "len": 12,
+   "jp": "別に  していますね。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F311",
+     "index": 15,
+     "cell": "01732F"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01743D",
+   "bank": "82",
+   "off": "01743D",
+   "len": 12,
+   "jp": "別に  していますね。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F311",
+     "index": 16,
+     "cell": "017331"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:017449",
+   "bank": "82",
+   "off": "017449",
+   "len": 13,
+   "jp": "{str_7028}はきけんをまぬがれた！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F311",
+     "index": 17,
+     "cell": "017333"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:017456",
+   "bank": "82",
+   "off": "017456",
+   "len": 17,
+   "jp": "{str_9E14}との{nl}ゆうじょうがふかまった！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F311",
+     "index": 18,
+     "cell": "017335"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:017467",
+   "bank": "82",
+   "off": "017467",
+   "len": 16,
+   "jp": "{str_7028}と{str_9E14}は{nl}なかがわるくなった！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F311",
+     "index": 19,
+     "cell": "017337"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:017477",
+   "bank": "82",
+   "off": "017477",
+   "len": 36,
+   "jp": "{str_9E14}は{nl}{str_7028}のもとをさってしまった！{nl}でも、いまはこのアイテムはないんだ。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F311",
+     "index": 20,
+     "cell": "017339"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01749B",
+   "bank": "82",
+   "off": "01749B",
+   "len": 35,
+   "jp": "{str_7028}は、{str_9E14}のところにねがえった！{nl}でも、いまはこのアイテムはないんだ。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F311",
+     "index": 21,
+     "cell": "01733B"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0174BE",
+   "bank": "82",
+   "off": "0174BE",
+   "len": 27,
+   "jp": "だれかの攻撃を{nl}つかえなくしちゃえ！{wait}それは…{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F311",
+     "index": 22,
+     "cell": "01733D"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0174D9",
+   "bank": "82",
+   "off": "0174D9",
+   "len": 1,
+   "jp": "{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F311",
+     "index": 23,
+     "cell": "01733F"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0174DA",
+   "bank": "82",
+   "off": "0174DA",
+   "len": 17,
+   "jp": "{str_7028}は、{str_9E14}に{nl}毒のこうげきをした！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F311",
+     "index": 24,
+     "cell": "017341"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0174EB",
+   "bank": "82",
+   "off": "0174EB",
+   "len": 18,
+   "jp": "{str_7028}は、{str_9E14}に{nl}眠りのこうげきをした！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F311",
+     "index": 25,
+     "cell": "017343"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0174FD",
+   "bank": "82",
+   "off": "0174FD",
+   "len": 20,
+   "jp": "エンカウント妖怪が{nl}でなくなった！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F311",
+     "index": 26,
+     "cell": "017345"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:017511",
+   "bank": "82",
+   "off": "017511",
+   "len": 45,
+   "jp": "スロットのすうじが大きいほうが{nl}たくさん霊力をもらえるぞ！{nl}スロット・スタート！！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F311",
+     "index": 27,
+     "cell": "017347"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01759C",
+   "bank": "82",
+   "off": "01759C",
+   "len": 36,
+   "jp": "おまもりはそうびです。{nl}攻撃が２防御が２{nl}ＨＰが２あがります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 0,
+     "cell": "01753E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0175C0",
+   "bank": "82",
+   "off": "0175C0",
+   "len": 36,
+   "jp": "おまもりはそうびです。{nl}攻撃が２防御が１{nl}ＨＰが４あがります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 1,
+     "cell": "017540"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0175E4",
+   "bank": "82",
+   "off": "0175E4",
+   "len": 36,
+   "jp": "おまもりはそうびです。{nl}攻撃が５防御が１{nl}ＨＰが１あがります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 2,
+     "cell": "017542"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:017608",
+   "bank": "82",
+   "off": "017608",
+   "len": 36,
+   "jp": "おまもりはそうびです。{nl}攻撃が１防御が３{nl}ＨＰが３あがります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 3,
+     "cell": "017544"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01762C",
+   "bank": "82",
+   "off": "01762C",
+   "len": 36,
+   "jp": "おまもりはそうびです。{nl}攻撃が１防御が５{nl}ＨＰが１あがります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 4,
+     "cell": "017546"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:017650",
+   "bank": "82",
+   "off": "017650",
+   "len": 36,
+   "jp": "おまもりはそうびです。{nl}攻撃が３防御が１{nl}ＨＰが３あがります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 5,
+     "cell": "017548"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:017674",
+   "bank": "82",
+   "off": "017674",
+   "len": 36,
+   "jp": "おまもりはそうびです。{nl}攻撃が４防御が４{nl}ＨＰが４あがります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 6,
+     "cell": "01754A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:017698",
+   "bank": "82",
+   "off": "017698",
+   "len": 36,
+   "jp": "おまもりはそうびです。{nl}攻撃が６防御が２{nl}ＨＰが６あがります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 7,
+     "cell": "01754C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0176BC",
+   "bank": "82",
+   "off": "0176BC",
+   "len": 36,
+   "jp": "おまもりはそうびです。{nl}攻撃が４防御が２{nl}ＨＰが８あがります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 8,
+     "cell": "01754E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0176E0",
+   "bank": "82",
+   "off": "0176E0",
+   "len": 36,
+   "jp": "おまもりはそうびです。{nl}攻撃が２防御が６{nl}ＨＰが６あがります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 9,
+     "cell": "017550"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:017704",
+   "bank": "82",
+   "off": "017704",
+   "len": 37,
+   "jp": "おまもりはそうびです。{nl}攻撃が１０防御が２{nl}ＨＰが２あがります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 10,
+     "cell": "017552"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:017729",
+   "bank": "82",
+   "off": "017729",
+   "len": 37,
+   "jp": "おまもりはそうびです。{nl}攻撃が２防御が１０{nl}ＨＰが２あがります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 11,
+     "cell": "017554"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01774E",
+   "bank": "82",
+   "off": "01774E",
+   "len": 36,
+   "jp": "おまもりはそうびです。{nl}攻撃が７防御が７{nl}ＨＰが７あがります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 12,
+     "cell": "017556"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:017772",
+   "bank": "82",
+   "off": "017772",
+   "len": 36,
+   "jp": "おまもりはそうびです。{nl}攻撃が９防御が３{nl}ＨＰが９あがります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 13,
+     "cell": "017558"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:017796",
+   "bank": "82",
+   "off": "017796",
+   "len": 36,
+   "jp": "おまもりはそうびです。{nl}攻撃が３防御が９{nl}ＨＰが９あがります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 14,
+     "cell": "01755A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0177BA",
+   "bank": "82",
+   "off": "0177BA",
+   "len": 37,
+   "jp": "おまもりはそうびです。{nl}攻撃が７防御が３{nl}ＨＰが１４あがります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 15,
+     "cell": "01755C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0177DF",
+   "bank": "82",
+   "off": "0177DF",
+   "len": 37,
+   "jp": "おまもりはそうびです。{nl}攻撃が１５防御が３{nl}ＨＰが３あがります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 16,
+     "cell": "01755E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:017804",
+   "bank": "82",
+   "off": "017804",
+   "len": 37,
+   "jp": "おまもりはそうびです。{nl}攻撃が３防御が１５{nl}ＨＰが３あがります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 17,
+     "cell": "017560"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:017829",
+   "bank": "82",
+   "off": "017829",
+   "len": 37,
+   "jp": "おまもりはそうびです。{nl}攻撃が５防御が２５{nl}ＨＰが５あがります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 18,
+     "cell": "017562"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01784E",
+   "bank": "82",
+   "off": "01784E",
+   "len": 37,
+   "jp": "おまもりはそうびです。{nl}攻撃が２５防御が５{nl}ＨＰが５あがります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 19,
+     "cell": "017564"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:017873",
+   "bank": "82",
+   "off": "017873",
+   "len": 39,
+   "jp": "おまもりはそうびです。{nl}攻撃が１０防御が１０{nl}ＨＰが１０あがります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 20,
+     "cell": "017566"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01789A",
+   "bank": "82",
+   "off": "01789A",
+   "len": 38,
+   "jp": "おまもりはそうびです。{nl}攻撃が１１防御が５{nl}ＨＰが２１あがります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 21,
+     "cell": "017568"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0178C0",
+   "bank": "82",
+   "off": "0178C0",
+   "len": 38,
+   "jp": "おまもりはそうびです。{nl}攻撃が１５防御が５{nl}ＨＰが１５あがります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 22,
+     "cell": "01756A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0178E6",
+   "bank": "82",
+   "off": "0178E6",
+   "len": 38,
+   "jp": "おまもりはそうびです。{nl}攻撃が５防御が１５{nl}ＨＰが１５あがります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 23,
+     "cell": "01756C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01790C",
+   "bank": "82",
+   "off": "01790C",
+   "len": 38,
+   "jp": "おまもりはそうびです。{nl}攻撃が８防御が２４{nl}ＨＰが２４あがります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 24,
+     "cell": "01756E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:017932",
+   "bank": "82",
+   "off": "017932",
+   "len": 37,
+   "jp": "おまもりはそうびです。{nl}攻撃が８防御が４０{nl}ＨＰが８あがります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 25,
+     "cell": "017570"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:017957",
+   "bank": "82",
+   "off": "017957",
+   "len": 37,
+   "jp": "おまもりはそうびです。{nl}攻撃が４０防御が８{nl}ＨＰが８あがります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 26,
+     "cell": "017572"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01797C",
+   "bank": "82",
+   "off": "01797C",
+   "len": 38,
+   "jp": "おまもりはそうびです。{nl}攻撃が１６防御が８{nl}ＨＰが３２あがります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 27,
+     "cell": "017574"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0179A2",
+   "bank": "82",
+   "off": "0179A2",
+   "len": 38,
+   "jp": "おまもりはそうびです。{nl}攻撃が２４防御が８{nl}ＨＰが２４あがります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 28,
+     "cell": "017576"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0179C8",
+   "bank": "82",
+   "off": "0179C8",
+   "len": 39,
+   "jp": "おまもりはそうびです。{nl}攻撃が１６防御が１６{nl}ＨＰが１６あがります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 29,
+     "cell": "017578"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0179EF",
+   "bank": "82",
+   "off": "0179EF",
+   "len": 39,
+   "jp": "おまもりはそうびです。{nl}攻撃が２２防御が２２{nl}ＨＰが２２あがります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 30,
+     "cell": "01757A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:017A16",
+   "bank": "82",
+   "off": "017A16",
+   "len": 39,
+   "jp": "おまもりはそうびです。{nl}攻撃が３３防御が１１{nl}ＨＰが３３あがります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 31,
+     "cell": "01757C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:017A3D",
+   "bank": "82",
+   "off": "017A3D",
+   "len": 39,
+   "jp": "おまもりはそうびです。{nl}攻撃が２２防御が１１{nl}ＨＰが４４あがります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 32,
+     "cell": "01757E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:017A64",
+   "bank": "82",
+   "off": "017A64",
+   "len": 39,
+   "jp": "おまもりはそうびです。{nl}攻撃が１１防御が３３{nl}ＨＰが３３あがります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 33,
+     "cell": "017580"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:017A8B",
+   "bank": "82",
+   "off": "017A8B",
+   "len": 39,
+   "jp": "おまもりはそうびです。{nl}攻撃が１１防御が５５{nl}ＨＰが１１あがります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 34,
+     "cell": "017582"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:017AB2",
+   "bank": "82",
+   "off": "017AB2",
+   "len": 39,
+   "jp": "おまもりはそうびです。{nl}攻撃が５５防御が１１{nl}ＨＰが１１あがります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 35,
+     "cell": "017584"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:017AD9",
+   "bank": "82",
+   "off": "017AD9",
+   "len": 39,
+   "jp": "おまもりはそうびです。{nl}攻撃が４２防御が１４{nl}ＨＰが４２あがります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 36,
+     "cell": "017586"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:017B00",
+   "bank": "82",
+   "off": "017B00",
+   "len": 39,
+   "jp": "おまもりはそうびです。{nl}攻撃が２９防御が１４{nl}ＨＰが５８あがります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 37,
+     "cell": "017588"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:017B27",
+   "bank": "82",
+   "off": "017B27",
+   "len": 39,
+   "jp": "おまもりはそうびです。{nl}攻撃が７０防御が１４{nl}ＨＰが１４あがります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 38,
+     "cell": "01758A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:017B4E",
+   "bank": "82",
+   "off": "017B4E",
+   "len": 39,
+   "jp": "おまもりはそうびです。{nl}攻撃が２９防御が２９{nl}ＨＰが２９あがります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 39,
+     "cell": "01758C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:017B75",
+   "bank": "82",
+   "off": "017B75",
+   "len": 39,
+   "jp": "おまもりはそうびです。{nl}攻撃が１４防御が７０{nl}ＨＰが１４あがります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 40,
+     "cell": "01758E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:017B9C",
+   "bank": "82",
+   "off": "017B9C",
+   "len": 39,
+   "jp": "おまもりはそうびです。{nl}攻撃が１４防御が４２{nl}ＨＰが４２あがります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 41,
+     "cell": "017590"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:017BC3",
+   "bank": "82",
+   "off": "017BC3",
+   "len": 39,
+   "jp": "おまもりはそうびです。{nl}攻撃が７５防御が７５{nl}ＨＰが７５あがります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 42,
+     "cell": "017592"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:017BEA",
+   "bank": "82",
+   "off": "017BEA",
+   "len": 25,
+   "jp": "おまもりはそうびです。{nl}攻撃が２あがります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 43,
+     "cell": "017594"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:017C03",
+   "bank": "82",
+   "off": "017C03",
+   "len": 23,
+   "jp": "おまもりはそうびです。{nl}ＨＰが２あがります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 44,
+     "cell": "017596"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:017C1A",
+   "bank": "82",
+   "off": "017C1A",
+   "len": 12,
+   "jp": "おまもりはそうびです。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 45,
+     "cell": "017598"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:017C26",
+   "bank": "82",
+   "off": "017C26",
+   "len": 25,
+   "jp": "おまもりはそうびです。{nl}防御が２あがります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:F53E",
+     "index": 46,
+     "cell": "01759A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  }
+ ]
+}

@@ -12,7 +12,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| `text.md` | encoding, font, control codes, main table, other text blocks and pointer tables, vertical text pages | verified (some kanji and the readers of the minor tables still guesses) |
+| `text.md` | encoding, font, control codes, main table, other text blocks and pointer tables, vertical text pages, phase-4 extraction/coverage/reader traces | verified (phase 4 roundtrip + coverage in `tests/test_extract.py`; guessed kanji confirmed; readers corrupt-and-boot verified except `$84:8EBC` screen not reached and `$A5:E35C` dead branch) |
 | `compression.md` | asset directory `$8C:8000`, compression format, decoders, identity repack (`tools/romimg.py`) | verified (font byte-exact, 619/619 assets round-trip, identity build byte-identical) |
 | `freespace.md` | free-space candidates, expansion plan | candidates only, not trap-tested |
 | `graphics.md` | graphics-text survey G1-G12 | verified sources for G2-G7; G9's screen unknown; G10-G12 sources not found yet |

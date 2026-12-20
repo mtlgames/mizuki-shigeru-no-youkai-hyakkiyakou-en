@@ -1,0 +1,104 @@
+{
+ "_meta": {
+  "file": "80_names.json",
+  "bank": "80",
+  "title": "Default high-score table names (bank $80: 0x50-byte table at 0x02EA, 5 x 16-byte records, copied to SRAM $70:1F88 by $80:833A)",
+  "tables": [],
+  "ranges": [
+   [
+    "0002EA",
+    "00033A"
+   ]
+  ],
+  "nontext": [
+   [
+    "0002EA",
+    "0002EE",
+    "high-score record 0 header: u16 index + u16 icon/character word (0x00BD)"
+   ],
+   [
+    "0002F2",
+    "0002FE",
+    "record 0 tail padding + record 1 header (0x00C1)"
+   ],
+   [
+    "000302",
+    "00030E",
+    "record 1 tail padding + record 2 header (0x00C5)"
+   ],
+   [
+    "000312",
+    "00031E",
+    "record 2 tail padding + record 3 header (0x00C9)"
+   ],
+   [
+    "000322",
+    "00032E",
+    "record 3 tail padding + record 4 header (0x00BE)"
+   ],
+   [
+    "000332",
+    "00033A",
+    "record 4 tail padding"
+   ]
+  ],
+  "notes": "Not character default names: $80:833A copies this 0x50-byte block from $80:82EA to SRAM $70:1F88 when initialising a blank save; the high-score screen shows these names (corrupt-and-boot: highscore). Each 16-byte record: +0 u16 index, +2 u16 icon/id word, +4 4 glyph cells NUL-padded, +8..0x0F zero."
+ },
+ "entries": [
+  {
+   "id": "80:0002EE",
+   "bank": "80",
+   "off": "0002EE",
+   "len": 4,
+   "jp": "ゆきんこ",
+   "en": "",
+   "slots": [],
+   "status": "fixed",
+   "notes": "high-score record 0 name (record at 0x02EA+4, 4 glyph cells, NUL-padded)"
+  },
+  {
+   "id": "80:0002FE",
+   "bank": "80",
+   "off": "0002FE",
+   "len": 4,
+   "jp": "かっぱ ",
+   "en": "",
+   "slots": [],
+   "status": "fixed",
+   "notes": "high-score record 1 name (record at 0x02FA+4, 4 glyph cells, NUL-padded)"
+  },
+  {
+   "id": "80:00030E",
+   "bank": "80",
+   "off": "00030E",
+   "len": 4,
+   "jp": "ひとつめ",
+   "en": "",
+   "slots": [],
+   "status": "fixed",
+   "notes": "high-score record 2 name (record at 0x030A+4, 4 glyph cells, NUL-padded)"
+  },
+  {
+   "id": "80:00031E",
+   "bank": "80",
+   "off": "00031E",
+   "len": 4,
+   "jp": "からかさ",
+   "en": "",
+   "slots": [],
+   "status": "fixed",
+   "notes": "high-score record 3 name (record at 0x031A+4, 4 glyph cells, NUL-padded)"
+  },
+  {
+   "id": "80:00032E",
+   "bank": "80",
+   "off": "00032E",
+   "len": 4,
+   "jp": "ゆきんこ",
+   "en": "",
+   "slots": [],
+   "status": "fixed",
+   "notes": "high-score record 4 name (record at 0x032A+4, 4 glyph cells, NUL-padded)"
+  }
+ ]
+}

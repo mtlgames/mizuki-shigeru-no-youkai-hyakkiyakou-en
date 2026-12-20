@@ -1,0 +1,871 @@
+{
+ "_meta": {
+  "file": "84_charms.json",
+  "bank": "84",
+  "title": "Charm (おまもり) / kami names (bank $84: $84:D26C, 47 entries)",
+  "tables": [
+   {
+    "name": "84:D26C",
+    "off": "02526C",
+    "count": 47,
+    "strings": [
+     "0252CA",
+     "0252D1",
+     "0252D8",
+     "0252DE",
+     "0252E6",
+     "0252ED",
+     "0252F4",
+     "0252FC",
+     "025302",
+     "02530A",
+     "025312",
+     "02531A",
+     "025321",
+     "025329",
+     "025331",
+     "025336",
+     "02533F",
+     "025345",
+     "02534A",
+     "025353",
+     "025358",
+     "025360",
+     "025368",
+     "02536F",
+     "025376",
+     "02537E",
+     "025385",
+     "02538D",
+     "025393",
+     "02539B",
+     "0253A3",
+     "0253AA",
+     "0253B0",
+     "0253B8",
+     "0253BF",
+     "0253C5",
+     "0253CD",
+     "0253D5",
+     "0253DD",
+     "0253E3",
+     "0253E9",
+     "0253EF",
+     "0253F5",
+     "0253FC",
+     "025404",
+     "02540C",
+     "025415"
+    ]
+   }
+  ],
+  "ranges": [
+   [
+    "0252CA",
+    "02541E"
+   ]
+  ],
+  "nontext": []
+ },
+ "entries": [
+  {
+   "id": "84:0252CA",
+   "bank": "84",
+   "off": "0252CA",
+   "len": 7,
+   "jp": "<icon_BF>さるたひこ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 0,
+     "cell": "02526C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:0252D1",
+   "bank": "84",
+   "off": "0252D1",
+   "len": 7,
+   "jp": "<icon_BF>あしなづち{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 1,
+     "cell": "02526E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:0252D8",
+   "bank": "84",
+   "off": "0252D8",
+   "len": 6,
+   "jp": "<icon_BF>てなずち{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 2,
+     "cell": "025270"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:0252DE",
+   "bank": "84",
+   "off": "0252DE",
+   "len": 8,
+   "jp": "<icon_BF>すくなひこな{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 3,
+     "cell": "025272"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:0252E6",
+   "bank": "84",
+   "off": "0252E6",
+   "len": 7,
+   "jp": "<icon_BF>かみむすび{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 4,
+     "cell": "025274"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:0252ED",
+   "bank": "84",
+   "off": "0252ED",
+   "len": 7,
+   "jp": "<icon_BF>すせりびめ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 5,
+     "cell": "025276"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:0252F4",
+   "bank": "84",
+   "off": "0252F4",
+   "len": 8,
+   "jp": "<icon_BF>おおものぬし{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 6,
+     "cell": "025278"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:0252FC",
+   "bank": "84",
+   "off": "0252FC",
+   "len": 6,
+   "jp": "<icon_BF>いわなが{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 7,
+     "cell": "02527A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:025302",
+   "bank": "84",
+   "off": "025302",
+   "len": 8,
+   "jp": "<icon_BF>おとたちばな{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 8,
+     "cell": "02527C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:02530A",
+   "bank": "84",
+   "off": "02530A",
+   "len": 8,
+   "jp": "<icon_BF>あめのうずめ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 9,
+     "cell": "02527E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:025312",
+   "bank": "84",
+   "off": "025312",
+   "len": 8,
+   "jp": "<icon_BF>あめわかひこ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 10,
+     "cell": "025280"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:02531A",
+   "bank": "84",
+   "off": "02531A",
+   "len": 7,
+   "jp": "<icon_BF>たかむすび{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 11,
+     "cell": "025282"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:025321",
+   "bank": "84",
+   "off": "025321",
+   "len": 8,
+   "jp": "<icon_BF>とよたまびめ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 12,
+     "cell": "025284"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:025329",
+   "bank": "84",
+   "off": "025329",
+   "len": 8,
+   "jp": "<icon_BF>くまそたける{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 13,
+     "cell": "025286"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:025331",
+   "bank": "84",
+   "off": "025331",
+   "len": 5,
+   "jp": "<icon_BF>ほおり{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 14,
+     "cell": "025288"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:025336",
+   "bank": "84",
+   "off": "025336",
+   "len": 9,
+   "jp": "<icon_BF>くにのみやつこ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 15,
+     "cell": "02528A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:02533F",
+   "bank": "84",
+   "off": "02533F",
+   "len": 6,
+   "jp": "<icon_BF>ほすせり{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 16,
+     "cell": "02528C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:025345",
+   "bank": "84",
+   "off": "025345",
+   "len": 5,
+   "jp": "<icon_BF>ほでり{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 17,
+     "cell": "02528E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:02534A",
+   "bank": "84",
+   "off": "02534A",
+   "len": 9,
+   "jp": "<icon_BF>あめのとりふね{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 18,
+     "cell": "025290"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:025353",
+   "bank": "84",
+   "off": "025353",
+   "len": 5,
+   "jp": "<icon_BF>ににぎ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 19,
+     "cell": "025292"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:025358",
+   "bank": "84",
+   "off": "025358",
+   "len": 8,
+   "jp": "<icon_BF>あめのさぐめ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 20,
+     "cell": "025294"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:025360",
+   "bank": "84",
+   "off": "025360",
+   "len": 8,
+   "jp": "<icon_BF>たけみかづち{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 21,
+     "cell": "025296"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:025368",
+   "bank": "84",
+   "off": "025368",
+   "len": 7,
+   "jp": "<icon_BF>たぢからお{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 22,
+     "cell": "025298"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:02536F",
+   "bank": "84",
+   "off": "02536F",
+   "len": 7,
+   "jp": "<icon_BF>おもいかね{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 23,
+     "cell": "02529A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:025376",
+   "bank": "84",
+   "off": "025376",
+   "len": 8,
+   "jp": "<icon_BF>いしこりどめ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 24,
+     "cell": "02529C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:02537E",
+   "bank": "84",
+   "off": "02537E",
+   "len": 7,
+   "jp": "<icon_BF>おおなむち{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 25,
+     "cell": "02529E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:025385",
+   "bank": "84",
+   "off": "025385",
+   "len": 8,
+   "jp": "<icon_BF>いくたまより{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 26,
+     "cell": "0252A0"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:02538D",
+   "bank": "84",
+   "off": "02538D",
+   "len": 6,
+   "jp": "<icon_BF>かぐつち{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 27,
+     "cell": "0252A2"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:025393",
+   "bank": "84",
+   "off": "025393",
+   "len": 8,
+   "jp": "<icon_BF>よもつしこめ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 28,
+     "cell": "0252A4"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:02539B",
+   "bank": "84",
+   "off": "02539B",
+   "len": 8,
+   "jp": "<icon_BF>いしこりどめ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 29,
+     "cell": "0252A6"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:0253A3",
+   "bank": "84",
+   "off": "0253A3",
+   "len": 7,
+   "jp": "<icon_BF>たまのおや{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 30,
+     "cell": "0252A8"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:0253AA",
+   "bank": "84",
+   "off": "0253AA",
+   "len": 6,
+   "jp": "<icon_BF>くしなだ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 31,
+     "cell": "0252AA"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:0253B0",
+   "bank": "84",
+   "off": "0253B0",
+   "len": 8,
+   "jp": "<icon_BF>たけみなかた{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 32,
+     "cell": "0252AC"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:0253B8",
+   "bank": "84",
+   "off": "0253B8",
+   "len": 7,
+   "jp": "<icon_BF>やまとひめ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 33,
+     "cell": "0252AE"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:0253BF",
+   "bank": "84",
+   "off": "0253BF",
+   "len": 6,
+   "jp": "<icon_BF>おおうす{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 34,
+     "cell": "0252B0"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:0253C5",
+   "bank": "84",
+   "off": "0253C5",
+   "len": 8,
+   "jp": "<icon_BF>あめのおしひ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 35,
+     "cell": "0252B2"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:0253CD",
+   "bank": "84",
+   "off": "0253CD",
+   "len": 8,
+   "jp": "<icon_BF>やまとたける{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 36,
+     "cell": "0252B4"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:0253D5",
+   "bank": "84",
+   "off": "0253D5",
+   "len": 8,
+   "jp": "<icon_BF>おおくにぬし{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 37,
+     "cell": "0252B6"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:0253DD",
+   "bank": "84",
+   "off": "0253DD",
+   "len": 6,
+   "jp": "<icon_BF>すさのお{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 38,
+     "cell": "0252B8"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:0253E3",
+   "bank": "84",
+   "off": "0253E3",
+   "len": 6,
+   "jp": "<icon_BF>つくよみ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 39,
+     "cell": "0252BA"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:0253E9",
+   "bank": "84",
+   "off": "0253E9",
+   "len": 6,
+   "jp": "<icon_BF>いざなみ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 40,
+     "cell": "0252BC"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:0253EF",
+   "bank": "84",
+   "off": "0253EF",
+   "len": 6,
+   "jp": "<icon_BF>いざなぎ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 41,
+     "cell": "0252BE"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:0253F5",
+   "bank": "84",
+   "off": "0253F5",
+   "len": 7,
+   "jp": "<icon_BF>あまてらす{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 42,
+     "cell": "0252C0"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:0253FC",
+   "bank": "84",
+   "off": "0253FC",
+   "len": 8,
+   "jp": "<icon_BF>かぜのまもり{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 43,
+     "cell": "0252C2"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:025404",
+   "bank": "84",
+   "off": "025404",
+   "len": 8,
+   "jp": "<icon_BF>みずのまもり{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 44,
+     "cell": "0252C4"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:02540C",
+   "bank": "84",
+   "off": "02540C",
+   "len": 9,
+   "jp": "<icon_BF>ほのおのまもり{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 45,
+     "cell": "0252C6"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "84:025415",
+   "bank": "84",
+   "off": "025415",
+   "len": 9,
+   "jp": "<icon_BF>だいちのまもり{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "84:D26C",
+     "index": 46,
+     "cell": "0252C8"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  }
+ ]
+}

@@ -19,3 +19,12 @@
   streams it changes.
 - compression.md: `kss.compress()` matches none of the 619 original streams byte for byte (original encoder unknown),
   so the identity repack copies unchanged streams after decoding them; edits recompress only the changed block.
+- pipeline.md: a 16-bit pointer word can decode as plausible text through the table (`0xFB0A` bytes `0C FB` decode
+  as `別{br}...` but are actually pointer 0xFB0C to the 地獄 string at 0xFB0C); resolve the indirection from code
+  before treating bytes inside a text range as a string.
+- pipeline.md: a blind pointer-table scan missed entries whose strings carry an icon token (length heuristic), a
+  two-level index table, and one 1-entry subtable; coverage against the declared range plus reading the range bytes
+  found the missing tables. Also verify a guessed table's use from code: 0x80:82EA is the default high-score table
+  copied to SRAM $70:1F88, not default character names.
+- pipeline.md: phase-4 found a dead table branch: `$A5:E35C` is only read at `$82:9D16` when A<0x48, but all four
+  JSL callers pass A>=0x48 (the other branch), so probe hooks on the reader never fire in any scene.

@@ -1,0 +1,9406 @@
+{
+ "_meta": {
+  "file": "82_messages.json",
+  "bank": "82",
+  "title": "Main message table (bank $82: $82:A7AC, 0x207 slots)",
+  "tables": [
+   {
+    "name": "82:A7AC",
+    "off": "0127AC",
+    "count": 519,
+    "strings": [
+     "012BBA",
+     "012BC6",
+     "012BD3",
+     "012BD5",
+     "012BDA",
+     "012BDF",
+     "012BE4",
+     "012BE9",
+     "012BF1",
+     "012C02",
+     "012C15",
+     "012C2A",
+     "012C36",
+     "012C3E",
+     "012C4E",
+     "012C76",
+     "012C91",
+     "012C93",
+     "012C95",
+     "012CA4",
+     "012CA8",
+     "012CAE",
+     "012CB4",
+     "012CBB",
+     "012CCC",
+     "012CD4",
+     "012CDC",
+     "012CE9",
+     "012CF0",
+     "012CF7",
+     "012CFE",
+     "012D05",
+     "012D0C",
+     "012D13",
+     "012D1A",
+     "012D21",
+     "012D28",
+     "012D2B",
+     "012D2F",
+     "012D34",
+     "012D3B",
+     "012D42",
+     "012D47",
+     "012D4C",
+     "012D51",
+     "012D55",
+     "012D59",
+     "012D5E",
+     "012D65",
+     "012D6A",
+     "012D6F",
+     "012D74",
+     "012D79",
+     "012D80",
+     "012D88",
+     "012D8F",
+     "012D94",
+     "012D9A",
+     "012DA1",
+     "012DA7",
+     "012DAE",
+     "012DB7",
+     "012DBD",
+     "012DC2",
+     "012DC5",
+     "012DCA",
+     "012DCD",
+     "012DD4",
+     "012DDB",
+     "012DE0",
+     "012DE7",
+     "012DEC",
+     "012DF5",
+     "012DFA",
+     "012DFF",
+     "012E05",
+     "012E0C",
+     "012E12",
+     "012E19",
+     "012E1F",
+     "012E24",
+     "012E2C",
+     "012E32",
+     "012E38",
+     "012E3C",
+     "012E43",
+     "012E46",
+     "012E4A",
+     "012E50",
+     "012E56",
+     "012E5C",
+     "012E62",
+     "012E68",
+     "012E6F",
+     "012E72",
+     "012E79",
+     "012E82",
+     "012E8A",
+     "012E90",
+     "012E94",
+     "012E9E",
+     "012EA3",
+     "012EA7",
+     "012EAE",
+     "012EB3",
+     "012EBA",
+     "012EBD",
+     "012EC2",
+     "012EC5",
+     "012ECC",
+     "012EF9",
+     "012F14",
+     "012F1B",
+     "012F25",
+     "012F3C",
+     "012F54",
+     "012F63",
+     "012FEB",
+     "013073",
+     "0130FB",
+     "013109",
+     "013111",
+     "013119",
+     "013121",
+     "013129",
+     "013131",
+     "013139",
+     "013141",
+     "013149",
+     "013155",
+     "01316E",
+     "013177",
+     "01317F",
+     "013189",
+     "013192",
+     "01319A",
+     "0131A3",
+     "0131AC",
+     "0131B4",
+     "0131BC",
+     "0131C4",
+     "0131CE",
+     "0131D9",
+     "0131E2",
+     "0131EC",
+     "0131F6",
+     "013200",
+     "013208",
+     "013212",
+     "01321A",
+     "013224",
+     "01322D",
+     "013237",
+     "013240",
+     "01324B",
+     "013257",
+     "013260",
+     "01326A",
+     "013272",
+     "01327C",
+     "013284",
+     "01328F",
+     "01329A",
+     "0132A2",
+     "0132AD",
+     "0132B7",
+     "0132C3",
+     "0132CB",
+     "0132D5",
+     "0132DD",
+     "0132E8",
+     "0132F2",
+     "0132FA",
+     "013303",
+     "01330C",
+     "013316",
+     "01331E",
+     "013328",
+     "013330",
+     "013338",
+     "013340",
+     "013348",
+     "013352",
+     "01335B",
+     "013363",
+     "01336B",
+     "013375",
+     "01337F",
+     "013387",
+     "01338F",
+     "01339B",
+     "0133A6",
+     "0133AF",
+     "0133B8",
+     "0133C2",
+     "0133CA",
+     "0133D2",
+     "0133DB",
+     "0133E3",
+     "0133EB",
+     "0133F3",
+     "0133FD",
+     "013405",
+     "013413",
+     "01341F",
+     "01342A",
+     "013444",
+     "013448",
+     "013453",
+     "013462",
+     "013482",
+     "013494",
+     "0134AD",
+     "0134CB",
+     "0134D7",
+     "0134E5",
+     "0134F2",
+     "0134FF",
+     "01350E",
+     "01351D",
+     "013534",
+     "01354E",
+     "01355F",
+     "013589",
+     "0135A1",
+     "0135C8",
+     "0135F6",
+     "013615",
+     "013638",
+     "013665",
+     "013695",
+     "0136A0",
+     "0136B3",
+     "0136C0",
+     "0136CE",
+     "0136DC",
+     "0136EC",
+     "01371F",
+     "013739",
+     "013745",
+     "013755",
+     "013783",
+     "01378F",
+     "013799",
+     "0137AB",
+     "0137BA",
+     "0137C2",
+     "0137CE",
+     "0137EB",
+     "0137FB",
+     "013806",
+     "013815",
+     "013830",
+     "01383C",
+     "01384A",
+     "013851",
+     "013859",
+     "013871",
+     "01388D",
+     "0138AA",
+     "0138B4",
+     "0138C6",
+     "0138DF",
+     "0138EE",
+     "0138FC",
+     "01390B",
+     "013924",
+     "01393F",
+     "01394D",
+     "013955",
+     "01396A",
+     "01397C",
+     "013991",
+     "01399B",
+     "0139B2",
+     "0139BC",
+     "0139C8",
+     "0139D4",
+     "0139E1",
+     "0139EE",
+     "0139FF",
+     "013A14",
+     "013A24",
+     "013A37",
+     "013A5D",
+     "013A90",
+     "013A95",
+     "013A9D",
+     "013AA2",
+     "013AB8",
+     "013AD4",
+     "013AE2",
+     "013B15",
+     "013B48",
+     "013B7B",
+     "013BAE",
+     "013BD5",
+     "013C57",
+     "013C9E",
+     "013CA1",
+     "013CA8",
+     "013CAE",
+     "013CB0",
+     "013CB2",
+     "013CB4",
+     "013CB6",
+     "013CB8",
+     "013CC8",
+     "013CEC",
+     "013D12",
+     "013D37",
+     "013D62",
+     "013D79",
+     "013D8B",
+     "013DBD",
+     "013DF2",
+     "013E25",
+     "013E41",
+     "013E68",
+     "013E74",
+     "013E7B",
+     "013EA4",
+     "013EC8",
+     "013ED4",
+     "013EDB",
+     "013EFB",
+     "013F06",
+     "013F0D",
+     "013F17",
+     "013F1F",
+     "013F34",
+     "013F38",
+     "013F71",
+     "013FB7",
+     "013FF6",
+     "01403E",
+     "014093",
+     "0140DB",
+     "01411A",
+     "014160",
+     "0141A1",
+     "0141C7",
+     "0141D2",
+     "0141DC",
+     "0141E6",
+     "0141EE",
+     "0141F6",
+     "014200",
+     "014209",
+     "014211",
+     "014219",
+     "014222",
+     "01422A",
+     "014232",
+     "01423A",
+     "014243",
+     "01424B",
+     "014255",
+     "01425F",
+     "014278",
+     "01427E",
+     "014286",
+     "01428D",
+     "01429E",
+     "0142B9",
+     "0142C4",
+     "0142C9",
+     "0142CF",
+     "0142D6",
+     "0142DC",
+     "0142E0",
+     "0142E6",
+     "0142ED",
+     "0142F3",
+     "0142FB",
+     "014303",
+     "014308",
+     "01430C",
+     "01430F",
+     "014313",
+     "014319",
+     "014320",
+     "014326",
+     "01432B",
+     "014335",
+     "014338",
+     "01433E",
+     "014344",
+     "014348",
+     "014350",
+     "014355",
+     "01435D",
+     "014365",
+     "01436A",
+     "01436E",
+     "014375",
+     "01437A",
+     "014381",
+     "014386",
+     "01438C",
+     "014393",
+     "014398",
+     "01439C",
+     "0143A3",
+     "0143A8",
+     "0143AE",
+     "0143B7",
+     "0143BC",
+     "0143C1",
+     "0143C6",
+     "0143CD",
+     "0143D2",
+     "0143D8",
+     "0143E0",
+     "0143E5",
+     "0143EA",
+     "0143F1",
+     "0143F8",
+     "0143FD",
+     "014403",
+     "014408",
+     "014410",
+     "014415",
+     "01441D",
+     "014422",
+     "014427",
+     "01442E",
+     "014434",
+     "014438",
+     "014440",
+     "014446",
+     "01444D",
+     "014455",
+     "01445E",
+     "014465",
+     "01446B",
+     "014470",
+     "014475",
+     "014480",
+     "01448B",
+     "014496",
+     "0144A8",
+     "0144BA",
+     "0144CC",
+     "0144DD",
+     "0144F2",
+     "014507",
+     "01451F",
+     "014531",
+     "01453F",
+     "014550",
+     "014567",
+     "01457D",
+     "014589",
+     "01459F",
+     "0145B4",
+     "0145D0",
+     "0145F4",
+     "01461B",
+     "01462D",
+     "014655",
+     "014663",
+     "014673",
+     "01468E",
+     "0146A6",
+     "0146B5",
+     "0146E3",
+     "014700",
+     "014717",
+     "01471D",
+     "014725",
+     "01472D",
+     "014735",
+     "01473D",
+     "014745",
+     "014746",
+     "014747",
+     "014759",
+     "014762",
+     "01476D",
+     "01477B",
+     "01478B",
+     "01479D",
+     "0147AD",
+     "0147BF",
+     "0147CB",
+     "0147D5",
+     "0147EC",
+     "0147FC",
+     "01480D",
+     "014826",
+     "01482A",
+     "01482D",
+     "014849",
+     "01485A",
+     "014886",
+     "014893",
+     "0148A1",
+     "0148BF",
+     "0148DB",
+     "0148E1",
+     "01491D",
+     "01494B",
+     "014954",
+     "014967",
+     "014979",
+     "014999",
+     "0149BB",
+     "0149D0",
+     "0149E8",
+     "014A00",
+     "014A18",
+     "014A30",
+     "014A42",
+     "014AC1",
+     "014AFC",
+     "014B14",
+     "014B50",
+     "014B63"
+    ]
+   }
+  ],
+  "ranges": [
+   [
+    "012BBA",
+    "014B75"
+   ]
+  ],
+  "nontext": [
+   [
+    "013443",
+    "013444",
+    "extra 0xFF terminator/padding after message 0CD"
+   ]
+  ]
+ },
+ "entries": [
+  {
+   "id": "82:012BBA",
+   "bank": "82",
+   "off": "012BBA",
+   "len": 12,
+   "jp": "２人{nl}３人{nl}４人{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 0,
+     "cell": "0127AC"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012BC6",
+   "bank": "82",
+   "off": "012BC6",
+   "len": 13,
+   "jp": "なん人であそびますか？{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 1,
+     "cell": "0127AE"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012BD3",
+   "bank": "82",
+   "off": "012BD3",
+   "len": 2,
+   "jp": "{str_7028}{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 2,
+     "cell": "0127B0"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012BD5",
+   "bank": "82",
+   "off": "012BD5",
+   "len": 5,
+   "jp": "１人め{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 3,
+     "cell": "0127B2"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012BDA",
+   "bank": "82",
+   "off": "012BDA",
+   "len": 5,
+   "jp": "２人め{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 4,
+     "cell": "0127B4"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012BDF",
+   "bank": "82",
+   "off": "012BDF",
+   "len": 5,
+   "jp": "３人め{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 5,
+     "cell": "0127B6"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012BE4",
+   "bank": "82",
+   "off": "012BE4",
+   "len": 5,
+   "jp": "４人め{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 6,
+     "cell": "0127B8"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012BE9",
+   "bank": "82",
+   "off": "012BE9",
+   "len": 8,
+   "jp": "攻{str_9E14} 防{str_9E28}{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 7,
+     "cell": "0127BA"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012BF1",
+   "bank": "82",
+   "off": "012BF1",
+   "len": 17,
+   "jp": "プレイ日数をきめてください。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 8,
+     "cell": "0127BC"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012C02",
+   "bank": "82",
+   "off": "012C02",
+   "len": 19,
+   "jp": "ファイル１{nl}ファイル２{nl}セーブしない{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 9,
+     "cell": "0127BE"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012C15",
+   "bank": "82",
+   "off": "012C15",
+   "len": 21,
+   "jp": "いどう{nl}なかま{nl}おふだ{nl}まわり{nl}せってい{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 10,
+     "cell": "0127C0"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012C2A",
+   "bank": "82",
+   "off": "012C2A",
+   "len": 12,
+   "jp": "つかう{nl}みる{nl}わかれる{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 11,
+     "cell": "0127C2"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012C36",
+   "bank": "82",
+   "off": "012C36",
+   "len": 8,
+   "jp": "つかう{nl}すてる{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 12,
+     "cell": "0127C4"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012C3E",
+   "bank": "82",
+   "off": "012C3E",
+   "len": 16,
+   "jp": "「{str_9E28}」が{nl}すがたをけしました。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 13,
+     "cell": "0127C6"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012C4E",
+   "bank": "82",
+   "off": "012C4E",
+   "len": 40,
+   "jp": "<icon_BE>じごくのきっぷ{nl}<icon_BE>ななのおふだ{nl}<icon_BE>ようきのこな{nl}<icon_BE>みつめいし{nl}<icon_BE>ようきのつぶ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 14,
+     "cell": "0127C8"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012C76",
+   "bank": "82",
+   "off": "012C76",
+   "len": 27,
+   "jp": "このせっていでよろしいですか？{nl}  はい{nl}  いいえ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 15,
+     "cell": "0127CA"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012C91",
+   "bank": "82",
+   "off": "012C91",
+   "len": 2,
+   "jp": "{str_7028}{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 16,
+     "cell": "0127CC"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012C93",
+   "bank": "82",
+   "off": "012C93",
+   "len": 2,
+   "jp": "{str_A36A}{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 17,
+     "cell": "0127CE"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012C95",
+   "bank": "82",
+   "off": "012C95",
+   "len": 15,
+   "jp": "ＬＶ：{str_9E28}  協力：{str_9E14}回{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 18,
+     "cell": "0127D0"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012CA4",
+   "bank": "82",
+   "off": "012CA4",
+   "len": 4,
+   "jp": "{str_9DEC} {str_9E00}{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 19,
+     "cell": "0127D2"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012CA8",
+   "bank": "82",
+   "off": "012CA8",
+   "len": 6,
+   "jp": "ファイル１{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 20,
+     "cell": "0127D4"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012CAE",
+   "bank": "82",
+   "off": "012CAE",
+   "len": 6,
+   "jp": "ファイル２{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 21,
+     "cell": "0127D6"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012CB4",
+   "bank": "82",
+   "off": "012CB4",
+   "len": 7,
+   "jp": "セーブしない{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 22,
+     "cell": "0127D8"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012CBB",
+   "bank": "82",
+   "off": "012CBB",
+   "len": 17,
+   "jp": "いどう{nl}ひょうじ{nl}じかん{nl}そうさ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 23,
+     "cell": "0127DA"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012CCC",
+   "bank": "82",
+   "off": "012CCC",
+   "len": 8,
+   "jp": "霊力ダウン{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 24,
+     "cell": "0127DC"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012CD4",
+   "bank": "82",
+   "off": "012CD4",
+   "len": 8,
+   "jp": "霊力アップ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 25,
+     "cell": "0127DE"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012CDC",
+   "bank": "82",
+   "off": "012CDC",
+   "len": 13,
+   "jp": "妖怪があらわれた！！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 26,
+     "cell": "0127E0"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012CE9",
+   "bank": "82",
+   "off": "012CE9",
+   "len": 7,
+   "jp": "ワナだ！！！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 27,
+     "cell": "0127E2"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012CF0",
+   "bank": "82",
+   "off": "012CF0",
+   "len": 7,
+   "jp": "ゆきんこ Ａ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 28,
+     "cell": "0127E4"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012CF7",
+   "bank": "82",
+   "off": "012CF7",
+   "len": 7,
+   "jp": "かっぱ  Ａ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 29,
+     "cell": "0127E6"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012CFE",
+   "bank": "82",
+   "off": "012CFE",
+   "len": 7,
+   "jp": "ひとつめ Ａ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 30,
+     "cell": "0127E8"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012D05",
+   "bank": "82",
+   "off": "012D05",
+   "len": 7,
+   "jp": "からかさ Ａ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 31,
+     "cell": "0127EA"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012D0C",
+   "bank": "82",
+   "off": "012D0C",
+   "len": 7,
+   "jp": "ゆきんこ Ｂ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 32,
+     "cell": "0127EC"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012D13",
+   "bank": "82",
+   "off": "012D13",
+   "len": 7,
+   "jp": "かっぱ  Ｂ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 33,
+     "cell": "0127EE"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012D1A",
+   "bank": "82",
+   "off": "012D1A",
+   "len": 7,
+   "jp": "ひとつめ Ｂ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 34,
+     "cell": "0127F0"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012D21",
+   "bank": "82",
+   "off": "012D21",
+   "len": 7,
+   "jp": "からかさ Ｂ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 35,
+     "cell": "0127F2"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012D28",
+   "bank": "82",
+   "off": "012D28",
+   "len": 3,
+   "jp": "竜{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 36,
+     "cell": "0127F4"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012D2B",
+   "bank": "82",
+   "off": "012D2B",
+   "len": 4,
+   "jp": "みずち{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 37,
+     "cell": "0127F6"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012D2F",
+   "bank": "82",
+   "off": "012D2F",
+   "len": 5,
+   "jp": "牛鬼{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 38,
+     "cell": "0127F8"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012D34",
+   "bank": "82",
+   "off": "012D34",
+   "len": 7,
+   "jp": "化けくじら{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 39,
+     "cell": "0127FA"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012D3B",
+   "bank": "82",
+   "off": "012D3B",
+   "len": 7,
+   "jp": "がしゃどくろ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 40,
+     "cell": "0127FC"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012D42",
+   "bank": "82",
+   "off": "012D42",
+   "len": 5,
+   "jp": "大だこ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 41,
+     "cell": "0127FE"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012D47",
+   "bank": "82",
+   "off": "012D47",
+   "len": 5,
+   "jp": "土グモ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 42,
+     "cell": "012800"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012D4C",
+   "bank": "82",
+   "off": "012D4C",
+   "len": 5,
+   "jp": "おとろし{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 43,
+     "cell": "012802"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012D51",
+   "bank": "82",
+   "off": "012D51",
+   "len": 4,
+   "jp": "きりん{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 44,
+     "cell": "012804"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012D55",
+   "bank": "82",
+   "off": "012D55",
+   "len": 4,
+   "jp": "バサン{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 45,
+     "cell": "012806"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012D59",
+   "bank": "82",
+   "off": "012D59",
+   "len": 5,
+   "jp": "百足{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 46,
+     "cell": "012808"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012D5E",
+   "bank": "82",
+   "off": "012D5E",
+   "len": 7,
+   "jp": "一目連{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 47,
+     "cell": "01280A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012D65",
+   "bank": "82",
+   "off": "012D65",
+   "len": 5,
+   "jp": "大グモ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 48,
+     "cell": "01280C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012D6A",
+   "bank": "82",
+   "off": "012D6A",
+   "len": 5,
+   "jp": "蛇神{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 49,
+     "cell": "01280E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012D6F",
+   "bank": "82",
+   "off": "012D6F",
+   "len": 5,
+   "jp": "清姫{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 50,
+     "cell": "012810"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012D74",
+   "bank": "82",
+   "off": "012D74",
+   "len": 5,
+   "jp": "木霊{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 51,
+     "cell": "012812"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012D79",
+   "bank": "82",
+   "off": "012D79",
+   "len": 7,
+   "jp": "たんころりん{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 52,
+     "cell": "012814"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012D80",
+   "bank": "82",
+   "off": "012D80",
+   "len": 8,
+   "jp": "一本ダタラ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 53,
+     "cell": "012816"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012D88",
+   "bank": "82",
+   "off": "012D88",
+   "len": 7,
+   "jp": "ぬらりひょん{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 54,
+     "cell": "012818"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012D8F",
+   "bank": "82",
+   "off": "012D8F",
+   "len": 5,
+   "jp": "磯女{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 55,
+     "cell": "01281A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012D94",
+   "bank": "82",
+   "off": "012D94",
+   "len": 6,
+   "jp": "おぼろ車{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 56,
+     "cell": "01281C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012D9A",
+   "bank": "82",
+   "off": "012D9A",
+   "len": 7,
+   "jp": "かに坊主{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 57,
+     "cell": "01281E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012DA1",
+   "bank": "82",
+   "off": "012DA1",
+   "len": 6,
+   "jp": "大かむろ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 58,
+     "cell": "012820"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012DA7",
+   "bank": "82",
+   "off": "012DA7",
+   "len": 7,
+   "jp": "泥田坊{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 59,
+     "cell": "012822"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012DAE",
+   "bank": "82",
+   "off": "012DAE",
+   "len": 9,
+   "jp": "一目入道{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 60,
+     "cell": "012824"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012DB7",
+   "bank": "82",
+   "off": "012DB7",
+   "len": 6,
+   "jp": "白うねり{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 61,
+     "cell": "012826"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012DBD",
+   "bank": "82",
+   "off": "012DBD",
+   "len": 5,
+   "jp": "百目{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 62,
+     "cell": "012828"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012DC2",
+   "bank": "82",
+   "off": "012DC2",
+   "len": 3,
+   "jp": "ぬえ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 63,
+     "cell": "01282A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012DC5",
+   "bank": "82",
+   "off": "012DC5",
+   "len": 5,
+   "jp": "網切{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 64,
+     "cell": "01282C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012DCA",
+   "bank": "82",
+   "off": "012DCA",
+   "len": 3,
+   "jp": "ばく{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 65,
+     "cell": "01282E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012DCD",
+   "bank": "82",
+   "off": "012DCD",
+   "len": 7,
+   "jp": "輪入道{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 66,
+     "cell": "012830"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012DD4",
+   "bank": "82",
+   "off": "012DD4",
+   "len": 7,
+   "jp": "雲外鏡{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 67,
+     "cell": "012832"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012DDB",
+   "bank": "82",
+   "off": "012DDB",
+   "len": 5,
+   "jp": "ぬりかべ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 68,
+     "cell": "012834"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012DE0",
+   "bank": "82",
+   "off": "012DE0",
+   "len": 7,
+   "jp": "万年竹{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 69,
+     "cell": "012836"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012DE7",
+   "bank": "82",
+   "off": "012DE7",
+   "len": 5,
+   "jp": "川熊{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 70,
+     "cell": "012838"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012DEC",
+   "bank": "82",
+   "off": "012DEC",
+   "len": 9,
+   "jp": "一反木綿{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 71,
+     "cell": "01283A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012DF5",
+   "bank": "82",
+   "off": "012DF5",
+   "len": 5,
+   "jp": "かみきり{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 72,
+     "cell": "01283C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012DFA",
+   "bank": "82",
+   "off": "012DFA",
+   "len": 5,
+   "jp": "川姫{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 73,
+     "cell": "01283E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012DFF",
+   "bank": "82",
+   "off": "012DFF",
+   "len": 6,
+   "jp": "かまいたち{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 74,
+     "cell": "012840"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012E05",
+   "bank": "82",
+   "off": "012E05",
+   "len": 7,
+   "jp": "白坊主{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 75,
+     "cell": "012842"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012E0C",
+   "bank": "82",
+   "off": "012E0C",
+   "len": 6,
+   "jp": "朱の盆{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 76,
+     "cell": "012844"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012E12",
+   "bank": "82",
+   "off": "012E12",
+   "len": 7,
+   "jp": "ぬっぺふほふ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 77,
+     "cell": "012846"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012E19",
+   "bank": "82",
+   "off": "012E19",
+   "len": 6,
+   "jp": "キツネ火{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 78,
+     "cell": "012848"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012E1F",
+   "bank": "82",
+   "off": "012E1F",
+   "len": 5,
+   "jp": "うば火{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 79,
+     "cell": "01284A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012E24",
+   "bank": "82",
+   "off": "012E24",
+   "len": 8,
+   "jp": "がんぎ小僧{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 80,
+     "cell": "01284C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012E2C",
+   "bank": "82",
+   "off": "012E2C",
+   "len": 6,
+   "jp": "やたがらす{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 81,
+     "cell": "01284E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012E32",
+   "bank": "82",
+   "off": "012E32",
+   "len": 6,
+   "jp": "枕返し{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 82,
+     "cell": "012850"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012E38",
+   "bank": "82",
+   "off": "012E38",
+   "len": 4,
+   "jp": "さがり{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 83,
+     "cell": "012852"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012E3C",
+   "bank": "82",
+   "off": "012E3C",
+   "len": 7,
+   "jp": "あまのじゃく{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 84,
+     "cell": "012854"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012E43",
+   "bank": "82",
+   "off": "012E43",
+   "len": 3,
+   "jp": "せこ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 85,
+     "cell": "012856"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012E46",
+   "bank": "82",
+   "off": "012E46",
+   "len": 4,
+   "jp": "かぶそ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 86,
+     "cell": "012858"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012E4A",
+   "bank": "82",
+   "off": "012E4A",
+   "len": 6,
+   "jp": "呼び子{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 87,
+     "cell": "01285A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012E50",
+   "bank": "82",
+   "off": "012E50",
+   "len": 6,
+   "jp": "山じじい{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 88,
+     "cell": "01285C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012E56",
+   "bank": "82",
+   "off": "012E56",
+   "len": 6,
+   "jp": "ひょうすえ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 89,
+     "cell": "01285E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012E5C",
+   "bank": "82",
+   "off": "012E5C",
+   "len": 6,
+   "jp": "ひょうとく{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 90,
+     "cell": "012860"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012E62",
+   "bank": "82",
+   "off": "012E62",
+   "len": 6,
+   "jp": "手の目{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 91,
+     "cell": "012862"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012E68",
+   "bank": "82",
+   "off": "012E68",
+   "len": 7,
+   "jp": "砂かけ婆{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 92,
+     "cell": "012864"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012E6F",
+   "bank": "82",
+   "off": "012E6F",
+   "len": 3,
+   "jp": "ザン{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 93,
+     "cell": "012866"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012E72",
+   "bank": "82",
+   "off": "012E72",
+   "len": 7,
+   "jp": "こなきじじい{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 94,
+     "cell": "012868"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012E79",
+   "bank": "82",
+   "off": "012E79",
+   "len": 9,
+   "jp": "岩魚坊主{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 95,
+     "cell": "01286A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012E82",
+   "bank": "82",
+   "off": "012E82",
+   "len": 8,
+   "jp": "小豆洗い{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 96,
+     "cell": "01286C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012E8A",
+   "bank": "82",
+   "off": "012E8A",
+   "len": 6,
+   "jp": "油すまし{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 97,
+     "cell": "01286E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012E90",
+   "bank": "82",
+   "off": "012E90",
+   "len": 4,
+   "jp": "雨女{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 98,
+     "cell": "012870"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012E94",
+   "bank": "82",
+   "off": "012E94",
+   "len": 10,
+   "jp": "お歯黒べったり{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 99,
+     "cell": "012872"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012E9E",
+   "bank": "82",
+   "off": "012E9E",
+   "len": 5,
+   "jp": "なまはげ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 100,
+     "cell": "012874"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012EA3",
+   "bank": "82",
+   "off": "012EA3",
+   "len": 4,
+   "jp": "オゴメ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 101,
+     "cell": "012876"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012EA7",
+   "bank": "82",
+   "off": "012EA7",
+   "len": 7,
+   "jp": "化けぞうり{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 102,
+     "cell": "012878"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012EAE",
+   "bank": "82",
+   "off": "012EAE",
+   "len": 5,
+   "jp": "カシャボ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 103,
+     "cell": "01287A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012EB3",
+   "bank": "82",
+   "off": "012EB3",
+   "len": 7,
+   "jp": "コロポックル{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 104,
+     "cell": "01287C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012EBA",
+   "bank": "82",
+   "off": "012EBA",
+   "len": 3,
+   "jp": "オボ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 105,
+     "cell": "01287E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012EBD",
+   "bank": "82",
+   "off": "012EBD",
+   "len": 5,
+   "jp": "鬼火{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 106,
+     "cell": "012880"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012EC2",
+   "bank": "82",
+   "off": "012EC2",
+   "len": 3,
+   "jp": "ガマ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 107,
+     "cell": "012882"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012EC5",
+   "bank": "82",
+   "off": "012EC5",
+   "len": 7,
+   "jp": " な し  {end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 108,
+     "cell": "012884"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012ECC",
+   "bank": "82",
+   "off": "012ECC",
+   "len": 45,
+   "jp": "！！！！！けいこく！！！！！{nl}マルチプレイヤー５に、マウスなどを{nl}つながないでください。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 109,
+     "cell": "012886"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012EF9",
+   "bank": "82",
+   "off": "012EF9",
+   "len": 27,
+   "jp": "   攻撃１{nl}   攻撃２{nl}   攻撃３{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 110,
+     "cell": "012888"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012F14",
+   "bank": "82",
+   "off": "012F14",
+   "len": 7,
+   "jp": "      {end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 111,
+     "cell": "01288A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012F1B",
+   "bank": "82",
+   "off": "012F1B",
+   "len": 10,
+   "jp": "にんげん{nl}おまかせ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 112,
+     "cell": "01288C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012F25",
+   "bank": "82",
+   "off": "012F25",
+   "len": 23,
+   "jp": "じょうれん{nl}つづき{nl}しょしんしゃ{nl}ハイスコア{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 113,
+     "cell": "01288E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012F3C",
+   "bank": "82",
+   "off": "012F3C",
+   "len": 24,
+   "jp": "ファイル１ {str8:00} {str8:01}{nl}ファイル２ {str8:02} {str8:03}{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 114,
+     "cell": "012890"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012F54",
+   "bank": "82",
+   "off": "012F54",
+   "len": 15,
+   "jp": "ファイルをえらんでください。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 115,
+     "cell": "012892"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012F63",
+   "bank": "82",
+   "off": "012F63",
+   "len": 136,
+   "jp": " {br} あ{sp4}い{sp4}う{sp4}え{sp4}お{sp4} {sp4}か{sp4}き{sp4}く{sp4}け{sp4}こ{sp4} {sp4}っ{br3} さ{sp4}し{sp4}す{sp4}せ{sp4}そ{sp4} {sp4}た{sp4}ち{sp4}つ{sp4}て{sp4}と{sp4} {sp4}ゃ{br3} な{sp4}に{sp4}ぬ{sp4}ね{sp4}の{sp4} {sp4}は{sp4}ひ{sp4}ふ{sp4}へ{sp4}ほ{sp4} {sp4}ゅ{br3} ま{sp4}み{sp4}む{sp4}め{sp4}も{sp4} {sp4}や{sp4} {sp4}ゆ{sp4} {sp4}よ{sp4} {sp4}ょ{br3} ら{sp4}り{sp4}る{sp4}れ{sp4}ろ{sp4} {sp4}わ{sp4}を{sp4}ん{sp4}ー  <SELECT>{sp4}<次ページ>{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 116,
+     "cell": "012894"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:012FEB",
+   "bank": "82",
+   "off": "012FEB",
+   "len": 136,
+   "jp": " {br} ア{sp4}イ{sp4}ウ{sp4}エ{sp4}オ{sp4} {sp4}カ{sp4}キ{sp4}ク{sp4}ケ{sp4}コ{sp4} {sp4}ッ{br3} サ{sp4}シ{sp4}ス{sp4}セ{sp4}ソ{sp4} {sp4}タ{sp4}チ{sp4}ツ{sp4}テ{sp4}ト{sp4} {sp4}ャ{br3} ナ{sp4}ニ{sp4}ヌ{sp4}ネ{sp4}ノ{sp4} {sp4}ハ{sp4}ヒ{sp4}フ{sp4}ヘ{sp4}ホ{sp4} {sp4}ュ{br3} マ{sp4}ミ{sp4}ム{sp4}メ{sp4}モ{sp4} {sp4}ヤ{sp4} {sp4}ユ{sp4} {sp4}ヨ{sp4} {sp4}ョ{br3} ラ{sp4}リ{sp4}ル{sp4}レ{sp4}ロ{sp4} {sp4}ワ{sp4}ヲ{sp4}ン{sp4}   <SELECT>{sp4}<次ページ>{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 117,
+     "cell": "012896"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013073",
+   "bank": "82",
+   "off": "013073",
+   "len": 136,
+   "jp": " {br} が{sp4}ぎ{sp4}ぐ{sp4}げ{sp4}ご{sp4} {sp4}ガ{sp4}ギ{sp4}グ{sp4}ゲ{sp4}ゴ{sp4} {sp4} {br3} ざ{sp4}じ{sp4}ず{sp4}ぜ{sp4}ぞ{sp4} {sp4}ザ{sp4}ジ{sp4}ズ{sp4}ゼ{sp4}ゾ{sp4} {sp4} {br3} だ{sp4}ぢ{sp4}づ{sp4}で{sp4}ど{sp4} {sp4}ダ{sp4}ヂ{sp4}ヅ{sp4}デ{sp4}ド{sp4} {sp4} {br3} ば{sp4}び{sp4}ぶ{sp4}べ{sp4}ぼ{sp4} {sp4}バ{sp4}ビ{sp4}ブ{sp4}ベ{sp4}ボ{sp4} {sp4} {br3} ぱ{sp4}ぴ{sp4}ぷ{sp4}ぺ{sp4}ぽ{sp4} {sp4}パ{sp4}ピ{sp4}プ{sp4}ペ{sp4}ポ<SELECT>{sp4}<次ページ>{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 118,
+     "cell": "012898"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0130FB",
+   "bank": "82",
+   "off": "0130FB",
+   "len": 14,
+   "jp": "名前を入れてください{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 119,
+     "cell": "01289A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013109",
+   "bank": "82",
+   "off": "013109",
+   "len": 8,
+   "jp": "{str8:00}{nl}にんげん{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 120,
+     "cell": "01289C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013111",
+   "bank": "82",
+   "off": "013111",
+   "len": 8,
+   "jp": "{str8:00}{nl}おまかせ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 121,
+     "cell": "01289E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013119",
+   "bank": "82",
+   "off": "013119",
+   "len": 8,
+   "jp": "{str8:01}{nl}にんげん{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 122,
+     "cell": "0128A0"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013121",
+   "bank": "82",
+   "off": "013121",
+   "len": 8,
+   "jp": "{str8:01}{nl}おまかせ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 123,
+     "cell": "0128A2"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013129",
+   "bank": "82",
+   "off": "013129",
+   "len": 8,
+   "jp": "{str8:02}{nl}にんげん{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 124,
+     "cell": "0128A4"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013131",
+   "bank": "82",
+   "off": "013131",
+   "len": 8,
+   "jp": "{str8:02}{nl}おまかせ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 125,
+     "cell": "0128A6"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013139",
+   "bank": "82",
+   "off": "013139",
+   "len": 8,
+   "jp": "{str8:03}{nl}にんげん{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 126,
+     "cell": "0128A8"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013141",
+   "bank": "82",
+   "off": "013141",
+   "len": 8,
+   "jp": "{str8:03}{nl}おまかせ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 127,
+     "cell": "0128AA"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013149",
+   "bank": "82",
+   "off": "013149",
+   "len": 12,
+   "jp": "はやい{nl}ふつう{nl}おそい{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 128,
+     "cell": "0128AC"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013155",
+   "bank": "82",
+   "off": "013155",
+   "len": 25,
+   "jp": "ハイパーじょうたいだ！{nl}力がみなぎってくる！！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 129,
+     "cell": "0128AE"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01316E",
+   "bank": "82",
+   "off": "01316E",
+   "len": 9,
+   "jp": "      竜{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 130,
+     "cell": "0128B0"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013177",
+   "bank": "82",
+   "off": "013177",
+   "len": 8,
+   "jp": "    みずち{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 131,
+     "cell": "0128B2"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01317F",
+   "bank": "82",
+   "off": "01317F",
+   "len": 10,
+   "jp": "     牛鬼{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 132,
+     "cell": "0128B4"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013189",
+   "bank": "82",
+   "off": "013189",
+   "len": 9,
+   "jp": "  化けくじら{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 133,
+     "cell": "0128B6"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013192",
+   "bank": "82",
+   "off": "013192",
+   "len": 8,
+   "jp": " がしゃどくろ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 134,
+     "cell": "0128B8"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01319A",
+   "bank": "82",
+   "off": "01319A",
+   "len": 9,
+   "jp": "    大だこ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 135,
+     "cell": "0128BA"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0131A3",
+   "bank": "82",
+   "off": "0131A3",
+   "len": 9,
+   "jp": "    土グモ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 136,
+     "cell": "0128BC"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0131AC",
+   "bank": "82",
+   "off": "0131AC",
+   "len": 8,
+   "jp": "   おとろし{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 137,
+     "cell": "0128BE"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0131B4",
+   "bank": "82",
+   "off": "0131B4",
+   "len": 8,
+   "jp": "    きりん{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 138,
+     "cell": "0128C0"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0131BC",
+   "bank": "82",
+   "off": "0131BC",
+   "len": 8,
+   "jp": "    バサン{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 139,
+     "cell": "0128C2"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0131C4",
+   "bank": "82",
+   "off": "0131C4",
+   "len": 10,
+   "jp": "     百足{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 140,
+     "cell": "0128C4"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0131CE",
+   "bank": "82",
+   "off": "0131CE",
+   "len": 11,
+   "jp": "    一目連{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 141,
+     "cell": "0128C6"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0131D9",
+   "bank": "82",
+   "off": "0131D9",
+   "len": 9,
+   "jp": "    大グモ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 142,
+     "cell": "0128C8"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0131E2",
+   "bank": "82",
+   "off": "0131E2",
+   "len": 10,
+   "jp": "     蛇神{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 143,
+     "cell": "0128CA"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0131EC",
+   "bank": "82",
+   "off": "0131EC",
+   "len": 10,
+   "jp": "     清姫{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 144,
+     "cell": "0128CC"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0131F6",
+   "bank": "82",
+   "off": "0131F6",
+   "len": 10,
+   "jp": "     木霊{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 145,
+     "cell": "0128CE"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013200",
+   "bank": "82",
+   "off": "013200",
+   "len": 8,
+   "jp": " たんころりん{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 146,
+     "cell": "0128D0"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013208",
+   "bank": "82",
+   "off": "013208",
+   "len": 10,
+   "jp": "  一本ダタラ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 147,
+     "cell": "0128D2"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013212",
+   "bank": "82",
+   "off": "013212",
+   "len": 8,
+   "jp": " ぬらりひょん{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 148,
+     "cell": "0128D4"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01321A",
+   "bank": "82",
+   "off": "01321A",
+   "len": 10,
+   "jp": "     磯女{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 149,
+     "cell": "0128D6"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013224",
+   "bank": "82",
+   "off": "013224",
+   "len": 9,
+   "jp": "   おぼろ車{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 150,
+     "cell": "0128D8"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01322D",
+   "bank": "82",
+   "off": "01322D",
+   "len": 10,
+   "jp": "   かに坊主{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 151,
+     "cell": "0128DA"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013237",
+   "bank": "82",
+   "off": "013237",
+   "len": 9,
+   "jp": "   大かむろ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 152,
+     "cell": "0128DC"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013240",
+   "bank": "82",
+   "off": "013240",
+   "len": 11,
+   "jp": "    泥田坊{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 153,
+     "cell": "0128DE"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01324B",
+   "bank": "82",
+   "off": "01324B",
+   "len": 12,
+   "jp": "   一目入道{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 154,
+     "cell": "0128E0"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013257",
+   "bank": "82",
+   "off": "013257",
+   "len": 9,
+   "jp": "   白うねり{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 155,
+     "cell": "0128E2"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013260",
+   "bank": "82",
+   "off": "013260",
+   "len": 10,
+   "jp": "     百目{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 156,
+     "cell": "0128E4"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01326A",
+   "bank": "82",
+   "off": "01326A",
+   "len": 8,
+   "jp": "     ぬえ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 157,
+     "cell": "0128E6"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013272",
+   "bank": "82",
+   "off": "013272",
+   "len": 10,
+   "jp": "     網切{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 158,
+     "cell": "0128E8"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01327C",
+   "bank": "82",
+   "off": "01327C",
+   "len": 8,
+   "jp": "     ばく{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 159,
+     "cell": "0128EA"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013284",
+   "bank": "82",
+   "off": "013284",
+   "len": 11,
+   "jp": "    輪入道{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 160,
+     "cell": "0128EC"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01328F",
+   "bank": "82",
+   "off": "01328F",
+   "len": 11,
+   "jp": "    雲外鏡{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 161,
+     "cell": "0128EE"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01329A",
+   "bank": "82",
+   "off": "01329A",
+   "len": 8,
+   "jp": "   ぬりかべ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 162,
+     "cell": "0128F0"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0132A2",
+   "bank": "82",
+   "off": "0132A2",
+   "len": 11,
+   "jp": "    万年竹{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 163,
+     "cell": "0128F2"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0132AD",
+   "bank": "82",
+   "off": "0132AD",
+   "len": 10,
+   "jp": "     川熊{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 164,
+     "cell": "0128F4"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0132B7",
+   "bank": "82",
+   "off": "0132B7",
+   "len": 12,
+   "jp": "   一反木綿{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 165,
+     "cell": "0128F6"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0132C3",
+   "bank": "82",
+   "off": "0132C3",
+   "len": 8,
+   "jp": "   かみきり{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 166,
+     "cell": "0128F8"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0132CB",
+   "bank": "82",
+   "off": "0132CB",
+   "len": 10,
+   "jp": "     川姫{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 167,
+     "cell": "0128FA"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0132D5",
+   "bank": "82",
+   "off": "0132D5",
+   "len": 8,
+   "jp": "  かまいたち{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 168,
+     "cell": "0128FC"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0132DD",
+   "bank": "82",
+   "off": "0132DD",
+   "len": 11,
+   "jp": "    白坊主{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 169,
+     "cell": "0128FE"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0132E8",
+   "bank": "82",
+   "off": "0132E8",
+   "len": 10,
+   "jp": "    朱の盆{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 170,
+     "cell": "012900"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0132F2",
+   "bank": "82",
+   "off": "0132F2",
+   "len": 8,
+   "jp": " ぬっぺふほふ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 171,
+     "cell": "012902"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0132FA",
+   "bank": "82",
+   "off": "0132FA",
+   "len": 9,
+   "jp": "   キツネ火{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 172,
+     "cell": "012904"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013303",
+   "bank": "82",
+   "off": "013303",
+   "len": 9,
+   "jp": "    うば火{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 173,
+     "cell": "012906"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01330C",
+   "bank": "82",
+   "off": "01330C",
+   "len": 10,
+   "jp": "  がんぎ小僧{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 174,
+     "cell": "012908"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013316",
+   "bank": "82",
+   "off": "013316",
+   "len": 8,
+   "jp": "  やたがらす{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 175,
+     "cell": "01290A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01331E",
+   "bank": "82",
+   "off": "01331E",
+   "len": 10,
+   "jp": "    枕返し{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 176,
+     "cell": "01290C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013328",
+   "bank": "82",
+   "off": "013328",
+   "len": 8,
+   "jp": "    さがり{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 177,
+     "cell": "01290E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013330",
+   "bank": "82",
+   "off": "013330",
+   "len": 8,
+   "jp": " あまのじゃく{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 178,
+     "cell": "012910"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013338",
+   "bank": "82",
+   "off": "013338",
+   "len": 8,
+   "jp": "     せこ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 179,
+     "cell": "012912"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013340",
+   "bank": "82",
+   "off": "013340",
+   "len": 8,
+   "jp": "    かぶそ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 180,
+     "cell": "012914"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013348",
+   "bank": "82",
+   "off": "013348",
+   "len": 10,
+   "jp": "    呼び子{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 181,
+     "cell": "012916"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013352",
+   "bank": "82",
+   "off": "013352",
+   "len": 9,
+   "jp": "   山じじい{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 182,
+     "cell": "012918"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01335B",
+   "bank": "82",
+   "off": "01335B",
+   "len": 8,
+   "jp": "  ひょうすえ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 183,
+     "cell": "01291A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013363",
+   "bank": "82",
+   "off": "013363",
+   "len": 8,
+   "jp": "  ひょうとく{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 184,
+     "cell": "01291C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01336B",
+   "bank": "82",
+   "off": "01336B",
+   "len": 10,
+   "jp": "    手の目{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 185,
+     "cell": "01291E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013375",
+   "bank": "82",
+   "off": "013375",
+   "len": 10,
+   "jp": "   砂かけ婆{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 186,
+     "cell": "012920"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01337F",
+   "bank": "82",
+   "off": "01337F",
+   "len": 8,
+   "jp": "     ザン{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 187,
+     "cell": "012922"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013387",
+   "bank": "82",
+   "off": "013387",
+   "len": 8,
+   "jp": " こなきじじい{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 188,
+     "cell": "012924"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01338F",
+   "bank": "82",
+   "off": "01338F",
+   "len": 12,
+   "jp": "   岩魚坊主{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 189,
+     "cell": "012926"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01339B",
+   "bank": "82",
+   "off": "01339B",
+   "len": 11,
+   "jp": "   小豆洗い{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 190,
+     "cell": "012928"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0133A6",
+   "bank": "82",
+   "off": "0133A6",
+   "len": 9,
+   "jp": "   油すまし{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 191,
+     "cell": "01292A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0133AF",
+   "bank": "82",
+   "off": "0133AF",
+   "len": 9,
+   "jp": "     雨女{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 192,
+     "cell": "01292C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0133B8",
+   "bank": "82",
+   "off": "0133B8",
+   "len": 10,
+   "jp": "お歯黒べったり{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 193,
+     "cell": "01292E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0133C2",
+   "bank": "82",
+   "off": "0133C2",
+   "len": 8,
+   "jp": "   なまはげ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 194,
+     "cell": "012930"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0133CA",
+   "bank": "82",
+   "off": "0133CA",
+   "len": 8,
+   "jp": "    オゴメ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 195,
+     "cell": "012932"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0133D2",
+   "bank": "82",
+   "off": "0133D2",
+   "len": 9,
+   "jp": "  化けぞうり{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 196,
+     "cell": "012934"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0133DB",
+   "bank": "82",
+   "off": "0133DB",
+   "len": 8,
+   "jp": "   カシャボ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 197,
+     "cell": "012936"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0133E3",
+   "bank": "82",
+   "off": "0133E3",
+   "len": 8,
+   "jp": " コロポックル{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 198,
+     "cell": "012938"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0133EB",
+   "bank": "82",
+   "off": "0133EB",
+   "len": 8,
+   "jp": "     オボ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 199,
+     "cell": "01293A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0133F3",
+   "bank": "82",
+   "off": "0133F3",
+   "len": 10,
+   "jp": "     鬼火{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 200,
+     "cell": "01293C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0133FD",
+   "bank": "82",
+   "off": "0133FD",
+   "len": 8,
+   "jp": "     ガマ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 201,
+     "cell": "01293E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013405",
+   "bank": "82",
+   "off": "013405",
+   "len": 14,
+   "jp": "売るものがないみたいだぜ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 202,
+     "cell": "012940"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013413",
+   "bank": "82",
+   "off": "013413",
+   "len": 12,
+   "jp": "他の妖怪{nl}もどる{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 203,
+     "cell": "012942"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01341F",
+   "bank": "82",
+   "off": "01341F",
+   "len": 11,
+   "jp": "おふだ スロット！！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 204,
+     "cell": "012944"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01342A",
+   "bank": "82",
+   "off": "01342A",
+   "len": 25,
+   "jp": "レベルアップするには霊力が{nl}{str_9E14}必要です。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 205,
+     "cell": "012946"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013444",
+   "bank": "82",
+   "off": "013444",
+   "len": 4,
+   "jp": "もどる{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 206,
+     "cell": "012948"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013448",
+   "bank": "82",
+   "off": "013448",
+   "len": 11,
+   "jp": "{str_7028}のじゅんばんです。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 207,
+     "cell": "01294A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013453",
+   "bank": "82",
+   "off": "013453",
+   "len": 15,
+   "jp": "コマンドを選んでください。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 208,
+     "cell": "01294C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013462",
+   "bank": "82",
+   "off": "013462",
+   "len": 32,
+   "jp": "Ａボタンでスロットをまわし{nl}もう一どおして、とめてください。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 209,
+     "cell": "01294E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013482",
+   "bank": "82",
+   "off": "013482",
+   "len": 18,
+   "jp": "でた目の数、すすめてください。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 210,
+     "cell": "012950"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013494",
+   "bank": "82",
+   "off": "013494",
+   "len": 25,
+   "jp": "ハイパーじょうたいだ！{nl}力がみなぎってくる！！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 211,
+     "cell": "012952"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0134AD",
+   "bank": "82",
+   "off": "0134AD",
+   "len": 30,
+   "jp": "ハイパーじょうたいなので{nl}もういちどスロットをまわせます。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 212,
+     "cell": "012954"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0134CB",
+   "bank": "82",
+   "off": "0134CB",
+   "len": 12,
+   "jp": "おふだをどうしますか？{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 213,
+     "cell": "012956"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0134D7",
+   "bank": "82",
+   "off": "0134D7",
+   "len": 14,
+   "jp": "どのおふだをつかいますか？{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 214,
+     "cell": "012958"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0134E5",
+   "bank": "82",
+   "off": "0134E5",
+   "len": 13,
+   "jp": "どのおふだをすてますか？{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 215,
+     "cell": "01295A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0134F2",
+   "bank": "82",
+   "off": "0134F2",
+   "len": 13,
+   "jp": "仲間をどうしますか？{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 216,
+     "cell": "01295C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0134FF",
+   "bank": "82",
+   "off": "0134FF",
+   "len": 15,
+   "jp": "どの仲間をつかいますか？{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 217,
+     "cell": "01295E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01350E",
+   "bank": "82",
+   "off": "01350E",
+   "len": 15,
+   "jp": "どの仲間とわかれますか？{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 218,
+     "cell": "012960"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01351D",
+   "bank": "82",
+   "off": "01351D",
+   "len": 23,
+   "jp": "いまわかれると、{nl}{str_A36A}の{nl}霊力をくれます。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 219,
+     "cell": "012962"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013534",
+   "bank": "82",
+   "off": "013534",
+   "len": 26,
+   "jp": "「{str_9E28}」と別れますか？{nl}   わかれる{nl}   やめる{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 220,
+     "cell": "012964"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01354E",
+   "bank": "82",
+   "off": "01354E",
+   "len": 17,
+   "jp": "ほかの仲間ともわかれますか？{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 221,
+     "cell": "012966"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01355F",
+   "bank": "82",
+   "off": "01355F",
+   "len": 42,
+   "jp": "黄いろのＧＲＩＤです。{nl}おふだがもらえます。{nl}たまに霊力がへってしまいます。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 222,
+     "cell": "012968"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013589",
+   "bank": "82",
+   "off": "013589",
+   "len": 24,
+   "jp": "赤のＧＲＩＤです。{nl}霊力がダウンします。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 223,
+     "cell": "01296A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0135A1",
+   "bank": "82",
+   "off": "0135A1",
+   "len": 39,
+   "jp": "青のＧＲＩＤです。{nl}霊力がプラスされます。{nl}たまにおふだがもらえます。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 224,
+     "cell": "01296C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0135C8",
+   "bank": "82",
+   "off": "0135C8",
+   "len": 46,
+   "jp": "緑のＧＲＩＤです。{nl}いろいろな罠がしかけられていて{nl}地獄におとされてしまうことも…{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 225,
+     "cell": "01296E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0135F6",
+   "bank": "82",
+   "off": "0135F6",
+   "len": 31,
+   "jp": "「{str_9E28}」です。{wait}仲間にするには霊力が{nl}{str_A36A}ひつようです。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 226,
+     "cell": "012970"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013615",
+   "bank": "82",
+   "off": "013615",
+   "len": 35,
+   "jp": "「{str_9E28}」です。{wait}仲間にするには{nl}戦って勝たなければなりません。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 227,
+     "cell": "012972"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013638",
+   "bank": "82",
+   "off": "013638",
+   "len": 45,
+   "jp": "こんかいのゴール妖怪{nl}「{str_9E28}」です。{wait}仲間にするには霊力が{nl}{str_A36A}がひつようです。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 228,
+     "cell": "012974"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013665",
+   "bank": "82",
+   "off": "013665",
+   "len": 48,
+   "jp": "こんかいのゴール妖怪{nl}「{str_9E28}」です。{wait}仲間にするには{nl}戦って勝たなければなりません。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 229,
+     "cell": "012976"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013695",
+   "bank": "82",
+   "off": "013695",
+   "len": 11,
+   "jp": "ワープＧＲＩＤです。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 230,
+     "cell": "012978"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0136A0",
+   "bank": "82",
+   "off": "0136A0",
+   "len": 19,
+   "jp": "「{str_9E28}」{nl}{str_7028}の仲間の妖怪です。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 231,
+     "cell": "01297A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0136B3",
+   "bank": "82",
+   "off": "0136B3",
+   "len": 13,
+   "jp": "「{str_9E28}」が{nl}あらわれたっ！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 232,
+     "cell": "01297C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0136C0",
+   "bank": "82",
+   "off": "0136C0",
+   "len": 14,
+   "jp": "「{str_9E28}」が{nl}なかまになった！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 233,
+     "cell": "01297E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0136CE",
+   "bank": "82",
+   "off": "0136CE",
+   "len": 14,
+   "jp": "「{str_9E28}」が{nl}なかまになった！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 234,
+     "cell": "012980"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0136DC",
+   "bank": "82",
+   "off": "0136DC",
+   "len": 16,
+   "jp": "{str_A36A}の{nl}霊力をはらいますか？{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 235,
+     "cell": "012982"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0136EC",
+   "bank": "82",
+   "off": "0136EC",
+   "len": 51,
+   "jp": "{str_9E14}の仲間だった{nl}「{str_9E28}」は、{nl}いなくなってしまった。{wait}まただれでも{nl}仲間にすることができます！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 236,
+     "cell": "012984"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01371F",
+   "bank": "82",
+   "off": "01371F",
+   "len": 26,
+   "jp": "戦闘にさんかする{nl}仲間をえらんでください。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 237,
+     "cell": "012986"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013739",
+   "bank": "82",
+   "off": "013739",
+   "len": 12,
+   "jp": "「{str_A36A}」があらわれた！！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 238,
+     "cell": "012988"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013745",
+   "bank": "82",
+   "off": "013745",
+   "len": 16,
+   "jp": "「{str_7028}」の攻撃！{nl}「{str_A36A}！！」{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 239,
+     "cell": "01298A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013755",
+   "bank": "82",
+   "off": "013755",
+   "len": 46,
+   "jp": "{str_9DEC}、{nl}{str_9E14}ポイントのダメージ{wait}{str_9E00}、{nl}{str_9E28}ポイントのダメージ{wait}この力くらべ、{nl}{str_7028}の勝ちです！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 240,
+     "cell": "01298C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013783",
+   "bank": "82",
+   "off": "013783",
+   "len": 40,
+   "jp": "まいど、いらっしゃい！{wait}どんなようじだい？{wait}  買う{nl}  売る{nl}  やめる{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 241,
+     "cell": "01298E"
+    }
+   ],
+   "status": "extracted",
+   "notes": "overlaps 82:01378F, 82:013799"
+  },
+  {
+   "id": "82:01378F",
+   "bank": "82",
+   "off": "01378F",
+   "len": 28,
+   "jp": "どんなようじだい？{wait}  買う{nl}  売る{nl}  やめる{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 242,
+     "cell": "012990"
+    }
+   ],
+   "status": "extracted",
+   "notes": "overlaps 82:013783, 82:013799"
+  },
+  {
+   "id": "82:013799",
+   "bank": "82",
+   "off": "013799",
+   "len": 18,
+   "jp": "  買う{nl}  売る{nl}  やめる{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 243,
+     "cell": "012992"
+    }
+   ],
+   "status": "extracted",
+   "notes": "overlaps 82:013783, 82:01378F"
+  },
+  {
+   "id": "82:0137AB",
+   "bank": "82",
+   "off": "0137AB",
+   "len": 15,
+   "jp": "なにを買ってくれるんだい？{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 244,
+     "cell": "012994"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0137BA",
+   "bank": "82",
+   "off": "0137BA",
+   "len": 8,
+   "jp": "まいどありっ！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 245,
+     "cell": "012996"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0137C2",
+   "bank": "82",
+   "off": "0137C2",
+   "len": 12,
+   "jp": "霊力がたりないぜ！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 246,
+     "cell": "012998"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0137CE",
+   "bank": "82",
+   "off": "0137CE",
+   "len": 29,
+   "jp": "もちものがいっぱいみたいだ。{nl}うるか、すてるかしてくれ！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 247,
+     "cell": "01299A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0137EB",
+   "bank": "82",
+   "off": "0137EB",
+   "len": 27,
+   "jp": "まだなにか買ってくれるかい？{nl}  はい{nl}  いいえ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 248,
+     "cell": "01299C"
+    }
+   ],
+   "status": "extracted",
+   "notes": "overlaps 82:0137FB"
+  },
+  {
+   "id": "82:0137FB",
+   "bank": "82",
+   "off": "0137FB",
+   "len": 11,
+   "jp": "  はい{nl}  いいえ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 249,
+     "cell": "01299E"
+    }
+   ],
+   "status": "extracted",
+   "notes": "overlaps 82:0137EB"
+  },
+  {
+   "id": "82:013806",
+   "bank": "82",
+   "off": "013806",
+   "len": 15,
+   "jp": "なにを売ってくれるんだい？{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 250,
+     "cell": "0129A0"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013815",
+   "bank": "82",
+   "off": "013815",
+   "len": 27,
+   "jp": "まだなにか売ってくれるかい？{nl}  はい{nl}  いいえ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 251,
+     "cell": "0129A2"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013830",
+   "bank": "82",
+   "off": "013830",
+   "len": 26,
+   "jp": "まだようじはあるかい？{nl}  まだある{nl}  もうない{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 252,
+     "cell": "0129A4"
+    }
+   ],
+   "status": "extracted",
+   "notes": "overlaps 82:01383C"
+  },
+  {
+   "id": "82:01383C",
+   "bank": "82",
+   "off": "01383C",
+   "len": 14,
+   "jp": "  まだある{nl}  もうない{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 253,
+     "cell": "0129A6"
+    }
+   ],
+   "status": "extracted",
+   "notes": "overlaps 82:013830"
+  },
+  {
+   "id": "82:01384A",
+   "bank": "82",
+   "off": "01384A",
+   "len": 7,
+   "jp": "またどうぞ。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 254,
+     "cell": "0129A8"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013851",
+   "bank": "82",
+   "off": "013851",
+   "len": 8,
+   "jp": "毒ガスだ！！！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 255,
+     "cell": "0129AA"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013859",
+   "bank": "82",
+   "off": "013859",
+   "len": 24,
+   "jp": "しかし{str_9DEC}の効果で{nl}毒におかされずにすんだ。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 256,
+     "cell": "0129AC"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013871",
+   "bank": "82",
+   "off": "013871",
+   "len": 28,
+   "jp": "{str_A36A}が{nl}助けてくれたおかげで{nl}毒におかされずにすんだ。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 257,
+     "cell": "0129AE"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01388D",
+   "bank": "82",
+   "off": "01388D",
+   "len": 29,
+   "jp": "{str_7028}の{nl}体の毒がちゅうわされた！！{nl}ふつうにうごける！！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 258,
+     "cell": "0129B0"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0138AA",
+   "bank": "82",
+   "off": "0138AA",
+   "len": 10,
+   "jp": "ねむりガスだ！！！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 259,
+     "cell": "0129B2"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0138B4",
+   "bank": "82",
+   "off": "0138B4",
+   "len": 18,
+   "jp": "{str_9DEC}の効果で{nl}ねむらずにすんだ。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 260,
+     "cell": "0129B4"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0138C6",
+   "bank": "82",
+   "off": "0138C6",
+   "len": 25,
+   "jp": "{str_A36A}が{nl}助けてくれたおかげで{nl}ねむらずにすんだ。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 261,
+     "cell": "0129B6"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0138DF",
+   "bank": "82",
+   "off": "0138DF",
+   "len": 15,
+   "jp": "{str_7028}は{nl}ようやく目がさめた！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 262,
+     "cell": "0129B8"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0138EE",
+   "bank": "82",
+   "off": "0138EE",
+   "len": 14,
+   "jp": "{str_7028}は{nl}オーバーロードだ！！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 263,
+     "cell": "0129BA"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0138FC",
+   "bank": "82",
+   "off": "0138FC",
+   "len": 15,
+   "jp": "{str_7028}は{nl}きぜつしてしまった！！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 264,
+     "cell": "0129BC"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01390B",
+   "bank": "82",
+   "off": "01390B",
+   "len": 25,
+   "jp": "{str_9DEC}の{nl}効果でなんとか{nl}きぜつしないですんだ。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 265,
+     "cell": "0129BE"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013924",
+   "bank": "82",
+   "off": "013924",
+   "len": 27,
+   "jp": "{str_A36A}が{nl}助けてくれたおかげで{nl}きぜつしないですんだ。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 266,
+     "cell": "0129C0"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01393F",
+   "bank": "82",
+   "off": "01393F",
+   "len": 14,
+   "jp": "{str_7028}は、やっと気がついた！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 267,
+     "cell": "0129C2"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01394D",
+   "bank": "82",
+   "off": "01394D",
+   "len": 8,
+   "jp": "おとしあなだ！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 268,
+     "cell": "0129C4"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013955",
+   "bank": "82",
+   "off": "013955",
+   "len": 21,
+   "jp": "{str_9DEC}の{nl}効果でもとのばしょにもどった！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 269,
+     "cell": "0129C6"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01396A",
+   "bank": "82",
+   "off": "01396A",
+   "len": 18,
+   "jp": "{str_A36A}がもとのばしょにもどしてくれた！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 270,
+     "cell": "0129C8"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01397C",
+   "bank": "82",
+   "off": "01397C",
+   "len": 21,
+   "jp": "{str_7028}は{nl}地獄におとされてしまった！！！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 271,
+     "cell": "0129CA"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013991",
+   "bank": "82",
+   "off": "013991",
+   "len": 10,
+   "jp": "{str_9DEC}を{nl}みつけたっ！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 272,
+     "cell": "0129CC"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01399B",
+   "bank": "82",
+   "off": "01399B",
+   "len": 23,
+   "jp": "もちものがいっぱいです！{nl}なにかすてますか？{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 273,
+     "cell": "0129CE"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0139B2",
+   "bank": "82",
+   "off": "0139B2",
+   "len": 10,
+   "jp": "なにをすてますか？{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 274,
+     "cell": "0129D0"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0139BC",
+   "bank": "82",
+   "off": "0139BC",
+   "len": 12,
+   "jp": "{str_7028}は{nl}{str_9DEC}をあきらめた。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 275,
+     "cell": "0129D2"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0139C8",
+   "bank": "82",
+   "off": "0139C8",
+   "len": 12,
+   "jp": "{str_7028}は{nl}{str_9DEC}をてにいれた！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 276,
+     "cell": "0129D4"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0139D4",
+   "bank": "82",
+   "off": "0139D4",
+   "len": 13,
+   "jp": "霊力が{nl}{str_A36A}ふえた！！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 277,
+     "cell": "0129D6"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0139E1",
+   "bank": "82",
+   "off": "0139E1",
+   "len": 13,
+   "jp": "霊力が{nl}{str_A36A}へった！！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 278,
+     "cell": "0129D8"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0139EE",
+   "bank": "82",
+   "off": "0139EE",
+   "len": 17,
+   "jp": "{str_7028}から霊力を{nl}{str_A36A}もらった！！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 279,
+     "cell": "0129DA"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0139FF",
+   "bank": "82",
+   "off": "0139FF",
+   "len": 21,
+   "jp": "みんなから霊力を{nl}{str_A36A}づつもらった！！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 280,
+     "cell": "0129DC"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013A14",
+   "bank": "82",
+   "off": "013A14",
+   "len": 16,
+   "jp": "{str8:3A}霊力を{nl}{str_A36A}とられた！！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 281,
+     "cell": "0129DE"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013A24",
+   "bank": "82",
+   "off": "013A24",
+   "len": 19,
+   "jp": "みんなに霊力を{nl}{str_A36A}づつとられた！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 282,
+     "cell": "0129E0"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013A37",
+   "bank": "82",
+   "off": "013A37",
+   "len": 38,
+   "jp": "{str_A36A}日目の中間発表です！{nl}仲間がいれば霊力がもらえます！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 283,
+     "cell": "0129E2"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013A5D",
+   "bank": "82",
+   "off": "013A5D",
+   "len": 51,
+   "jp": "妖怪たちの協力回数と{nl}みんなのＨＰが回復しました！{nl}がんばって仲間をふやしてね！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 284,
+     "cell": "0129E4"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013A90",
+   "bank": "82",
+   "off": "013A90",
+   "len": 5,
+   "jp": "閻魔{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 285,
+     "cell": "0129E6"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013A95",
+   "bank": "82",
+   "off": "013A95",
+   "len": 8,
+   "jp": "閻魔{nl}  {end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 286,
+     "cell": "0129E8"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013A9D",
+   "bank": "82",
+   "off": "013A9D",
+   "len": 5,
+   "jp": "閻魔{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 287,
+     "cell": "0129EA"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013AA2",
+   "bank": "82",
+   "off": "013AA2",
+   "len": 22,
+   "jp": "がんばって日本一を{nl}めざしましょう！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 288,
+     "cell": "0129EC"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013AB8",
+   "bank": "82",
+   "off": "013AB8",
+   "len": 28,
+   "jp": "いよいよ最終日です。{nl}みんながんばってください！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 289,
+     "cell": "0129EE"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013AD4",
+   "bank": "82",
+   "off": "013AD4",
+   "len": 14,
+   "jp": "結果発表です！！！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 290,
+     "cell": "0129F0"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013AE2",
+   "bank": "82",
+   "off": "013AE2",
+   "len": 51,
+   "jp": "火妖怪を１番多く仲間にしたのは{nl}{str_7028}です！{wait}ごほうびに霊力が{nl}{str_A36A}{nl}かさんされます！！！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 291,
+     "cell": "0129F2"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013B15",
+   "bank": "82",
+   "off": "013B15",
+   "len": 51,
+   "jp": "水妖怪を１番多く仲間にしたのは{nl}{str_7028}です！{wait}ごほうびに霊力が{nl}{str_A36A}{nl}かさんされます！！！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 292,
+     "cell": "0129F4"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013B48",
+   "bank": "82",
+   "off": "013B48",
+   "len": 51,
+   "jp": "風妖怪を１番多く仲間にしたのは{nl}{str_7028}です！{wait}ごほうびに霊力が{nl}{str_A36A}{nl}かさんされます！！！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 293,
+     "cell": "0129F6"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013B7B",
+   "bank": "82",
+   "off": "013B7B",
+   "len": 51,
+   "jp": "地妖怪を１番多く仲間にしたのは{nl}{str_7028}です！{wait}ごほうびに霊力が{nl}{str_A36A}{nl}かさんされます！！！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 294,
+     "cell": "0129F8"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013BAE",
+   "bank": "82",
+   "off": "013BAE",
+   "len": 39,
+   "jp": "ターイムアップー！！{nl}さて、閻魔さまがおまちです！！{nl}まいりましょう！！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 295,
+     "cell": "0129FA"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013BD5",
+   "bank": "82",
+   "off": "013BD5",
+   "len": 130,
+   "jp": "いじょうです。{wait}閻魔：うむ。{wait}閻魔：うむ。そのつらがまえ。{nl}   よのそうぞういじょうに、{nl}   多くをまなんだようじゃ。{wait}閻魔：みなのがんばり{nl}   ほめてつかわすぞ。{wait}閻魔：しかし、{nl}   覇者となるのは{nl}   つねに１人なのだ！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 296,
+     "cell": "0129FC"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013C57",
+   "bank": "82",
+   "off": "013C57",
+   "len": 71,
+   "jp": "閻魔：妖怪のおさとなるべきは…{nl}   {str_7028}、そちじゃ！！！{wait}閻魔：今後も、みなにしたわれる{nl}   よい君主になるのじゃ！！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 297,
+     "cell": "0129FE"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013C9E",
+   "bank": "82",
+   "off": "013C9E",
+   "len": 10,
+   "jp": "残りＨＰ {str_9E28}／{str_9E14}{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 298,
+     "cell": "012A00"
+    }
+   ],
+   "status": "extracted",
+   "notes": "overlaps 82:013CA1"
+  },
+  {
+   "id": "82:013CA1",
+   "bank": "82",
+   "off": "013CA1",
+   "len": 7,
+   "jp": "ＨＰ {str_9E28}／{str_9E14}{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 299,
+     "cell": "012A02"
+    }
+   ],
+   "status": "extracted",
+   "notes": "overlaps 82:013C9E"
+  },
+  {
+   "id": "82:013CA8",
+   "bank": "82",
+   "off": "013CA8",
+   "len": 6,
+   "jp": "霊力{str_9E28}{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 300,
+     "cell": "012A04"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013CAE",
+   "bank": "82",
+   "off": "013CAE",
+   "len": 2,
+   "jp": "{str_A36A}{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 301,
+     "cell": "012A06"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013CB0",
+   "bank": "82",
+   "off": "013CB0",
+   "len": 2,
+   "jp": "{str_9DEC}{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 302,
+     "cell": "012A08"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013CB2",
+   "bank": "82",
+   "off": "013CB2",
+   "len": 2,
+   "jp": "{str_A36A}{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 303,
+     "cell": "012A0A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013CB4",
+   "bank": "82",
+   "off": "013CB4",
+   "len": 2,
+   "jp": "{str_A36A}{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 304,
+     "cell": "012A0C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013CB6",
+   "bank": "82",
+   "off": "013CB6",
+   "len": 2,
+   "jp": "{str_A36A}{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 305,
+     "cell": "012A0E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013CB8",
+   "bank": "82",
+   "off": "013CB8",
+   "len": 16,
+   "jp": "ドラムの目がさいだい７になる{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 306,
+     "cell": "012A10"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013CC8",
+   "bank": "82",
+   "off": "013CC8",
+   "len": 36,
+   "jp": "妖怪{nl}「{str_9E28}」です。{wait}仲間にするには霊力が{nl}{str_9E14}必要です。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 307,
+     "cell": "012A12"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013CEC",
+   "bank": "82",
+   "off": "013CEC",
+   "len": 38,
+   "jp": "妖怪{nl}「{str_9E28}」です。{wait}仲間にするにはおふだの{nl}「{str_9E14}」が必要です。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 308,
+     "cell": "012A14"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013D12",
+   "bank": "82",
+   "off": "013D12",
+   "len": 37,
+   "jp": "妖怪{nl}「{str_9E28}」です。{wait}仲間にするには妖怪の{nl}{str_9E14}が必要です。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 309,
+     "cell": "012A16"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013D37",
+   "bank": "82",
+   "off": "013D37",
+   "len": 43,
+   "jp": "妖怪{nl}「{str_9E28}」です。{wait}仲間にするには{nl}力くらべで{nl}勝たなければなりません。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 310,
+     "cell": "012A18"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013D62",
+   "bank": "82",
+   "off": "013D62",
+   "len": 23,
+   "jp": "妖怪があらわれた！！{nl}さあ！どうする！？{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 311,
+     "cell": "012A1A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013D79",
+   "bank": "82",
+   "off": "013D79",
+   "len": 18,
+   "jp": "妖怪「{str_9E28}」が{nl}あらわれた！！！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 312,
+     "cell": "012A1C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013D8B",
+   "bank": "82",
+   "off": "013D8B",
+   "len": 50,
+   "jp": "こんかいのゴール妖怪{nl}「{str_9E28}」です。{wait}仲間にするには霊力が{nl}５０００００{nl}ひつようです。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 313,
+     "cell": "012A1E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013DBD",
+   "bank": "82",
+   "off": "013DBD",
+   "len": 53,
+   "jp": "こんかいのゴール妖怪{nl}「{str_9E28}」です。{wait}仲間にするにはおふだの{nl}「<icon_BE>２つめのいし」が{nl}ひつようです。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 314,
+     "cell": "012A20"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013DF2",
+   "bank": "82",
+   "off": "013DF2",
+   "len": 51,
+   "jp": "こんかいのゴール妖怪{nl}「{str_9E28}」です。{wait}仲間にするには{nl}力くらべで{nl}勝たなければなりません。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 315,
+     "cell": "012A22"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013E25",
+   "bank": "82",
+   "off": "013E25",
+   "len": 28,
+   "jp": "霊力を{nl}{str_9E14}くれれば{nl}仲間になるといっています。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 316,
+     "cell": "012A24"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013E41",
+   "bank": "82",
+   "off": "013E41",
+   "len": 39,
+   "jp": "ざんねんですが、{nl}あなたは妖怪がほしいだけの{nl}霊力をもっていません。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 317,
+     "cell": "012A26"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013E68",
+   "bank": "82",
+   "off": "013E68",
+   "len": 12,
+   "jp": "霊力をあげますか？{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 318,
+     "cell": "012A28"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013E74",
+   "bank": "82",
+   "off": "013E74",
+   "len": 7,
+   "jp": "はい{nl}いいえ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 319,
+     "cell": "012A2A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013E7B",
+   "bank": "82",
+   "off": "013E7B",
+   "len": 41,
+   "jp": "{str_9E14}で売っている{nl}「<icon_BE>ひかるまがたま」をくれれば{nl}仲間になるといっています。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 320,
+     "cell": "012A2C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013EA4",
+   "bank": "82",
+   "off": "013EA4",
+   "len": 36,
+   "jp": "ざんねんですが、{nl}あなたは妖怪がほしい{nl}アイテムをもっていません。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 321,
+     "cell": "012A2E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013EC8",
+   "bank": "82",
+   "off": "013EC8",
+   "len": 12,
+   "jp": "アイテムをあげますか？{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 322,
+     "cell": "012A30"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013ED4",
+   "bank": "82",
+   "off": "013ED4",
+   "len": 7,
+   "jp": "はい{nl}いいえ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 323,
+     "cell": "012A32"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013EDB",
+   "bank": "82",
+   "off": "013EDB",
+   "len": 32,
+   "jp": "力くらべであなたが勝てれば{nl}仲間になるといっています。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 324,
+     "cell": "012A34"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013EFB",
+   "bank": "82",
+   "off": "013EFB",
+   "len": 11,
+   "jp": "力くらべしますか？{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 325,
+     "cell": "012A36"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013F06",
+   "bank": "82",
+   "off": "013F06",
+   "len": 7,
+   "jp": "はい{nl}いいえ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 326,
+     "cell": "012A38"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013F0D",
+   "bank": "82",
+   "off": "013F0D",
+   "len": 10,
+   "jp": "スロット{nl}１つ進む{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 327,
+     "cell": "012A3A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013F17",
+   "bank": "82",
+   "off": "013F17",
+   "len": 8,
+   "jp": "ライバルだ！！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 328,
+     "cell": "012A3C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013F1F",
+   "bank": "82",
+   "off": "013F1F",
+   "len": 25,
+   "jp": "どちらのライバルと{nl}力くらべしますか？{wait}{str_9DEC}{nl}{str_9E00}{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 329,
+     "cell": "012A3E"
+    }
+   ],
+   "status": "extracted",
+   "notes": "overlaps 82:013F34"
+  },
+  {
+   "id": "82:013F34",
+   "bank": "82",
+   "off": "013F34",
+   "len": 4,
+   "jp": "{str_9DEC}{nl}{str_9E00}{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 330,
+     "cell": "012A40"
+    }
+   ],
+   "status": "extracted",
+   "notes": "overlaps 82:013F1F"
+  },
+  {
+   "id": "82:013F38",
+   "bank": "82",
+   "off": "013F38",
+   "len": 57,
+   "jp": "さいしょの目的は{str_9E28}の{nl}「{str_9E14}」を探しだして{nl}仲間にすることです。{wait}君主のざをめざして{nl}がんばりましょう！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 331,
+     "cell": "012A42"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013F71",
+   "bank": "82",
+   "off": "013F71",
+   "len": 70,
+   "jp": "おめでとうございます。{nl}これで、君主のざへ{nl}いっぽちかづきました！{wait}さあ、つぎのゴール妖怪は{nl}「{str_9E14}」です！{nl}{str_9E28}にむかってください！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 332,
+     "cell": "012A44"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013FB7",
+   "bank": "82",
+   "off": "013FB7",
+   "len": 63,
+   "jp": "やったね！{nl}君主のざはけっていか！？{wait}はやるキモチは{nl}おさえておさえて。{wait}つぎは{str_9E28}の{nl}「{str_9E14}」を{nl}仲間にしてください！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 333,
+     "cell": "012A46"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:013FF6",
+   "bank": "82",
+   "off": "013FF6",
+   "len": 72,
+   "jp": "す、すごい！{nl}君のがんばりに、ほかの妖怪も{nl}とうしをもやしているぞ！{wait}さあ、{nl}うかうかしてないで{wait}{str_9E28}の{nl}「{str_9E14}」を{nl}仲間にしましょう！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 334,
+     "cell": "012A48"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01403E",
+   "bank": "82",
+   "off": "01403E",
+   "len": 85,
+   "jp": "閻魔さまも、おどろいています！{nl}もっと、{nl}じかんがかかるとおもったのに…{wait}よし、こんどもたいへんな妖怪だ！{nl}「{str_9E14}」が{nl}{str_9E28}にかくれています！{nl}みつけられるかな？{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 335,
+     "cell": "012A4A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014093",
+   "bank": "82",
+   "off": "014093",
+   "len": 72,
+   "jp": "やっと、みつけてくれましたね。{nl}かんたんだったのに…{nl}むずかしすぎた？{wait}じゃあこんどは、かんたんです。{nl}{str_9E28}の{nl}「{str_9E14}」です。{wait}すぐみつけてね！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 336,
+     "cell": "012A4C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0140DB",
+   "bank": "82",
+   "off": "0140DB",
+   "len": 63,
+   "jp": "ううん。がんばった君に{nl}２じゅうまるをあげよう。{nl}まるまる。{wait}こんどのゴール妖怪は、{nl}「{str_9E14}」{nl}{str_9E28}にいるって、きいてます{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 337,
+     "cell": "012A4E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01411A",
+   "bank": "82",
+   "off": "01411A",
+   "len": 70,
+   "jp": "やっぱり。{nl}君主になるなら、あなただって{nl}みんな、うわさしてます！{wait}つぎのゴール妖怪も{nl}あなたのものだ！ヒントは{nl}{str_9E28}の「{str_9E14}」です！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 338,
+     "cell": "012A50"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014160",
+   "bank": "82",
+   "off": "014160",
+   "len": 65,
+   "jp": "あら。けっこうイガイ。{nl}そろそろじつりょくを、{nl}だしてきましたね！{wait}そのいきおいで、{nl}{str_9E28}の「{str_9E14}」も{nl}仲間にしてください！！！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 339,
+     "cell": "012A52"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0141A1",
+   "bank": "82",
+   "off": "0141A1",
+   "len": 38,
+   "jp": "妖怪のカオはこれ。{wait}ごほうびは、{nl}０００００００００の{nl}霊力です！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 340,
+     "cell": "012A54"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0141C7",
+   "bank": "82",
+   "off": "0141C7",
+   "len": 11,
+   "jp": "力くらべ{nl}あいさつ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 341,
+     "cell": "012A56"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0141D2",
+   "bank": "82",
+   "off": "0141D2",
+   "len": 10,
+   "jp": "「せつげん」です。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 342,
+     "cell": "012A58"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0141DC",
+   "bank": "82",
+   "off": "0141DC",
+   "len": 10,
+   "jp": "「そうげん」です。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 343,
+     "cell": "012A5A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0141E6",
+   "bank": "82",
+   "off": "0141E6",
+   "len": 8,
+   "jp": "「もり」です。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 344,
+     "cell": "012A5C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0141EE",
+   "bank": "82",
+   "off": "0141EE",
+   "len": 8,
+   "jp": "「やま」です。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 345,
+     "cell": "012A5E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0141F6",
+   "bank": "82",
+   "off": "0141F6",
+   "len": 10,
+   "jp": "「ゆきやま」です。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 346,
+     "cell": "012A60"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014200",
+   "bank": "82",
+   "off": "014200",
+   "len": 9,
+   "jp": "「じごく」です。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 347,
+     "cell": "012A62"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014209",
+   "bank": "82",
+   "off": "014209",
+   "len": 8,
+   "jp": "「まち」です。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 348,
+     "cell": "012A64"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014211",
+   "bank": "82",
+   "off": "014211",
+   "len": 8,
+   "jp": "「むら」です。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 349,
+     "cell": "012A66"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014219",
+   "bank": "82",
+   "off": "014219",
+   "len": 9,
+   "jp": "「はまべ」です。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 350,
+     "cell": "012A68"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014222",
+   "bank": "82",
+   "off": "014222",
+   "len": 8,
+   "jp": "「うみ」です。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 351,
+     "cell": "012A6A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01422A",
+   "bank": "82",
+   "off": "01422A",
+   "len": 8,
+   "jp": "「はし」です。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 352,
+     "cell": "012A6C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014232",
+   "bank": "82",
+   "off": "014232",
+   "len": 8,
+   "jp": "「はか」です。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 353,
+     "cell": "012A6E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01423A",
+   "bank": "82",
+   "off": "01423A",
+   "len": 9,
+   "jp": "「たんぼ」です。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 354,
+     "cell": "012A70"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014243",
+   "bank": "82",
+   "off": "014243",
+   "len": 8,
+   "jp": "「いけ」です。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 355,
+     "cell": "012A72"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01424B",
+   "bank": "82",
+   "off": "01424B",
+   "len": 10,
+   "jp": "「さきゅう」です。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 356,
+     "cell": "012A74"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014255",
+   "bank": "82",
+   "off": "014255",
+   "len": 10,
+   "jp": "仲間の数{sp4}{str_A36A}{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 357,
+     "cell": "012A76"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01425F",
+   "bank": "82",
+   "off": "01425F",
+   "len": 25,
+   "jp": "レベル１{nl}レベル２{nl}レベル３{nl}レベル４{nl}レベル５{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 358,
+     "cell": "012A78"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014278",
+   "bank": "82",
+   "off": "014278",
+   "len": 6,
+   "jp": "ＨＰ{str_9E14}／{str_9E28}{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 359,
+     "cell": "012A7A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01427E",
+   "bank": "82",
+   "off": "01427E",
+   "len": 8,
+   "jp": "協力{str_9E14}／{str_9E28}{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 360,
+     "cell": "012A7C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014286",
+   "bank": "82",
+   "off": "014286",
+   "len": 7,
+   "jp": "管轄：{str_9E14}{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 361,
+     "cell": "012A7E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01428D",
+   "bank": "82",
+   "off": "01428D",
+   "len": 17,
+   "jp": "攻撃力{str_9E14}  防御力{str_9E28}{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 362,
+     "cell": "012A80"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01429E",
+   "bank": "82",
+   "off": "01429E",
+   "len": 27,
+   "jp": "霊力値{nl}{str_9E14}{nl}ＬＶ－ＵＰ必要霊力値{nl}{str_9E28}{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 363,
+     "cell": "012A82"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0142B9",
+   "bank": "82",
+   "off": "0142B9",
+   "len": 11,
+   "jp": "  販売品目{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 364,
+     "cell": "012A84"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0142C4",
+   "bank": "82",
+   "off": "0142C4",
+   "len": 5,
+   "jp": "ごう雷{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 365,
+     "cell": "012A86"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0142C9",
+   "bank": "82",
+   "off": "0142C9",
+   "len": 6,
+   "jp": "しんきろう{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 366,
+     "cell": "012A88"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0142CF",
+   "bank": "82",
+   "off": "0142CF",
+   "len": 7,
+   "jp": "子牛鬼{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 367,
+     "cell": "012A8A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0142D6",
+   "bank": "82",
+   "off": "0142D6",
+   "len": 6,
+   "jp": "骨かなづち{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 368,
+     "cell": "012A8C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0142DC",
+   "bank": "82",
+   "off": "0142DC",
+   "len": 4,
+   "jp": "骨なげ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 369,
+     "cell": "012A8E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0142E0",
+   "bank": "82",
+   "off": "0142E0",
+   "len": 6,
+   "jp": "大あらし{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 370,
+     "cell": "012A90"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0142E6",
+   "bank": "82",
+   "off": "0142E6",
+   "len": 7,
+   "jp": "しばりつける{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 371,
+     "cell": "012A92"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0142ED",
+   "bank": "82",
+   "off": "0142ED",
+   "len": 6,
+   "jp": "おしつぶす{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 372,
+     "cell": "012A94"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0142F3",
+   "bank": "82",
+   "off": "0142F3",
+   "len": 8,
+   "jp": "天災せんこく{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 373,
+     "cell": "012A96"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0142FB",
+   "bank": "82",
+   "off": "0142FB",
+   "len": 8,
+   "jp": "炎のおたけび{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 374,
+     "cell": "012A98"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014303",
+   "bank": "82",
+   "off": "014303",
+   "len": 5,
+   "jp": "かみつく{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 375,
+     "cell": "012A9A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014308",
+   "bank": "82",
+   "off": "014308",
+   "len": 4,
+   "jp": "暴風{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 376,
+     "cell": "012A9C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01430C",
+   "bank": "82",
+   "off": "01430C",
+   "len": 3,
+   "jp": "吸血{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 377,
+     "cell": "012A9E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01430F",
+   "bank": "82",
+   "off": "01430F",
+   "len": 4,
+   "jp": "しっぽ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 378,
+     "cell": "012AA0"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014313",
+   "bank": "82",
+   "off": "014313",
+   "len": 6,
+   "jp": "こいの炎{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 379,
+     "cell": "012AA2"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014319",
+   "bank": "82",
+   "off": "014319",
+   "len": 7,
+   "jp": "森のいかり{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 380,
+     "cell": "012AA4"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014320",
+   "bank": "82",
+   "off": "014320",
+   "len": 6,
+   "jp": "カキつぶて{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 381,
+     "cell": "012AA6"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014326",
+   "bank": "82",
+   "off": "014326",
+   "len": 5,
+   "jp": "ふみつけ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 382,
+     "cell": "012AA8"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01432B",
+   "bank": "82",
+   "off": "01432B",
+   "len": 10,
+   "jp": "仲間にならんか{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 383,
+     "cell": "012AAA"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014335",
+   "bank": "82",
+   "off": "014335",
+   "len": 3,
+   "jp": "吸血{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 384,
+     "cell": "012AAC"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014338",
+   "bank": "82",
+   "off": "014338",
+   "len": 6,
+   "jp": "石になれ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 385,
+     "cell": "012AAE"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01433E",
+   "bank": "82",
+   "off": "01433E",
+   "len": 6,
+   "jp": "大ばさみ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 386,
+     "cell": "012AB0"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014344",
+   "bank": "82",
+   "off": "014344",
+   "len": 4,
+   "jp": "ほえる{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 387,
+     "cell": "012AB2"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014348",
+   "bank": "82",
+   "off": "014348",
+   "len": 8,
+   "jp": "まっ赤な泥{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 388,
+     "cell": "012AB4"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014350",
+   "bank": "82",
+   "off": "014350",
+   "len": 5,
+   "jp": "怪力{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 389,
+     "cell": "012AB6"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014355",
+   "bank": "82",
+   "off": "014355",
+   "len": 8,
+   "jp": "くさったにおい{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 390,
+     "cell": "012AB8"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01435D",
+   "bank": "82",
+   "off": "01435D",
+   "len": 8,
+   "jp": "百目とばし{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 391,
+     "cell": "012ABA"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014365",
+   "bank": "82",
+   "off": "014365",
+   "len": 5,
+   "jp": "かみつく{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 392,
+     "cell": "012ABC"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01436A",
+   "bank": "82",
+   "off": "01436A",
+   "len": 4,
+   "jp": "はさみ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 393,
+     "cell": "012ABE"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01436E",
+   "bank": "82",
+   "off": "01436E",
+   "len": 7,
+   "jp": "ゆめを食うぞ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 394,
+     "cell": "012AC0"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014375",
+   "bank": "82",
+   "off": "014375",
+   "len": 5,
+   "jp": "ひき逃げ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 395,
+     "cell": "012AC2"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01437A",
+   "bank": "82",
+   "off": "01437A",
+   "len": 7,
+   "jp": "フウコン鏡{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 396,
+     "cell": "012AC4"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014381",
+   "bank": "82",
+   "off": "014381",
+   "len": 5,
+   "jp": "ぬりこむ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 397,
+     "cell": "012AC6"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014386",
+   "bank": "82",
+   "off": "014386",
+   "len": 6,
+   "jp": "キュウセイ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 398,
+     "cell": "012AC8"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01438C",
+   "bank": "82",
+   "off": "01438C",
+   "len": 7,
+   "jp": "てっぽう水{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 399,
+     "cell": "012ACA"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014393",
+   "bank": "82",
+   "off": "014393",
+   "len": 5,
+   "jp": "まきつく{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 400,
+     "cell": "012ACC"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014398",
+   "bank": "82",
+   "off": "014398",
+   "len": 4,
+   "jp": "はさみ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 401,
+     "cell": "012ACE"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01439C",
+   "bank": "82",
+   "off": "01439C",
+   "len": 7,
+   "jp": "命をください{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 402,
+     "cell": "012AD0"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0143A3",
+   "bank": "82",
+   "off": "0143A3",
+   "len": 5,
+   "jp": "大鎌{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 403,
+     "cell": "012AD2"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0143A8",
+   "bank": "82",
+   "off": "0143A8",
+   "len": 6,
+   "jp": "かまいたち{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 404,
+     "cell": "012AD4"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0143AE",
+   "bank": "82",
+   "off": "0143AE",
+   "len": 9,
+   "jp": "こんなかおかい？{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 405,
+     "cell": "012AD6"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0143B7",
+   "bank": "82",
+   "off": "0143B7",
+   "len": 5,
+   "jp": "肉つぶて{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 406,
+     "cell": "012AD8"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0143BC",
+   "bank": "82",
+   "off": "0143BC",
+   "len": 5,
+   "jp": "火炎{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 407,
+     "cell": "012ADA"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0143C1",
+   "bank": "82",
+   "off": "0143C1",
+   "len": 5,
+   "jp": "火炎{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 408,
+     "cell": "012ADC"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0143C6",
+   "bank": "82",
+   "off": "0143C6",
+   "len": 7,
+   "jp": "バリバリ食う{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 409,
+     "cell": "012ADE"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0143CD",
+   "bank": "82",
+   "off": "0143CD",
+   "len": 5,
+   "jp": "くちばし{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 410,
+     "cell": "012AE0"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0143D2",
+   "bank": "82",
+   "off": "0143D2",
+   "len": 6,
+   "jp": "ねむり砂{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 411,
+     "cell": "012AE2"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0143D8",
+   "bank": "82",
+   "off": "0143D8",
+   "len": 8,
+   "jp": "あたまわるぞ！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 412,
+     "cell": "012AE4"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0143E0",
+   "bank": "82",
+   "off": "0143E0",
+   "len": 5,
+   "jp": "怪力{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 413,
+     "cell": "012AE6"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0143E5",
+   "bank": "82",
+   "off": "0143E5",
+   "len": 5,
+   "jp": "石なげ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 414,
+     "cell": "012AE8"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0143EA",
+   "bank": "82",
+   "off": "0143EA",
+   "len": 7,
+   "jp": "ひとりズモウ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 415,
+     "cell": "012AEA"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0143F1",
+   "bank": "82",
+   "off": "0143F1",
+   "len": 7,
+   "jp": "死へのさそい{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 416,
+     "cell": "012AEC"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0143F8",
+   "bank": "82",
+   "off": "0143F8",
+   "len": 5,
+   "jp": "むさぼる{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 417,
+     "cell": "012AEE"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0143FD",
+   "bank": "82",
+   "off": "0143FD",
+   "len": 6,
+   "jp": "かっぱらい{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 418,
+     "cell": "012AF0"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014403",
+   "bank": "82",
+   "off": "014403",
+   "len": 5,
+   "jp": "ゼニなげ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 419,
+     "cell": "012AF2"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014408",
+   "bank": "82",
+   "off": "014408",
+   "len": 8,
+   "jp": "手をいただく{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 420,
+     "cell": "012AF4"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014410",
+   "bank": "82",
+   "off": "014410",
+   "len": 5,
+   "jp": "砂かけ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 421,
+     "cell": "012AF6"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014415",
+   "bank": "82",
+   "off": "014415",
+   "len": 8,
+   "jp": "ツナミせんこく{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 422,
+     "cell": "012AF8"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01441D",
+   "bank": "82",
+   "off": "01441D",
+   "len": 5,
+   "jp": "だきつく{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 423,
+     "cell": "012AFA"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014422",
+   "bank": "82",
+   "off": "014422",
+   "len": 5,
+   "jp": "せっぽう{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 424,
+     "cell": "012AFC"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014427",
+   "bank": "82",
+   "off": "014427",
+   "len": 7,
+   "jp": "小豆なげ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 425,
+     "cell": "012AFE"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01442E",
+   "bank": "82",
+   "off": "01442E",
+   "len": 6,
+   "jp": "すべり油{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 426,
+     "cell": "012B00"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014434",
+   "bank": "82",
+   "off": "014434",
+   "len": 4,
+   "jp": "ごう雨{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 427,
+     "cell": "012B02"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014438",
+   "bank": "82",
+   "off": "014438",
+   "len": 8,
+   "jp": "あたしキレイ？{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 428,
+     "cell": "012B04"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014440",
+   "bank": "82",
+   "off": "014440",
+   "len": 6,
+   "jp": "ほうちょう{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 429,
+     "cell": "012B06"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014446",
+   "bank": "82",
+   "off": "014446",
+   "len": 7,
+   "jp": "オゴメわらい{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 430,
+     "cell": "012B08"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01444D",
+   "bank": "82",
+   "off": "01444D",
+   "len": 8,
+   "jp": "ゆかいなおどり{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 431,
+     "cell": "012B0A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014455",
+   "bank": "82",
+   "off": "014455",
+   "len": 9,
+   "jp": "あそんでくれよう{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 432,
+     "cell": "012B0C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01445E",
+   "bank": "82",
+   "off": "01445E",
+   "len": 7,
+   "jp": "石をなげる{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 433,
+     "cell": "012B0E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014465",
+   "bank": "82",
+   "off": "014465",
+   "len": 6,
+   "jp": "からみつく{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 434,
+     "cell": "012B10"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01446B",
+   "bank": "82",
+   "off": "01446B",
+   "len": 5,
+   "jp": "火炎{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 435,
+     "cell": "012B12"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014470",
+   "bank": "82",
+   "off": "014470",
+   "len": 5,
+   "jp": "ねんえき{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 436,
+     "cell": "012B14"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014475",
+   "bank": "82",
+   "off": "014475",
+   "len": 11,
+   "jp": "ドラムが３こにふえる{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 437,
+     "cell": "012B16"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014480",
+   "bank": "82",
+   "off": "014480",
+   "len": 11,
+   "jp": "ドラムが４こにふえる{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 438,
+     "cell": "012B18"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01448B",
+   "bank": "82",
+   "off": "01448B",
+   "len": 11,
+   "jp": "ドラムが５こにふえる{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 439,
+     "cell": "012B1A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014496",
+   "bank": "82",
+   "off": "014496",
+   "len": 18,
+   "jp": "ドラムのすうじが{nl}さいだい５になる{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 440,
+     "cell": "012B1C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0144A8",
+   "bank": "82",
+   "off": "0144A8",
+   "len": 18,
+   "jp": "ドラムのすうじが{nl}さいだい６になる{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 441,
+     "cell": "012B1E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0144BA",
+   "bank": "82",
+   "off": "0144BA",
+   "len": 18,
+   "jp": "ドラムのすうじが{nl}さいだい７になる{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 442,
+     "cell": "012B20"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0144CC",
+   "bank": "82",
+   "off": "0144CC",
+   "len": 17,
+   "jp": "日本のどこかへワープするぞ！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 443,
+     "cell": "012B22"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0144DD",
+   "bank": "82",
+   "off": "0144DD",
+   "len": 21,
+   "jp": "だれかのスロットを{nl}１こにしてしまうぞ！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 444,
+     "cell": "012B24"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0144F2",
+   "bank": "82",
+   "off": "0144F2",
+   "len": 21,
+   "jp": "ほかのライバルと{nl}いちをこうかんするぞ！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 445,
+     "cell": "012B26"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014507",
+   "bank": "82",
+   "off": "014507",
+   "len": 24,
+   "jp": "ほかのライバルを{nl}じぶんのところにあつめるぞ！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 446,
+     "cell": "012B28"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01451F",
+   "bank": "82",
+   "off": "01451F",
+   "len": 18,
+   "jp": "ライバルを地獄おくりにするぞ！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 447,
+     "cell": "012B2A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014531",
+   "bank": "82",
+   "off": "014531",
+   "len": 14,
+   "jp": "体力がかいふくするぞ！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 448,
+     "cell": "012B2C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01453F",
+   "bank": "82",
+   "off": "01453F",
+   "len": 17,
+   "jp": "体力がすごくかいふくするぞ！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 449,
+     "cell": "012B2E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014550",
+   "bank": "82",
+   "off": "014550",
+   "len": 23,
+   "jp": "これがあれば{nl}オーバーロードしなくてすむぞ！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 450,
+     "cell": "012B30"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014567",
+   "bank": "82",
+   "off": "014567",
+   "len": 22,
+   "jp": "眠ってしまっても{nl}すぐに目がさめるぞ！！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 451,
+     "cell": "012B32"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01457D",
+   "bank": "82",
+   "off": "01457D",
+   "len": 12,
+   "jp": "毒をなおしてくれるぞ！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 452,
+     "cell": "012B34"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014589",
+   "bank": "82",
+   "off": "014589",
+   "len": 22,
+   "jp": "ステータスを{nl}ぜんぶかいふくしてくれるぞ！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 453,
+     "cell": "012B36"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01459F",
+   "bank": "82",
+   "off": "01459F",
+   "len": 21,
+   "jp": "じぶんの{nl}仲間をレベルアップするぞ！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 454,
+     "cell": "012B38"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0145B4",
+   "bank": "82",
+   "off": "0145B4",
+   "len": 28,
+   "jp": "ライバルの仲間妖怪の{nl}レベルをさげてしまうぞ！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 455,
+     "cell": "012B3A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0145D0",
+   "bank": "82",
+   "off": "0145D0",
+   "len": 36,
+   "jp": "だれかの仲間妖怪をけす。{nl}でも、いまはこのアイテムはないんだ。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 456,
+     "cell": "012B3C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0145F4",
+   "bank": "82",
+   "off": "0145F4",
+   "len": 39,
+   "jp": "だれかの仲間妖怪をうらぎらせる{nl}でも、いまはこのアイテムはないんだ。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 457,
+     "cell": "012B3E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01461B",
+   "bank": "82",
+   "off": "01461B",
+   "len": 18,
+   "jp": "ライバルの攻撃をじゃまするぞ！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 458,
+     "cell": "012B40"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01462D",
+   "bank": "82",
+   "off": "01462D",
+   "len": 40,
+   "jp": "だれかの仲間妖怪の力をつかえる{nl}でも、いまはこのアイテムはないんだ。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 459,
+     "cell": "012B42"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014655",
+   "bank": "82",
+   "off": "014655",
+   "len": 14,
+   "jp": "ライバルに毒の攻撃だ！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 460,
+     "cell": "012B44"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014663",
+   "bank": "82",
+   "off": "014663",
+   "len": 16,
+   "jp": "ライバルにねむりのダメージだ！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 461,
+     "cell": "012B46"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014673",
+   "bank": "82",
+   "off": "014673",
+   "len": 27,
+   "jp": "しばらくの間{nl}エンカウント妖怪をでなくするぞ！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 462,
+     "cell": "012B48"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01468E",
+   "bank": "82",
+   "off": "01468E",
+   "len": 24,
+   "jp": "霊力がふえるぞ！！{nl}ぜんぶそろうと・・・。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 463,
+     "cell": "012B4A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0146A6",
+   "bank": "82",
+   "off": "0146A6",
+   "len": 15,
+   "jp": "いまつかうことはできません。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 464,
+     "cell": "012B4C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0146B5",
+   "bank": "82",
+   "off": "0146B5",
+   "len": 46,
+   "jp": "おまかせをやめるとき{wait}じゅんばんがはじまるときに{nl}ＡＢいがいのボタンを{nl}おしてつづけてね。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 465,
+     "cell": "012B4E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0146E3",
+   "bank": "82",
+   "off": "0146E3",
+   "len": 29,
+   "jp": "しんぴのふだの{nl}こうかがおわった！！{nl}さぁ！はんげきだ！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 466,
+     "cell": "012B50"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014700",
+   "bank": "82",
+   "off": "014700",
+   "len": 23,
+   "jp": "ありゃ。こんかいは、{nl}こうかがなかったようだ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 467,
+     "cell": "012B52"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014717",
+   "bank": "82",
+   "off": "014717",
+   "len": 6,
+   "jp": "？？？？？{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 468,
+     "cell": "012B54"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01471D",
+   "bank": "82",
+   "off": "01471D",
+   "len": 8,
+   "jp": "たかく売れる{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 469,
+     "cell": "012B56"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014725",
+   "bank": "82",
+   "off": "014725",
+   "len": 8,
+   "jp": "たかく売れる{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 470,
+     "cell": "012B58"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01472D",
+   "bank": "82",
+   "off": "01472D",
+   "len": 8,
+   "jp": "たかく売れる{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 471,
+     "cell": "012B5A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014735",
+   "bank": "82",
+   "off": "014735",
+   "len": 8,
+   "jp": "たかく売れる{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 472,
+     "cell": "012B5C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01473D",
+   "bank": "82",
+   "off": "01473D",
+   "len": 8,
+   "jp": "たかく売れる{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 473,
+     "cell": "012B5E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014745",
+   "bank": "82",
+   "off": "014745",
+   "len": 1,
+   "jp": "{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 474,
+     "cell": "012B60"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014746",
+   "bank": "82",
+   "off": "014746",
+   "len": 1,
+   "jp": "{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 475,
+     "cell": "012B62"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014747",
+   "bank": "82",
+   "off": "014747",
+   "len": 18,
+   "jp": "仲間妖怪の体力かいふく{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 476,
+     "cell": "012B64"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014759",
+   "bank": "82",
+   "off": "014759",
+   "len": 9,
+   "jp": "だれかを攻撃{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 477,
+     "cell": "012B66"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014762",
+   "bank": "82",
+   "off": "014762",
+   "len": 11,
+   "jp": "だれかに大ダメージ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 478,
+     "cell": "012B68"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01476D",
+   "bank": "82",
+   "off": "01476D",
+   "len": 14,
+   "jp": "みんなの体力が１になる{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 479,
+     "cell": "012B6A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01477B",
+   "bank": "82",
+   "off": "01477B",
+   "len": 16,
+   "jp": "だれかの戦闘力をげきげん{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 480,
+     "cell": "012B6C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01478B",
+   "bank": "82",
+   "off": "01478B",
+   "len": 18,
+   "jp": "とおくにいるものどうしを戦わせる{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 481,
+     "cell": "012B6E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01479D",
+   "bank": "82",
+   "off": "01479D",
+   "len": 16,
+   "jp": "{str_7028}は{nl}毒のワナにはまった！！！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 482,
+     "cell": "012B70"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0147AD",
+   "bank": "82",
+   "off": "0147AD",
+   "len": 18,
+   "jp": "{str_7028}は{nl}ねむりのわなにはまった！！！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 483,
+     "cell": "012B72"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0147BF",
+   "bank": "82",
+   "off": "0147BF",
+   "len": 12,
+   "jp": "{str_7028}は気ぜつしている。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 484,
+     "cell": "012B74"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0147CB",
+   "bank": "82",
+   "off": "0147CB",
+   "len": 10,
+   "jp": "{str_7028}はねむっている。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 485,
+     "cell": "012B76"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0147D5",
+   "bank": "82",
+   "off": "0147D5",
+   "len": 23,
+   "jp": "{str_7028}は毒の効果で{nl}はんぶんしかあるけない。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 486,
+     "cell": "012B78"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0147EC",
+   "bank": "82",
+   "off": "0147EC",
+   "len": 16,
+   "jp": "ラッキー！！{wait}{str_7028}はめがさめた。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 487,
+     "cell": "012B7A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0147FC",
+   "bank": "82",
+   "off": "0147FC",
+   "len": 17,
+   "jp": "ラッキー！！{wait}{str_7028}は気がついた。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 488,
+     "cell": "012B7C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01480D",
+   "bank": "82",
+   "off": "01480D",
+   "len": 25,
+   "jp": "ラッキー！！{wait}{str_7028}は{nl}体の毒がちゅうわされた！！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 489,
+     "cell": "012B7E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014826",
+   "bank": "82",
+   "off": "014826",
+   "len": 4,
+   "jp": "ＢＧＭ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 490,
+     "cell": "012B80"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01482A",
+   "bank": "82",
+   "off": "01482A",
+   "len": 3,
+   "jp": "ＳＥ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 491,
+     "cell": "012B82"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01482D",
+   "bank": "82",
+   "off": "01482D",
+   "len": 28,
+   "jp": "{str_9DEC}、{str_9E14}ポイント{nl}{str_9E00}、{str_9E28}ポイント{wait}この力くらべひきわけ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 492,
+     "cell": "012B84"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014849",
+   "bank": "82",
+   "off": "014849",
+   "len": 17,
+   "jp": "お守り{nl}「{str_9E14}」を{nl}てにいれた！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 493,
+     "cell": "012B86"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01485A",
+   "bank": "82",
+   "off": "01485A",
+   "len": 30,
+   "jp": "ＨＰ  {str_9E28}→{str_9DEC}{nl}攻撃力 {str_9E14}→{str_A36A}{nl}防御力 {str_9E00}→{str_7028}{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 494,
+     "cell": "012B88"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014886",
+   "bank": "82",
+   "off": "014886",
+   "len": 13,
+   "jp": "かえる{nl}かえない{nl}ちがい{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 495,
+     "cell": "012B8A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014893",
+   "bank": "82",
+   "off": "014893",
+   "len": 14,
+   "jp": "「{str_9DEC}」は{nl}{str_A36A}で{nl}ひきとるよ{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 496,
+     "cell": "012B8C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0148A1",
+   "bank": "82",
+   "off": "0148A1",
+   "len": 54,
+   "jp": "ＨＰ  {str_9E28}→{str_9DEC}{nl}攻撃力 {str_9E14}→{str_A36A}{nl}防御力 {str_9E00}→{str_7028}{wait}お守りを買うかい？{nl}  かう{nl}  かわない{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 497,
+     "cell": "012B8E"
+    }
+   ],
+   "status": "extracted",
+   "notes": "overlaps 82:0148BF"
+  },
+  {
+   "id": "82:0148BF",
+   "bank": "82",
+   "off": "0148BF",
+   "len": 24,
+   "jp": "お守りを買うかい？{nl}  かう{nl}  かわない{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 498,
+     "cell": "012B90"
+    }
+   ],
+   "status": "extracted",
+   "notes": "overlaps 82:0148A1"
+  },
+  {
+   "id": "82:0148DB",
+   "bank": "82",
+   "off": "0148DB",
+   "len": 6,
+   "jp": "ゴール {str_9DEC}{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 499,
+     "cell": "012B92"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0148E1",
+   "bank": "82",
+   "off": "0148E1",
+   "len": 60,
+   "jp": "妖怪「{str_9E28}」を{nl}仲間にしました！{wait}ごほうびに{nl}{str_9E00}の{nl}霊力を閻魔さまがくれました。{wait}霊力のごうけい{nl}{str_9E14}{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 500,
+     "cell": "012B94"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01491D",
+   "bank": "82",
+   "off": "01491D",
+   "len": 46,
+   "jp": "やってきた妖怪は、{nl}「{str_9DEC}」でした。{wait}「{str_9DEC}」は{nl}{str_7028}の{nl}霊力をもらってかえっていった。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 501,
+     "cell": "012B96"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:01494B",
+   "bank": "82",
+   "off": "01494B",
+   "len": 6,
+   "jp": "ライバルの{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 502,
+     "cell": "012B98"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014954",
+   "bank": "82",
+   "off": "014954",
+   "len": 19,
+   "jp": "{str_9DEC}のばんです。{nl}{str_A36A}にむかって さい！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 503,
+     "cell": "012B9A"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014967",
+   "bank": "82",
+   "off": "014967",
+   "len": 18,
+   "jp": "「{str_A36A}」は{nl}{str_9DEC}のダメージをうけた！！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 504,
+     "cell": "012B9C"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014979",
+   "bank": "82",
+   "off": "014979",
+   "len": 32,
+   "jp": "しかし、{str_9DEC}は{nl}ハイパーじょうたいなので{nl}毒ガスをふきとばした！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 505,
+     "cell": "012B9E"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014999",
+   "bank": "82",
+   "off": "014999",
+   "len": 34,
+   "jp": "しかし、{str_9DEC}は{nl}ハイパーじょうたいなので{nl}ねむりガスをふきとばした！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 506,
+     "cell": "012BA0"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0149BB",
+   "bank": "82",
+   "off": "0149BB",
+   "len": 21,
+   "jp": "{str_9E14}は、{str_9E00}から{nl}{str_9DEC}の霊力を{nl}うばった！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 507,
+     "cell": "012BA2"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0149D0",
+   "bank": "82",
+   "off": "0149D0",
+   "len": 24,
+   "jp": "地妖怪は{nl}だれも仲間にしていません！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 508,
+     "cell": "012BA4"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:0149E8",
+   "bank": "82",
+   "off": "0149E8",
+   "len": 24,
+   "jp": "水妖怪は{nl}だれも仲間にしていません！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 509,
+     "cell": "012BA6"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014A00",
+   "bank": "82",
+   "off": "014A00",
+   "len": 24,
+   "jp": "風妖怪は{nl}だれも仲間にしていません！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 510,
+     "cell": "012BA8"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014A18",
+   "bank": "82",
+   "off": "014A18",
+   "len": 24,
+   "jp": "火妖怪は{nl}だれも仲間にしていません！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 511,
+     "cell": "012BAA"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014A30",
+   "bank": "82",
+   "off": "014A30",
+   "len": 18,
+   "jp": "{str_9E28}の霊力{nl}{str_9E14}{wait}{str_9E00}の霊力{nl}{str_9DEC}{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 512,
+     "cell": "012BAC"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014A42",
+   "bank": "82",
+   "off": "014A42",
+   "len": 127,
+   "jp": "いじょうです。{wait}閻魔：うむ。{wait}閻魔：そのつらがまえ。{nl}   よのそうぞういじょうに、{nl}   多くをまなんだようじゃ。{wait}閻魔：みなのがんばり{nl}   ほめてつかわすぞ。{wait}閻魔：しかし、{nl}   覇者となるのは{nl}   つねに１人なのだ！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 513,
+     "cell": "012BAE"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014AC1",
+   "bank": "82",
+   "off": "014AC1",
+   "len": 59,
+   "jp": "閻魔：おぉ、もどったな。{nl}   それではほうこくを{nl}   してくれ。{wait}はい。{nl}それでは結果発表です！！！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 514,
+     "cell": "012BB0"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014AFC",
+   "bank": "82",
+   "off": "014AFC",
+   "len": 24,
+   "jp": "妖怪「{str_9DEC}」は{nl}レベル{str_A36A}にレベルアップした！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 515,
+     "cell": "012BB2"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014B14",
+   "bank": "82",
+   "off": "014B14",
+   "len": 60,
+   "jp": "{str_9DEC}、{nl}{str_9E14}ポイントのダメージ{wait}{str_9E00}、{nl}{str_9E28}ポイントのダメージ・・・{wait}・・・ですが{nl}{str_A36A}はＨＰが０のため{nl}{str_7028}の勝ちになります。{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 516,
+     "cell": "012BB4"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014B50",
+   "bank": "82",
+   "off": "014B50",
+   "len": 19,
+   "jp": "一つ目石のこうかがなくなった！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 517,
+     "cell": "012BB6"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014B63",
+   "bank": "82",
+   "off": "014B63",
+   "len": 18,
+   "jp": "かくれみのの{nl}こうかがなくなった！{end}",
+   "en": "",
+   "slots": [
+    {
+     "table": "82:A7AC",
+     "index": 518,
+     "cell": "012BB8"
+    }
+   ],
+   "status": "extracted",
+   "notes": ""
+  },
+  {
+   "id": "82:014878",
+   "bank": "82",
+   "off": "014878",
+   "len": 14,
+   "jp": "お守りをとりかえますか？{end}",
+   "en": "",
+   "slots": [],
+   "status": "unreferenced",
+   "notes": "prompt お守りをとりかえますか？; no pointer slot in the ROM (sits between messages 1EE and 1EF)"
+  },
+  {
+   "id": "82:0148D7",
+   "bank": "82",
+   "off": "0148D7",
+   "len": 4,
+   "jp": "ちがい{end}",
+   "en": "",
+   "slots": [],
+   "status": "unreferenced",
+   "notes": "menu option ちがい; no pointer slot in the ROM (sits between messages 1F2 and 1F3)"
+  },
+  {
+   "id": "82:014951",
+   "bank": "82",
+   "off": "014951",
+   "len": 3,
+   "jp": "です。",
+   "en": "",
+   "slots": [],
+   "status": "fragment",
+   "notes": "3-byte text fragment です。 with no terminator and no pointer slot (sits between messages 1F6 and 1F7)"
+  }
+ ]
+}
