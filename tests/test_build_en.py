@@ -429,3 +429,43 @@ def test_gfx_rectcover_bounds():
 
 def test_nameplates_in_sync():
     assert nameplates.main(["--check"]) == 0
+
+
+def test_kss_ops_fit_vram_staging_buffer(built):
+    """Every KSS op in every built asset must write <= 0x800 words (4096 bytes) so the streaming VRAM
+    decompressor ($80:DA98, $7F:4224 staging buffer) never overflows into $7F:5E34/$7F:5E36."""
+    _, blocks = romimg.unpack(built["image"])
+    for addr, blk in blocks.items():
+        s = blk.stream
+        if not s:
+            continue
+        p = 0
+        while p < len(s):
+            b0 = s[p]
+            if b0 & 0x80:
+                t = (b0 >> 4) & 7
+                n = ((b0 & 0x0F) << 8) | s[p + 1]
+                p += 2
+            else:
+                t = b0 >> 4
+                n = b0 & 0x0F
+                p += 1
+                if n == 0:
+                    break
+            assert n <= 0x800, f"asset {addr:06X}: op T={t} writes {n} words (>0x800 VRAM staging cap)"
+            if t == 0:
+                p += 2 * n
+            elif t in (1, 3):
+                p += 1 + n
+            elif t == 2:
+                p += 2
+            elif t == 4:
+                p += 1
+
+
+def test_dash_glyph_0xbd_and_win0b_shift(built):
+    assert 0xBD in latin.BITMAP and latin.BITMAP[0xBD] == latin.BITMAP[latin.CODES["-"]]
+    assert latin.WIDTH[0xBD] == latin.WIDTH[latin.CODES["-"]]
+    img = built["image"]
+    assert struct.unpack_from("<H", img, 0x11760)[0] == 17  # win 0B shifted x=16->17
+    assert img[0x009B22:0x009B30:2] == bytes([138] * 7)     # menu 05 cursor x=130->138

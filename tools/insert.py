@@ -213,7 +213,7 @@ def assemble_vwf(rom, orig, wlog):
     assert bytes(rom) == after, "Unlogged byte change from Asar"
 
 
-def insert(image, export_path=None, slots_path=None, writes_path=None):
+def insert(image, export_path=None, slots_path=None, writes_path=None, strings_path=None):
     """Build the full English ROM bytes from a clean base ROM image."""
     orig = bytes(image)
     rom = bytearray(orig)
@@ -243,6 +243,7 @@ def insert(image, export_path=None, slots_path=None, writes_path=None):
     cursor = [0x180000, 0x189000]
     report = ["#id\tgroup\tjp\ten"]
     slot_rows = ["#table\tindex\tcell\tbank\tptr\toff\tlen\tid\tgroup"]
+    string_rows = []
     expected_tables = independent_table_counts()
     written_tables = {}
     written_cells = set()
@@ -255,6 +256,7 @@ def insert(image, export_path=None, slots_path=None, writes_path=None):
             assert len(raw) == 4, f"{entry['id']} fixed name > 4 bytes: {entry['en']!r}"
             wlog.put(rom, off, raw, f"text:fixed:{entry['id']}")
             report.append(f"{entry['id']}\tscores\t{entry['jp']}\t{entry['en']}")
+            string_rows.append(f"{entry['id']}\t{0x800000 | 0x8000 | (off & 0x7FFF):06X}")
             fixed_written += 1
 
         for slot in entry["slots"]:
@@ -320,6 +322,8 @@ def insert(image, export_path=None, slots_path=None, writes_path=None):
             slot_rows.append(
                 f"{table}\t{i:03X}\t{cell:06X}\t{0xB0 + bank:02X}\t{new_ptr:04X}\t{pos:06X}\t{len(data)}\t{entry['id']}\t{group}"
             )
+            if not ((not bank and i in marker.BUFFER) or entry["jp"] == "{end}"):
+                string_rows.append(f"{entry['id']}#{i:03X}\t{0xB0 + bank:02X}{new_ptr:04X}")
 
     assert written_tables == expected_tables, f"table count mismatch: {written_tables} != {expected_tables}"
     assert fixed_written == 5, f"expected 5 fixed high-score names, wrote {fixed_written}"
@@ -340,6 +344,10 @@ def insert(image, export_path=None, slots_path=None, writes_path=None):
         slots_path = Path(slots_path)
         slots_path.parent.mkdir(parents=True, exist_ok=True)
         slots_path.write_text("\n".join(slot_rows) + "\n", encoding="utf8", newline="\n")
+    if strings_path:
+        strings_path = Path(strings_path)
+        strings_path.parent.mkdir(parents=True, exist_ok=True)
+        strings_path.write_text("\n".join(string_rows) + "\n", encoding="utf8", newline="\n")
     if writes_path:
         wlog.save(writes_path)
 

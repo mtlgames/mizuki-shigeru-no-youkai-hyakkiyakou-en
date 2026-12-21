@@ -12,8 +12,13 @@
 ## Compression (verified: `tools/kss.py dump 88000` equals the WRAM dump of `$7E:8000-$FFFF` byte for byte;
 `tools/kss.py scan` decompresses all 619 compressed assets and re-compresses each to a stream that decodes back
 to the same bytes)
-- Decoders: `$80:D359` (to VRAM through a WRAM buffer `$7F:4224`, flushed by DMA when full) and `$80:D538` (to WRAM,
-  font path, store at `$80:D6DC`). Same stream format.
+- Decoders: `$80:D359` (to VRAM through a WRAM staging buffer `$7F:4224`, flushed by DMA when full) and `$80:D538`
+  (to WRAM, font path, store at `$80:D6DC`). Same stream format.
+  - **VRAM staging buffer limit (found in phase 8, 2026-12-21):** `$80:DA98` flushes `$7F:4224` before an op when
+    `buffered_bytes + op_bytes >= 0x1001` (`0x1000` bytes = `0x800` words). Any single op larger than `0x800` words
+    (such as a `0xFFF`-word T=6 zero-run) overflows past `$7F:4224 + $1000` and clobbers WRAM state (`$7F:5E34`/`$5E36`,
+    BG3 text tile number+priority and VRAM base), blanking BG3 text on `ending_results` after staff asset `0x213`.
+    `tools/kss.py` caps `MAX_OP = 0x800` words (`tests/test_build_en.py::test_kss_ops_fit_vram_staging_buffer`).
 - A compressed block's first byte is also read as a "compressed" flag (`$0606`, must be nonzero) and the next word
   into `$0602`; then decoding restarts from the first byte.
 - Stream of ops, word oriented. Header `0TTTCCCC` (1 byte) or `1TTTCCCC CCCCCCCC` (2 bytes, 12-bit count). n = count:

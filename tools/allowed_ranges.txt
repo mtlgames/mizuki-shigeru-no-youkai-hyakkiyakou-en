@@ -65,8 +65,10 @@
 # Play-days scratch window 27 initial msg ($82:95A6 -> FFFF)
 0115A6-0115A7
 
-# Widened window descriptors ($82:9704: win 01, win 42, win 7B)
+# Widened/shifted window descriptors ($82:9704: win 01, win 0B, win 42, win 7B) and menu 05 cursor ($81:9B22)
+009B22-009B2F
 01170C-01170D
+011760-011761
 011914-011919
 011ADC-011ADD
 

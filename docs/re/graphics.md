@@ -44,8 +44,9 @@ including any game-over variant, in the final graphics tour.
 - G11: the label rows (decompressed $4000-$4FFF) are identical in 0xED/0xEF and 0xEE; the rest differs. No blank
   unreferenced tile exists in the sheet. Price and Spirit Power plates live in the shop map `$82:CCAD` (copy at
   file 0x5D5E1), Wares/Items are stamped from `$81:DBDB`. Element cells: table `$81:87D0` (2x2 words each), read by
-  four panel handlers at `$81:84FD/85C1/8681/8741` (object type 0x15, entry `$81:81E3`: four random yokai with lock
-  flags `$70A0`, panels 6x8 tiles); the screen was not reached by any warp (ev_yokai, ev_yokai_choice,
-  ev_ofuda_slot, slot, ev_battle_end, ending_yokai, opening, day_report watched). Find it in phase 8.
+  four panel handlers at `$81:84FD/85C1/8681/8741` (object type 0x15, entry `$81:81E3`: battle ally-assist chooser,
+  spawned at `$80:95AF/$95EC` when a player with >=1 ally enters a showdown, message `0x0ED`). Verified in phase 8
+  cold boots: `ev_battle_elements` (all 4 element pictograms: mountain/drop/gusts/flame) and `ev_shop_sell`
+  (Items plate with stocked inventory).
 - G13: map `$84:9BCD` is 32x28 raw words; the sign tiles are used once each. The same backdrop serves the
   mid-game report (day_report state) and the ending results.

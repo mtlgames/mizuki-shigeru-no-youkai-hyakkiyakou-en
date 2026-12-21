@@ -19,7 +19,7 @@ so an absolute `$7006` in a listing is `$7F:7006`, while direct-page `$48` is `$
 | Address | Meaning | Proof |
 |---|---|---|
 | `$7F:70F4` | hour of the day, 0-11 (12 rounds of all players a day) | ramsearch over a CPU game (0,0,1,2,3 at rounds 1-4); poking 11 at turn 1 ends the game into the ending (`ending` scene) |
-| `$7F:70F0` | days chosen (1) | guess: equals the play-days entry |
+| `$7F:70F0` | text display speed (0 Fast, 1 Normal, 2 Slow) | code `$82:A73A` indexes `$82:A764,x` frames/char (corrected in phase 8; `$7F:70F6` is total play days, `$7F:70F2` is current day) |
 | `$7F:8C80,x` | player x/2 is CPU (nonzero) | code: every input wait checks it; clearing it on a CPU turn makes the screen wait for a button (`ev_*` scenes) |
 | `$7F:7BBA` | text page auto-advance: 0 waits for a button, n waits n frames | code: `{wait}` handler `$82:A3A5`; FAST=1 / viewer |
 | `$7F:7B8A` | preset menu choice for CPU menus (menu `$84:D9C6` walks the cursor to it) | code |

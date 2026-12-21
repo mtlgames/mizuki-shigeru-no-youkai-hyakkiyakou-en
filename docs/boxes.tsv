@@ -15,7 +15,7 @@ player	px	48	work/qa/marker/confirm/final.png	2 lines. 28-39.
 scores	px	24	work/qa/marker/highscore/final.png	1 line. Four single-byte glyphs per record.
 board	px	48	work/qa/marker/board_menu/final.png	5 lines. 07 x24.
 party	px	40	work/qa/marker/party_effect/final.png	3 lines. 08 x96, count frame at x136.
-ofuda	px	40	work/qa/marker/ofuda_use/final.png	2 lines. 09 x96, list overlaps at x136.
+ofuda	px	40	work/qa/marker/ofuda_use/final.png	2 lines. 09 x96, win 0B shifted right to x136 so Discard clears the border.
 options	px	48	work/qa/marker/settings/final.png	4 lines. 0C x96.
 speed	px	48	work/qa/marker/settings_move/final.png	3 lines. 3F x168.
 move	px	56	work/qa/marker/move_menu/final.png	2 lines. 59 x96.

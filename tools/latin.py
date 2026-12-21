@@ -119,6 +119,9 @@ for row in GLYPHS.strip().splitlines():
 BITMAP[0xBE] = bytes.fromhex("3c7e425a6642665a427e3c")
 BITMAP[0xBF] = bytes.fromhex("183c24427e5a7e667e423c")
 WIDTH[0xBE:0xC0] = b"\x08\x08"
+# Engine writes raw 0xBD ('－') directly to WRAM for empty save slots ("---- --") and max-level dashes ("-----").
+BITMAP[0xBD] = BITMAP[CODES["-"]]
+WIDTH[0xBD] = WIDTH[CODES["-"]]
 for n in range(1, 17):
     WIDTH[0x7F+n] = n  # exact bearing for cursor grids and numeric columns
 

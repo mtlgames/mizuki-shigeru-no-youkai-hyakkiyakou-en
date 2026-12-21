@@ -7,8 +7,8 @@ G5	kept	-	title logo stays Japanese: D5 (no official English logo)
 G6	redrawn	title	plate widened to 8 sprites via the sprite list at 0x10682; asset 0x23A relocated (pool); title warp checked
 G7	script	-	marker/phase 5: Latin keys and Select hint in the name-entry grid
 G8	script	-	one-cell kanji icons are replaced by words in the translated script
-G9	redrawn	staff	asset 0x213 rebuilt from blank + ten maps in place (D1 order, D2 Hepburn); ending_staff cold boot page 1 checked, pages 2-10 previewed (gfx/out/G9_*.png)
-G10	redrawn	hours	whole 16x4-tile banner per hour asset at $7E:8000 (operand $82:905E), 0x220 one skip; turn_start cold boot f2400 (Hour of the Rat) checked, text box after it unchanged; other hours previewed
-G11	redrawn	shop	plates: Wares/Price/Items 6 tiles, Spirit Power 10 tiles (shared caps, shop map + copy); ev_shop_buy cold boot checked. Items (sell with inventory) and the element pictograms ($81:87D0 cells, screen not reached yet) are phase-8 watch items
+G9	redrawn	staff	asset 0x213 rebuilt from blank + ten maps in place (D1 order, D2 Hepburn); all 10 pages verified in cold boot (gfx_staff) and inkbox.py
+G10	redrawn	hours	whole 16x4-tile banner per hour asset at $7E:8000 (operand $82:905E), 0x220 one skip; all 12 hour banners verified in cold boots (gfx_hour_00..11) and inkbox.py, text box after banner unchanged
+G11	redrawn	shop	plates: Wares/Price/Items 6 tiles, Spirit Power 10 tiles (shared caps, shop map + copy); ev_shop_buy, ev_shop_sell (Items plate with inventory), and ev_battle_elements (all 4 element pictograms, $81:81E3 / msg 0x0ED) verified in cold boots
 G12	script	-	battle and results text comes from the script and player names
 G13	redrawn	signs	ALLIES and SPIRIT|POWER stacked capitals on the 0x24B signs; ending_results cold boot (fading in) checked

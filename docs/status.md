@@ -2,12 +2,47 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator — not started. Phase 7 passed 2026-12-21 (and phase-7 review fixes verified
-  2026-12-21; check `python -X utf8 tools/phase7_check.py`: builds `build/hyakkiyakou_en.sfc` SHA-1
-  `3bebecf4a1a99bd276de8eab4654c73b8e8e1da3`, `batches.py lint`, `nameplates.py --check`, shared
-  `tools/check_boxes.py` against `docs/boxes.tsv`, `tools/gfx.py check` rectcover bounds, `tools/jp_scan.py`
-  independent reader audit + 2-column `jp_left.py` scan + exact reached-string check, `tools/romdiff.py` both
-  `--writes build/writes.txt` and `tools/allowed_ranges.txt`, `pytest -q tests`, and `emu.py --smoke`).
+- **Phase:** 9. Release — not started. Phase 8 passed 2026-12-21 (check `python -X utf8 tools/phase8_check.py`,
+  `build/hyakkiyakou_en.sfc` SHA-1 `181e0e47d9c1048afca4fd20681db9da07f543ef`):
+  - Full English QA tour (`tools/tour.py --jobs 4`, 113/113 cold-boot jobs: 80 scenes, all 10 G9 staff pages via
+    `tools/debug/staff_capture.lua`, all 12 G10 hour banners via `tools/debug/hour_capture.lua`, 3 stress saves
+    via `tools/debug/stress_tour.lua`, 10 `view_*` main-table blocks, 7 `tbl_*` non-main table viewers via
+    `tools/debug/table_viewer.lua`) paired against the JP reference tour (`work/qa/tour_jp`, 93/93 jobs).
+  - Visual QA gate (`vqa.py codex --passes 2` against `docs/visual-qa-brief.md` + `glossary.md`):
+    `169/169 sheets ok, 0 without a current verdict, 0 not ok, 0 changed since init, 0 stale`; `qa_gate.py scope`
+    lists 0 scenes to re-tour.
+  - Runtime text coverage (`textcover.py work/qa/cover build/strings.tsv --mask 0x7FFFFF`): `951/951 strings
+    shown, 0 waived, 0 failing`.
+  - Centring gate (`tools/inkbox_check.py`): `28/28 passed` within 0-1 px (G2, G3, G4, G6, G9 p01-10, G10 h00-11,
+    G11 buy/sell Wares/Items/Price/Spirit Power plates).
+  - Stress saves (`tools/make_stress_saves.py` -> `stress_widest.srm`, `stress_min.srm`, `stress_full.srm`):
+    checksums valid (`save.py check`), all 3 pass cold-boot Continue (`scene_states.py --sav-cases`), and all
+    menu + zoomed crop sheets passed 2-pass codex visual QA.
+  - Freeze & OCR backstops: `freeze.py` passed `15/15` interactive EN savestates; `ocr_jp.py` found 0 leftover
+    Japanese across all 113 final frames (only kept D5 title logo + 1-char cursor icon false positive).
+  - Phase-8 watch items resolved & bugs fixed (with regression tests in `tests/test_build_en.py`, plus re-verified
+    `phase6_check.py`, `phase7_check.py`, and `marker_check.py` SHA-1 `db5b7b8ed665456db81d754ebd47c974b74b3643`):
+    1. `ending_results` blank player names/scores: KSS VRAM streaming decompressor (`$80:DA98`) flushes `$7F:4224`
+       at `>= 0x1001` bytes, so a `0xFFF`-word zero-run in staff asset `0x213` overflowed into `$7F:5E34`/`$5E36`.
+       Capped `MAX_OP = 0x800` in `tools/kss.py` (`docs/re/compression.md`, `test_kss_ops_fit_vram_staging_buffer`).
+    2. `continue_empty` missing `---- --`: engine writes raw `0xBD` (`－`) for empty slots and max-level `-----`.
+       Added `0xBD` glyph/width to `tools/latin.py`.
+    3. `Discard` clipped by `win 0B` border (`ofuda_use`, `ofuda_discard`, `item_list`, `stress_*`): shifted
+       `win 0B` 1 tile right (`0x11760`: `x=16->17`) and its unshared `menu 05` cursor (`0x009B22..009B2F`:
+       `x=130->138`) in `tools/marker.py`, `tools/allowed_ranges.txt`, `docs/boxes.tsv`.
+    4. G10 hour banners shifted 8 px right of centre & G6 copyright pill asymmetric: fixed G10 canvas centre
+       `64 -> 56` and G6 plate width `128 -> 121` (+4 px sprite shift) in `tools/gfx.py`.
+    5. `name_entry_daku` page 3 missing `Select` label before `>`: enabled `"Select>"` on all 3 keyboard pages in
+       `tools/marker.py` (`x=219 <= 232`).
+    6. Glossary fixes: `82:013AA2` `"the best in Japan"` and `82:013C57` `"chief of all yokai"` (`09_enma_goals_and_results`
+       re-reviewed `ok` by codex); documented 4-byte player-name cap (`Yuki`/`Kapa`/`Hito`/`Kasa`) in `glossary.md`.
+    7. Resolved remaining watch items: proved `82:014886` (slot `1EF`) dead across banks `$80-$8B` (`docs/polish.md`);
+       traced G11 element pictograms to object type `0x15` (`$80:95AF/$95EC`, msg `0x0ED`) and added
+       `ev_battle_elements`; stocked `ev_shop_sell` to verify `Items` plate; fixed `warp.lua` `PARTY` domain byte
+       `$7F:788E`; corrected `$7F:70F0` (text speed, not play days) in `docs/re/debug.md`.
+  - Phase 7 passed 2026-12-21 (`python -X utf8 tools/phase7_check.py`): builds `build/hyakkiyakou_en.sfc`,
+    `batches.py lint`, `nameplates.py --check`, shared `tools/check_boxes.py`, `tools/gfx.py check`,
+    `tools/jp_scan.py`, `tools/romdiff.py`, `pytest -q tests`, and `emu.py --smoke`.
   - Phase-7 review fixes (2026-12-21):
     - Fixed all six computed `ADC #$A7AC` yokai name readers (`$81:E6E2/E708/E72E/E754/E77A`, `$84:AE09`) in both
       English (`tools/insert.py`) and marker (`tools/marker.py`) builds by mirroring the full 519-slot `$82:A7AC`
@@ -58,15 +93,6 @@ Updated at the end of every session. Keep it to what the next session needs; his
       disassembly checks on all 8 Asar hooks.
     - Spot checks on `build/hyakkiyakou_en.sfc` (`work/qa/p7_spot/`): confirmed widened windows, shifted cursor,
       blank `win 5F` divider, inline formatters, G7 prompt, and VWF text box intact after G10 Hour of the Rat.
-    - Note for phase 8 `warp.lua`: `PARTY` only pokes Mizuchi's owner byte `$7F:7893 = 0`, leaving its domain byte
-      `$7F:788E` at `$FF` (out of range for `$81:F9AF`), which garbles `Domain:` on `party_detail`. Set `$7F:788E`
-      to a valid prefecture byte (e.g. `0x81` Tokyo) in phase 8's `warp.lua` / stress saves.
-  - Open phase-8 watch items:
-    - `82:014886` charm legend reading (`docs/polish.md`, trace caller of main slot `1EF`).
-    - G11 element pictograms (find screen reading `$81:87D0`, `docs/re/graphics.md`), G11 Items plate (shop sell
-      with an item), G9 pages 2-10 and the other eleven hour banners in game.
-    - `82:01427E` ally uses (`vars.tsv` kind `D`: proven 1-digit via `$81:A926/$81:A93A`), full scene tour +
-      text coverage (`textcover.py`) + `jp_left.py` + `inkbox.py` + stress saves + visual QA verdicts via codex.
 - **Done:** Phase 0 setup (check `python -X utf8 tools/doctor_check.py`). Phase 1 recon (check `python -X utf8 tools/recon_check.py`):
   encoding + `tbl/jp.tbl`, control codes, main 519-message table (roundtrip), the other text blocks and their 16-bit
   pointer tables (`docs/re/text.md`), asset directory `$8C:8000` and the compression format with a verified
@@ -102,17 +128,20 @@ Updated at the end of every session. Keep it to what the next session needs; his
   pools in B0/B1, three Latin input grids, and per-slot tags. Layouts, hooks and exceptions in
   `docs/re/marker.md`. Ten extra debug scenes (78 now), corrected staff/results warps. The marker tour
   stores cold-boot proofs and measured lines under `work/qa/marker/`. The old phase 2 states aren't updated.
-- **Next (phase 8):** tour `build/hyakkiyakou_en.sfc` in Mesen across all changed scenes and graphics rows
-  (cold-boot contact sheets, `--zoom 2` text-box crops, `qa_gate.py` visual-QA verdicts via codex), check
-  `inkbox.py` on choice/centred boxes, build stress saves, run `textcover.py` and `jp_left.py`, and resolve
-  the phase-8 watch items above (including fixing `$7F:788E` in `warp.lua` `PARTY`).
-- **Coverage:** `phase7_check.py` covers build, lint, nameplates, shared `check_boxes.py` (`boxes.py`),
-  `gfx.py check` (rectcover), `jp_scan.py` (independent 29-reader audit, 2-column `jp_left.py` scan over original
-  ROM banks, exact reached-string verification across 1,479 built slots), `romdiff.py` (`--writes` with full
-  371-byte Asar spans + `allowed_ranges.txt`), `pytest` (21 tests: full-window hook branch targets, exact
-  pointer/control-code/copy-bound integrity, all 6 yokai name readers x 72 yokai on English + marker builds,
-  decoded asset leaf comparison, and negative regressions), and boot `--smoke`. It does not yet cover full-game
-  visual QA, runtime `textcover.py`, `inkbox.py`, or stress saves (phase 8).
+- **Next (phase 9):** finish polish items in `docs/polish.md` (fix or waive each `- [ ]` line), run agent
+  playtesters on the release candidate (`play.py`, recording any findings/rulings in `docs/bugs.md`), verify
+  README placeholders and base ROM hashes, update `docs/screenshots/` if needed, and run
+  `python -X utf8 tools/release.py --version <X.Y>` (never publish or run `gh release create` without the user).
+- **Coverage:** `phase8_check.py` covers `phase7_check.py` (deterministic build, lint, nameplates, `check_boxes.py`,
+  `gfx.py check` rectcover, `jp_scan.py`, `romdiff.py` writes + allowed ranges, 23 pytest tests, boot `--smoke`),
+  `qa_gate.py check` (169/169 2-pass codex visual-QA sheets on the exact current build SHA-1, 0 stale),
+  `textcover.py` (951/951 runtime string reads), `inkbox_check.py` (28/28 centred graphics/plates/banners within
+  0-1 px), stress saves (`stress_widest`, `stress_min`, `stress_full` checksums + manifest sheets), all 30
+  cold-boot graphics proofs (G2-G4, G6, G9 p1-10, G10 h00-11, G11 buy/sell/elements, G13), and `qa_gate.py scope`
+  (0 scenes to re-tour). Separately verified on the same build: `freeze.py` (15/15 interactive EN savestates),
+  `scene_states.py --sav-cases` (3/3 stress saves load), `ocr_jp.py` (0 leftover Japanese across 113 final frames),
+  `phase6_check.py`, and `marker_check.py` (38 cold boots, 53 groups). Does not yet cover Phase 9 agent playtesting
+  or `docs/polish.md` resolution.
 - **Open bugs:** none.
 - **Waiting on the user:** keyboard input in the Mesen GUI not confirmed (unattended run; headless input works via
   selfcheck). Not blocking. D11 graphics layout defaults (hour banners, wide Spirit Power plate, element

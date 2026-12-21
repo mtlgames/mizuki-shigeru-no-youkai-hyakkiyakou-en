@@ -92,8 +92,16 @@ end
 local function NEWGAME(o) return AT("game", o) end
 -- After NEWGAME with a human p1: A through the opening dialogue to p1's board menu (いどう なかま おふだ まわり せってい)
 local BOARD = { { "until", "a", { msg = 0x00A } }, { "exec", 0x84DA59 } }
--- Give yokai 1 to player 1. $84:8231 derives the party list from the owner byte of each 8-byte record.
-local PARTY = { { "poke", 0x7F7893, 0 } }
+-- Give yokai 1 (Mizuchi) to player 1 with a valid domain byte ($7F:788E = 0x20, region 0 sub 1).
+-- $84:8231 derives the party list from the owner byte (+5) of each 8-byte record at $7F:7886+8*id.
+local PARTY = { { "poke", 0x7F788E, 0x20 }, { "poke", 0x7F7893, 0 } }
+-- Four yokai covering all four elements (Earth=15, Water=60, Wind=28, Fire=24) for G11 element panels ($81:81E3).
+local PARTY4 = {
+  { "poke", 0x7F78FE, 0x00 }, { "poke", 0x7F7903, 0 },  -- 15 Ichimokuren (Earth)
+  { "poke", 0x7F7A66, 0x21 }, { "poke", 0x7F7A6B, 0 },  -- 60 Sunakake-baba (Water)
+  { "poke", 0x7F7966, 0x42 }, { "poke", 0x7F796B, 0 },  -- 28 Hitotsume-nyudo (Wind)
+  { "poke", 0x7F7946, 0x63 }, { "poke", 0x7F794B, 0 },  -- 24 Oboro-guruma (Fire)
+}
 
 -- A human-p1 new game with p1 moved to (area, x, y) as soon as the game's player init ($84:A9B4-AA29: hour 0,
 -- everyone in hell at fixed squares) has run, before the first board loads.
@@ -200,8 +208,14 @@ local SCENES = {
   -- buy 0x0F4; battle 0x0E8 > attack 0x0EF > result 0x0F0 > 0x1FB; greeting 0x0EB > 0x1F5.
   ev_shop_menu     = event("shop", nil, cat(SHOP_MENU, { { "exec", 0x84DA59 } })),
   ev_shop_buy      = event("shop", nil, cat(SHOP_MENU, { { "until", "a", { msg = 0x0F4 } }, { "wait", 40 } })),
-  ev_shop_sell     = event("shop", nil, cat(SHOP_MENU, P("down", "a"), { { "wait", 90 } })),
+  ev_shop_sell     = event("shop", nil, cat(
+                       { { "poke", 0x7F9E55, 17 }, { "poke", 0x7F9E56, 7 }, { "poke", 0x7F9E57, 0xFF },
+                         { "poke", 0x7F9E74, 3, true } },
+                       SHOP_MENU, { { "until", "a", 0x84DA59 } }, P("down", "a"), { { "wait", 180 } })),
+  ev_shop_sell_empty = event("shop", nil, cat(SHOP_MENU, { { "until", "a", 0x84DA59 } }, P("down", "a"),
+                         { { "wait", 180 } })),
   ev_battle_attack = event("yokai", nil, { { "msg", 0x155 }, { "until", "a", { msg = 0x0EF } }, { "wait", 60 } }),
+  ev_battle_elements = event("yokai", nil, cat(PARTY4, { { "msg", 0x155 }, { "until", "a", { msg = 0x0ED } }, { "wait", 220 } })),
   ev_battle_end    = event("yokai", nil, { { "msg", 0x155 }, { "until", "a", { msg = 0x1FB } }, { "wait", 30 } }),
   ev_greet_pay     = event("yokai", nil, { { "msg", 0x155 }, { "wait", 60 }, { "tap", "down" }, { "wait", 20 },
                        { "until", "a", { msg = 0x0EB } }, { "wait", 60 } }),
@@ -281,6 +295,9 @@ end
 
 local function cheats()
   if FAST then poke(TEXT_AUTO, 40) end
+end
+if HOUR_OVERRIDE ~= nil then
+  L.on_exec(0x829067, 0x829067, function() poke16(HOUR, HOUR_OVERRIDE) end)
 end
 
 local function run_step(n)

@@ -108,7 +108,7 @@ def keyboard(rom, page):
             text += c
             x += width(c)
         if y == 4:
-            hint = "Select>" if page < 2 else ">"
+            hint = "Select>"
             raw.append(0x83)
             raw.extend(encode(hint))
             text += " "+hint
@@ -201,7 +201,10 @@ def set_banks(rom):
 
 WINDOW_WIDENS = (
     # (file_off, expected_orig_bytes, new_bytes, label)
+    (0x009B22, bytes((130, 16, 130, 32, 130, 48, 130, 64, 130, 80, 130, 96, 130, 112)),
+     bytes((138, 16, 138, 32, 138, 48, 138, 64, 138, 80, 138, 96, 138, 112)), "menu 05 win 0B cursor x=130->138"),
     (0x1170C, b"\x06\x00", b"\x0A\x00", "win 01 count w=6->10"),
+    (0x11760, b"\x10\x00", b"\x11\x00", "win 0B inventory x=16->17"),
     (0x11914, b"\x09\x00\x06\x00\x16\x00", b"\x0B\x00\x06\x00\x14\x00", "win 42 detail_back w=9->11 x=22->20"),
     (0x11ADC, b"\x11\x00", b"\x13\x00", "win 7B attributes w=17->19"),
 )

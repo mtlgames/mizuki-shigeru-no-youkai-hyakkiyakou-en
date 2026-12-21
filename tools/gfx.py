@@ -240,20 +240,20 @@ def title(rom, assets, t):
     p = Patch()
     data = assets[0x23A]
     old = sprite_sheet(data, 0xA0, 16, 2)
-    # right border = old columns 109-111; columns 104-124 take the plain plate column 60 (fill B inside)
-    cv = [row[:104] + [row[60] if y < 4 or y > 11 else 0xB for _ in range(21)] + row[109:112]
+    # right border = old columns 109-111 at x=118..120 (121px plate: 1px margin both sides of ink x=4..116)
+    cv = [row[:104] + [row[60] if y < 4 or y > 11 else 0xB for _ in range(14)] + row[109:112] + [0] * 7
           for y, row in enumerate(old)]
     for y in range(3, 12):
-        for x in range(40, 125):
+        for x in range(40, 118):
             cv[y][x] = 0xB
     w = draw(cv, t[("G6", "rest")], 42, 4, ink=0xF, shadow=None, small=True)
-    assert 42 + w <= 124, f"G6 text {w}px too wide"
+    assert 42 + w <= 118, f"G6 text {w}px too wide"
     p.assets[0x23A] = unsprite(data, cv, 0xA0)
     rec = 0x10682  # after the count byte 0x0E
     assert rom[rec:rec + 4] == bytes((0xC8, 0x30, 0xA0, 0x02)) and rom[rec + 52:rec + 56] == bytes((0x28, 0x40, 0xCC, 2))
     for k in range(7):
-        p.rom.append((rec + k * 4, bytes(((0xC0 + 16 * k) & 0xFF,))))
-    p.rom.append((rec + 52, bytes((0x30, 0x30, 0xAE, 0x02))))
+        p.rom.append((rec + k * 4, bytes(((0xC4 + 16 * k) & 0xFF,))))
+    p.rom.append((rec + 52, bytes((0x34, 0x30, 0xAE, 0x02))))
     p.previews.append(("G6", old, cv, GREY16))
     return p
 
@@ -332,9 +332,10 @@ def hours(rom, assets, t):
                 if m and at + k < len(old):
                     old[at + k] = v
         cv = canvas(128, 32)
-        w = draw(cv, lead, 64, 1, ink=1, shadow=2, center=True)  # rows 1-10
+        # Buffer $7E:8000 displays at screen x=72..200 (8px right of center 128), so canvas x=56 centers in window.
+        w = draw(cv, lead, 56, 1, ink=1, shadow=2, center=True)  # rows 1-10
         name = t[("G10", f"h{h}")]
-        w2 = draw(cv, name, 64, 13, ink=1, shadow=2, center=True, small=True, scale=2)  # caps 13-26, tails to 30
+        w2 = draw(cv, name, 56, 13, ink=1, shadow=2, center=True, small=True, scale=2)  # caps 13-26, tails to 30
         assert w <= 126 and w2 <= 126, f"G10 {name}: {w2}px"
         assert not any(any(row) for row in [r[:1] + r[127:] for r in cv]), f"G10 {name} touches the edge"
         data = b"".join(tile(cv, tx, ty) for ty in range(4) for tx in range(16))

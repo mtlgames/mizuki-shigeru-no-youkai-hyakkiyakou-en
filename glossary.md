@@ -26,10 +26,10 @@ Widths: pixels in the phase-5 font (`python -X utf8 tools/batches.py fit "text" 
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
 | 閻魔 | Enma | | King of Hell, gathers the yokai to choose their new ruler. 閻魔さま -> Enma-sama | Emma, Yama, Enma-dai-o |
-| ゆきんこ | Yukinko | | player character (snow child); high-score default name "Yuki" (4-byte field) | |
-| かっぱ | Kappa | | player character; high-score default "Kapa" | |
-| ひとつめ | Hitotsume | | player character (one-eyed boy); high-score default "Hito" | |
-| からかさ | Karakasa | | player character (umbrella yokai); high-score default "Kasa" | |
+| ゆきんこ | Yukinko | | player character (snow child); 4-byte default player & high-score name "Yuki" | |
+| かっぱ | Kappa | | player character; 4-byte default player & high-score name "Kapa" | |
+| ひとつめ | Hitotsume | | player character (one-eyed boy); 4-byte default player & high-score name "Hito" | |
+| からかさ | Karakasa | | player character (umbrella yokai); 4-byte default player & high-score name "Kasa" | |
 | 君主 | ruler | | the yokai throne the players compete for; 君主のざ -> the ruler's throne | king |
 | 妖怪のおさ | chief of all yokai | | | |
 | ライバル | rival | | the other players | |

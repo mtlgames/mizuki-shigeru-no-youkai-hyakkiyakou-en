@@ -5448,7 +5448,7 @@
    "off": "013AA2",
    "len": 22,
    "jp": "がんばって日本一を{nl}めざしましょう！{end}",
-   "en": "Do your best to become{nl}number one in Japan!{end}",
+   "en": "Do your best to become{nl}the best in Japan!{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -5601,7 +5601,7 @@
    "off": "013C57",
    "len": 71,
    "jp": "閻魔：妖怪のおさとなるべきは…{nl}   {str_7028}、そちじゃ！！！{wait}閻魔：今後も、みなにしたわれる{nl}   よい君主になるのじゃ！！{end}",
-   "en": "Enma: The one to rule all yokai is...{nl}      {str_7028}, you!!!{wait}Enma: From now on, be a good ruler{nl}      who is loved by all!!{end}",
+   "en": "Enma: The chief of all yokai is...{nl}      {str_7028}, you!!!{wait}Enma: From now on, be a good ruler{nl}      who is loved by all!!{end}",
    "slots": [
     {
      "table": "82:A7AC",

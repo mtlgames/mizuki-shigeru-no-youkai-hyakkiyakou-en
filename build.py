@@ -35,18 +35,21 @@ def build_identity(out=OUT, src=SRC):
     return image, stats
 
 
-def build_en(out=OUT, src=SRC, export=None, slots=None, writes=None):
+def build_en(out=OUT, src=SRC, export=None, slots=None, writes=None, strings=None):
     import insert
     out = Path(out)
     out.parent.mkdir(exist_ok=True, parents=True)
     out.unlink(missing_ok=True)
     export = Path(export) if export else out.with_suffix(".tsv")
     slots = Path(slots) if slots else out.parent / "slots.tsv"
+    strings = Path(strings) if strings else out.parent / "strings.tsv"
     writes = Path(writes) if writes else out.parent / "writes.txt"
     with TemporaryDirectory(dir=out.parent) as tmp:
         base_path = Path(tmp) / "base.sfc"
         base, stats = build_identity(str(base_path), src=src)
-        image, write_entries = insert.insert(base, export_path=export, slots_path=slots, writes_path=writes)
+        image, write_entries = insert.insert(
+            base, export_path=export, slots_path=slots, writes_path=writes, strings_path=strings
+        )
         tmp_out = Path(tmp) / "en.sfc"
         tmp_out.write_bytes(image)
         tmp_out.rename(out)

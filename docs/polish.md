@@ -25,7 +25,7 @@ Fixes go through `python -X utf8 tools/batches.py fix FILE`.
 - [ ] 82:01388D - "The poison's gone!! X can move normally again!!"
 - [ ] 82:01390B - "you barely avoided fainting"
 - [ ] 82:0139BC - "passed up" instead of "gave up"
-- [ ] 82:013AA2 - 日本一 -> "the best in Japan" (glossary wording)
+- [x] 82:013AA2 - 日本一 -> "the best in Japan" (fixed in phase 8 visual QA: glossary wording)
 - [ ] 82:013BAE - "Tiiime's up!!" keeps the elongated shout
 - [ ] 82:013FB7 - "Easy, easy! Don't get too excited."
 - [ ] 82:014475 - "You get 3 reels!" (also 82:014480, 82:01448B)
@@ -34,7 +34,7 @@ Fixes go through `python -X utf8 tools/batches.py fix FILE`.
 ## Waived Important findings
 - [x] 82:012BBA, 82:012BE9, 82:013413 - fixed in phase 7 (`work/review/fix6.tsv`, windows `01`, `7B`, `42` widened; D10 resolved with full terms)
 - [x] 82:013534 - fixed to `Release "X"?` / Release / Cancel (glossary menu term)
-- [x] 82:014886 - reviewer read かえる/かえない as 替える (change/keep); waived: the charm shop uses 買う (かう/かわない) one line on, so かえる is 買える, an affordability legend ("Can buy / Can't buy"). Open question (phase 6 review, Minor): the unreferenced お守りをとりかえますか？ (82:014878) just before it fits the reading Change / Keep / Difference beside the stat comparison. Phase 8 must trace the caller of main slot 1EF and what each row does, and switch to `Change{nl}Keep{nl}Difference{end}` if it is an equipment choice.
+- [x] 82:014886 - reviewer read かえる/かえない as 替える (change/keep); waived: verified in phase 8 that main slot 1EF (alongside unpointed 82:014878 and slot 1F1) is uncalled dead text across all banks `$80-$8B` (zero immediate `LDA #$01EF`, zero computed callers, zero window table references; the shop uses 1EE for stat comparison and 1F2 for Buy/Don't buy).
 - [ ] 82:012ECC - Warning against connecting a mouse or similar device - "or the like" sounds stiff for younger players, and the warning exceeds the glossary's three-exclamation limit - `!!! WARNING !!!{nl}Do not connect a mouse or similar{nl}device to the Multiplayer 5.{end}`
 - [x] 82:012BE9 - fixed in phase 7 (`work/review/fix6.tsv`, window `7B` widened to 128px): `Attack {str_9E14} Defense {str_9E28}{end}`
 - [x] 82:013413 - fixed in phase 7 (`work/review/fix6.tsv`, window `42` widened to 64px, menu `0D` cursor shifted): `Other Yokai{nl}Back{end}`

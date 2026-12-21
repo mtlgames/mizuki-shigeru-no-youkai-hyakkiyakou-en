@@ -13,6 +13,26 @@ local mem = emu.memType.snesMemory
 local from, to = VIEW_FROM or 0, VIEW_TO or 0x206
 local hold, tail = VIEW_HOLD or 20, VIEW_TAIL or 120
 local nextId, curId, page, doneAt = from, nil, 0, nil
+-- Skip shooting BUFFER slots and 232px keyboard grids (074-076, tested in name_entry* scenes) inside the 192px box.
+local SKIP_SHOT = { [0x002]=true, [0x010]=true, [0x011]=true, [0x013]=true, [0x06F]=true,
+  [0x074]=true, [0x075]=true, [0x076]=true, [0x12D]=true, [0x12E]=true, [0x12F]=true,
+  [0x130]=true, [0x131]=true, [0x14A]=true, [0x1DA]=true, [0x1DB]=true }
+local function write_str(addr, bytes)
+  for k, b in ipairs(bytes) do emu.write(addr + k - 1, b, mem) end
+end
+local function seed_buffers()
+  -- Clean short $FF-terminated Latin placeholders so stale multi-line/overlong WRAM strings don't wrap in view_*.
+  write_str(0x7F9DEC, { 0xE2, 0x75, 0x6B, 0x69, 0xFF })  -- Yuki
+  write_str(0x7F9E00, { 0xD1, 0x69, 0x74, 0x6F, 0xFF })  -- Hito
+  write_str(0x7F9E14, { 0xC1, 0xC0, 0xC0, 0xFF })        -- 100
+  write_str(0x7F9E28, { 0xC1, 0xC0, 0xC0, 0xFF })        -- 100
+  write_str(0x7FA36A, { 0xC1, 0xC0, 0xC0, 0xFF })        -- 100
+  write_str(0x7F7028, { 0xE2, 0x75, 0x6B, 0x69, 0xFF })  -- Yuki
+  write_str(0x7F9F50, { 0xE2, 0x75, 0x6B, 0x69, 0xFF })  -- {str8:00} Yuki
+  write_str(0x7F9F58, { 0xD1, 0x69, 0x74, 0x6F, 0xFF })  -- {str8:01} Hito
+  write_str(0x7F9F60, { 0xD4, 0x61, 0x70, 0x61, 0xFF })  -- {str8:02} Kapa
+  write_str(0x7F9F68, { 0xD4, 0x61, 0x73, 0x61, 0xFF })  -- {str8:03} Kasa
+end
 local function find_ret(sp, lo, hi, bank)
   for i = 1, 32 do
     local a = 0x7E0000 + ((sp + i) & 0xFFFF)
@@ -28,11 +48,12 @@ L.on_exec(0x82A34D, 0x82A34D, function()  -- print: swap the host's id
   if not find_ret(s["cpu.sp"], 0x8D, 0xA9, 0x84) then return end  -- not the host call (JSL at $84:A98A)
   curId, page = nextId, 0
   nextId = nextId + 1
+  seed_buffers()
   emu.setState({ ["cpu.a"] = curId })
   L.log(string.format("VIEW %03X frame %d", curId, L.frame))
 end)
 L.on_exec(0x82A3A5, 0x82A3A5, function()  -- {wait} inside a message: shoot the page
-  if not curId then return end
+  if not curId or SKIP_SHOT[curId] then return end
   page = page + 1
   shot_at(L.frame + 2, string.format("view_%03X_p%d.png", curId, page))
 end)
@@ -41,7 +62,7 @@ L.on_exec(0x809453, 0x809453, function()  -- the host's wait after the print
   local s = emu.getState()
   local slot = find_ret(s["cpu.sp"], 0x91, 0xA9, 0x84)  -- JSL $809453 at $84:A98E
   if not slot then return end
-  shot_at(L.frame + 2, string.format("view_%03X.png", curId))
+  if not SKIP_SHOT[curId] then shot_at(L.frame + 2, string.format("view_%03X.png", curId)) end
   pressAt = L.frame + hold
   if nextId <= to then emu.write(slot, 0x83, mem) else doneAt = L.frame; curId = nil end
 end)
