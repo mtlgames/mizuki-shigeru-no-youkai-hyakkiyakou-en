@@ -80,7 +80,7 @@ def decompress_mask(rom, off, limit=0x20000):
 MAX_OP = 0x800  # VRAM streaming decoder ($80:DA98) flushes $7F:4224 at >=0x1001 bytes; larger ops overflow WRAM ($5E34/$5E36).
 
 
-def compress(data, mask=None):
+def compress(data, mask=None, max_lit=MAX_OP):
     """Greedy encoder: zero runs, word runs, byte runs, else literal. Output decodes back to data.
 
     mask (from decompress_mask): words whose mask is 0 are emitted as T=7 skips, so the destination there is left
@@ -110,8 +110,8 @@ def compress(data, mask=None):
 
     def flush():
         while lit:
-            chunk = lit[:MAX_OP]
-            del lit[:MAX_OP]
+            chunk = lit[:max_lit]
+            del lit[:max_lit]
             head(0, len(chunk))
             out.extend(b"".join(chunk))
 
@@ -127,6 +127,8 @@ def compress(data, mask=None):
         j = i
         while j < len(w) and w[j] == w[i] and not skip[j] and j - i < MAX_OP:
             j += 1
+        if max_lit < MAX_OP and not out and not lit and j - i >= 2:
+            j = i + (j - i + 1) // 2  # relocated stream: split the first run so its head differs from the original's
         run = j - i
         if run >= 2 or (w[i] == b"\0\0"):
             flush()

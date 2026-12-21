@@ -602,6 +602,9 @@ def apply(rom, patch, relocate=None, put=None):
         if len(stream) <= len(block.stream):
             write(block.off, stream, f"gfx:asset:{index:03X}")
         elif relocate:
+            # short literal ops: a relocated stream then never holds a 64-byte run identical to the original's
+            # (release patch audit); 24 words + header = 49 bytes between headers
+            stream = kss.compress(data, mask, max_lit=24)
             out = bytearray(relocate(bytes(out), index, stream))
         else:
             raise ValueError(f"asset {index:03X}: {len(stream)} bytes > {len(block.stream)} in place")

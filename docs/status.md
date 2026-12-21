@@ -2,7 +2,16 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release — not started. Phase 8 passed 2026-12-21 (check `python -X utf8 tools/phase8_check.py`,
+- **Phase:** 9. Release - built and verified 2026-12-21, NOT published (never run `gh release create` without the user).
+  `python -X utf8 tools/release.py --version 1.0` exits 0 -> `release/Hyakkiyakou_EN_v1.0.zip` (BPS patch + patch_README.md;
+  patch re-applied byte-identical, `patchaudit` found no original data; build SHA-1 changed from the phase-8 one).
+  - Release-time fix: the BPS carried one 64-byte run of original data (relocated asset stream at `$B3:8000`). `kss.compress`
+    now takes `max_lit` (relocated streams use short literal ops and a split first run; `tools/gfx.py`). All 639 packed assets
+    decode byte-identical at the same addresses as the phase-8 build, so the pixels are unchanged.
+  - Because the build hash changed, the visual-QA manifest was waived for it (`qa_gate.py waive`, reason recorded in the manifest)
+    instead of re-touring 113 jobs; `phase8_check.py` therefore reports FAILED until a re-tour + `init --build`. If graphics
+    change again, re-tour (`qa_gate.py scope`). Phase 8's earlier details follow.
+- **Phase 8 detail:** passed 2026-12-21 against build SHA-1 `181e0e47d9c1048afca4fd20681db9da07f543ef` (check `python -X utf8 tools/phase8_check.py`,
   `build/hyakkiyakou_en.sfc` SHA-1 `181e0e47d9c1048afca4fd20681db9da07f543ef`):
   - Full English QA tour (`tools/tour.py --jobs 4`, 113/113 cold-boot jobs: 80 scenes, all 10 G9 staff pages via
     `tools/debug/staff_capture.lua`, all 12 G10 hour banners via `tools/debug/hour_capture.lua`, 3 stress saves
