@@ -41,8 +41,15 @@ English build only (unused in the original; `tools/vwf.asm` `name_codes`, hooks 
 the full default name Yukinko/Kappa/Hitotsume/Karakasa from `$BD:8800`; E8 moves x to the score column (52 px) in main
 message 013, plus 2 px per leading space of the 9-cell score at `$7F:9E00` (spaces are 4 px, digits 6), so scores are
 right-aligned. The engine copies only 4 name bytes at about 30 sites, into the slots `$7F:9F50 + 8*n`, battery saves and
-the high-score records, so a default name is stored as one code + FF. Typed names stay letters, 4 at most. A save made
-on an earlier build keeps the short names it stored.
+the high-score records, so a default name is stored as one code + FF. A save made on an earlier build keeps the short
+names it stored.
+
+Typed names (1-7 letters, 4 in the original): the slot is 8 bytes and the battery save keeps all of them. 1-4 letters
+are stored as letters + FF; 5-7 as E9+player, then the letters, FF-padded. A 4-byte copy still starts with the code,
+which prints the letters from that player's slot and ends the string. A space inside a name is stored as 83 (4 px
+blank), since `$84:AAD5` turns 00 into FF. The typing buffer `$7F:7028` is one byte per letter (00 = empty). The file
+list re-points the code to the slot it is shown from (0 or 2). High-score records keep the letters themselves: 1-4 at
++4, 5-7 at +$C (unused in the original; records move as whole 16-byte blocks).
 
 ## Main message table (verified: reader $82:A34D, also $82:9DB2)
 - 0x207 16-bit pointers at $82:A7AC (file 0x127AC), all into bank $82; text 0x12BBA-0x14B75. Dump:

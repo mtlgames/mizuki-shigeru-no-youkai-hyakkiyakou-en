@@ -7,14 +7,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
     pressed Start) and turned to garbage when their shared tile sheet was redrawn. All 15 are English now
     (`docs/re/graphics.md` G14, tour job `gfx_intro`).
   - 002: default names are full (Yukinko, Kappa, Hitotsume, Karakasa) through one-byte name codes (`docs/re/text.md`,
-    D13). Names a player types are still 4 letters at most; an old save keeps the short names it stored.
+    D13). An old save keeps the short names it stored.
+  - Typed names can have up to 7 letters (user request, D14): `tools/vwf.asm` "Typed names", `docs/re/text.md`. Tour job
+    `long_names` types one and shows one in the high scores; `stress_full` has long names in both files.
   - Found by the visual QA of that build and fixed: scores right-aligned, `Assists` clear of its window border, charm
     shop stat values in one column.
-  - Build SHA-1 `0e77e8c5907bd0f5ef3f6a88ea0ff6eec01b04ef`. Full re-tour 114/114, text coverage 951/951, centring 42/42,
-    phase 6 and marker checks pass (marker SHA-1 `fcac7f584a9df362b63801009dff71fad7a94465`), stress saves load. Every sheet
+  - Build SHA-1 `f9ff6588fd76db4b160a27f5e01c485215e72a53`. Full re-tour 115/115, text coverage 951/951, centring 42/42,
+    phase 6 and marker checks pass (marker SHA-1 `4dd99ff2a742fc7c2283461c0575ffde91d71bab`), stress saves load. Every sheet
     that changed was reviewed by `translate-retro-game:visual-qa` agents (one pass). This replaces the phase-8 waiver.
     The counts in the older notes below are from the phase-8 build.
-  - Open question for the user: typed names could go up to 7 letters (8-byte slots) with more engine work.
   - **The v1.0 zip in `release/` predates all of this: rebuild it with `tools/release.py` before publishing.**
   - `recon_check.py` fails on a stale string ("Not yet reached" left `docs/re/graphics.md` in phase 5, `1103e92`).
 - **Phase:** 9. Release - built and verified 2026-12-21, NOT published (never run `gh release create` without the user).
@@ -165,11 +166,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `scene_states.py --sav-cases` (3/3 stress saves load), `ocr_jp.py` (0 leftover Japanese across 113 final frames),
   `phase6_check.py`, and `marker_check.py` (38 cold boots, 53 groups). Does not yet cover Phase 9 agent playtesting
   or `docs/polish.md` resolution.
-- **Open bugs:** one, cosmetic: numbers the game pads with spaces drift left 2 px per missing digit (space 4 px, digit
-  6 px), so on the ally detail page "51000" ends 2 px left of the "102000" below it (`stress_full/crops_2`, verdict
-  `issue`; also shop prices and board status, where nothing sits below to compare). Old, not from the human QA fixes.
-  It keeps `qa_gate.py check` and `phase8_check.py` red: fix it for all padded numbers (then re-tour) or have the
-  user accept it. Only the score rows are corrected so far (code E8).
+- **Open bugs:** none. (Padded numbers drift 2 px left per missing digit, e.g. "51000" over "102000" on the ally detail
+  page: accepted by the user, D15. Only the score rows are corrected, code E8; a score of 0 on the results screen
+  still ends 6 px left.)
 - **Waiting on the user:** keyboard input in the Mesen GUI not confirmed (unattended run; headless input works via
   selfcheck). Not blocking. D11 graphics layout defaults (hour banners, wide Spirit Power plate, element
   pictograms, stacked sign capitals) are agent choices; say if you want any of them done differently.

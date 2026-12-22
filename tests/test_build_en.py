@@ -46,6 +46,19 @@ HOOK_SPECS = (
     (0x0125C0, 0x0125C7, ((0x012365, False, False),)),             # 82:A5C0 timed stamp
     (0x012755, 0x01275C, ((0x012365, False, False),)),             # 82:A755 timed advance
     (0x02281F, 0x022825, ((0x022623, False, False),)),             # 84:A81F confirm days
+    # Typed names of up to 7 letters: the spans the hooks jump over count as swallowed.
+    (0x0217EC, 0x021816, ((0x021791, False, False),)),             # 84:97EC high-score name store
+    (0x0223FF, 0x022405, ((0x0223C9, False, False),)),             # 84:A3FF high-score name load
+    (0x0224C4, 0x022505, ((0x0224A7, False, False),)),             # 84:A4C4 file 1 name
+    (0x022537, 0x022578, ((0x02251A, False, False),)),             # 84:A537 file 2 name
+    (0x0235E1, 0x0235F9, ((0x0235C7, False, False),)),             # 84:B5E1 typing buffer init
+    (0x0236E7, 0x023741, ((0x0236E7, False, False),)),             # 84:B6E7 name commit
+    (0x023923, 0x023926, ((0x02391B, False, False),)),             # 84:B923 next cell limit
+    (0x02393F, 0x02394A, ((0x023932, False, False),)),             # 84:B93F erase letter
+    (0x02396D, 0x023970, ((0x02396A, False, False),)),             # 84:B96D full name
+    (0x023976, 0x023977, ((0x023972, False, False),)),             # 84:B976 letter index
+    (0x02398F, 0x023992, ((0x023986, False, False),)),             # 84:B98F cursor hide
+    (0x02399A, 0x0239A8, ((0x023986, False, False),)),             # 84:B99A cursor position
 )
 # Six computed ADC #$A7AC yokai name readers (routine start, bank imm offset, dest WRAM addr).
 YOKAI_NAME_READERS = (
@@ -197,7 +210,8 @@ def find_swallowed_branch_targets(rom, hook_specs=HOOK_SPECS):
         while cur < end_off:
             if cur in inst_map:
                 size, mn, mode, tgt_off = inst_map[cur]
-                if tgt_off is not None and lo < tgt_off < hi:
+                # A branch inside the replaced span itself never runs.
+                if tgt_off is not None and lo < tgt_off < hi and not lo <= cur < hi:
                     bad.append(f"hook {lo:06X}-{hi:06X} swallowed target {tgt_off:06X} from flow {mn} @{cur:06X}")
                 inspected_bytes += min(size, end_off - cur)
                 cur += size
@@ -505,9 +519,11 @@ def test_default_names_are_full_names_in_every_copy(built):
     scores = [img[0x2EE + 16 * r:0x2EE + 16 * r + 4] for r in range(5)]
     assert scores == [bytes((c, 0, 0, 0)) for c in (0xE4, 0xE5, 0xE6, 0xE7, 0xE4)]
     # no letter, icon or translated string may use the codes for anything else
-    assert not set(range(0xE4, 0xE9)) & (set(latin.CODES.values()) | set(latin.BITMAP))
+    assert not set(range(0xE4, 0xED)) & (set(latin.CODES.values()) | set(latin.BITMAP))
+    # 7 typed letters clear the score column too
     # the score column clears the widest name
     assert max(sum(latin.WIDTH[c] for c in s) for s in names) < 52
+    assert 7 * max(latin.WIDTH[c] for c in latin.CODES.values()) < 52
 
 
 def test_stat_comparison_values_start_in_one_column():

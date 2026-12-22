@@ -67,12 +67,14 @@ def set_extra8(buf, base, addr, val):
 
 
 def set_player_name(buf, base, player, name):
-    """Write a default name (its one-byte code) or 1..4 typed letters into $7F:9F50 + 8*player, terminated by $FF."""
+    """Write a default name (its one-byte code) or 1..7 typed letters into $7F:9F50 + 8*player, as name_commit does."""
     raw = insert.default_name_words(name)[:1] if name in insert.DEFAULT_NAMES else latin.encode(name)
-    assert 1 <= len(raw) <= 4, f"bad player name {name!r}"
+    assert 1 <= len(raw) <= insert.TYPED_MAX, f"bad player name {name!r}"
+    raw = raw.replace(b"\x00", b"\x83")
+    if len(raw) > 4:
+        raw = bytes((insert.TYPED_CODE + player,)) + raw
     off = base + L.NAMES_OFF + 8 + 8 * player  # $7F:9F50 + 8*player
-    padded = raw + b"\xff" * (6 - len(raw)) + b"\x00\x00"
-    buf[off:off + 8] = padded
+    buf[off:off + 8] = raw.ljust(8, b"\xff")
 
 
 def set_yokai(buf, base, yokai_id, owner, domain):
@@ -167,8 +169,8 @@ def make_all(rom, fresh=False):
     put16(d, base + L.player_offset(0, "area"), 0)
     put16(d, base + L.player_offset(0, "x"), 5)
     put16(d, base + L.player_offset(0, "y"), 3)
-    set_player_name(d, base, 0, "Yukinko")
-    set_player_name(d, base, 1, "Kappa")
+    set_player_name(d, base, 0, "MWMWMWM")   # widest typed name: 7 letters of 6 px
+    set_player_name(d, base, 1, "Shigeru")
     set_extra32(d, base, 0x7F9E44, 12345)
     set_bag(d, base, 0, 28, [31, 6, 11, 20, 25, 39])  # Yomotsushikome + 6 items
     for yid, dom in [(15, 0x00), (60, 0x21), (28, 0x42), (24, 0x63)]:
@@ -177,6 +179,13 @@ def make_all(rom, fresh=False):
     set_ram16(d, base, 0x7F70F0, 0)    # display speed: Fast
     set_ram16(d, base, 0x7F70F2, 0)
     set_ram16(d, base, 0x7F70F6, 2)
+    # long typed names in file 2 (the list shows it from another name slot) and in the top high-score record
+    size = L.SLOTS[1] - L.SLOTS[0]
+    d[L.SLOTS[1]:L.SLOTS[1] + size] = d[base:base + size]
+    set_player_name(d, L.SLOTS[1], 0, "Shigeru")
+    d[L.HISCORE:L.HISCORE + L.HISCORE_LEN] = Path(rom).read_bytes()[0x2EA:0x2EA + L.HISCORE_LEN]  # this build's defaults
+    d[L.HISCORE + 4:L.HISCORE + 8] = latin.encode("MWMW")
+    d[L.HISCORE + 12:L.HISCORE + 16] = latin.encode("MWM") + b"\x00"
     save_mod.fix(d)
     (SAVES / "stress_full.srm").write_bytes(d)
 

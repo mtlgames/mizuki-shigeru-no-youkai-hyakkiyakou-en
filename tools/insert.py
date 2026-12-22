@@ -42,9 +42,12 @@ CODES = {
 }
 COPY_LIMITS = {"place": 10, "detail": 50, "element": 18, "ally": 16}
 # Default player names. The game's name fields hold 4 characters, so each full name is one code, $E4 + index, that the
-# text engine prints from ROM (tools/vwf.asm name_codes). Names a player types stay letters, 4 at most.
+# text engine prints from ROM (tools/vwf.asm name_codes). A typed name of 1-4 letters stays letters; one of 5-7 is
+# $E9 + player followed by the letters in that player's 8-byte slot.
 DEFAULT_NAMES = ("Yukinko", "Kappa", "Hitotsume", "Karakasa")
 NAME_CODE = 0xE4
+TYPED_CODE = 0xE9
+TYPED_MAX = 7
 PLAYER_NAMES_OFF = 0x1E8800     # $BD8800, player_names in tools/vwf.asm
 SCORE_COLUMN = 0xE8             # code: move to the score column of a "name score" row
 SCORE_ROW = 0x013               # main message {str_9DEC} {str_9E00}: high scores, interim and final results
@@ -74,6 +77,18 @@ HOOK_SIGNATURES = (
     (0x0125C0, bytes.fromhex("ad18d8290700d0"), "82:A5C0 timed stamp"),
     (0x012755, bytes.fromhex("e680ad18d81869"), "82:A755 timed advance"),
     (0x02281F, bytes.fromhex("a9f1cb8d6ca3"), "84:A81F confirm days"),
+    (0x0217EC, bytes.fromhex("e220b9509f9f"), "84:97EC high-score name store"),
+    (0x0223FF, bytes.fromhex("a9ffff99e89d"), "84:A3FF high-score name load"),
+    (0x0224C4, bytes.fromhex("a900008d509f"), "84:A4C4 file 1 name"),
+    (0x022537, bytes.fromhex("a900008d609f"), "84:A537 file 2 name"),
+    (0x0235E1, bytes.fromhex("a900fa8d2870"), "84:B5E1 typing buffer init"),
+    (0x0236E7, bytes.fromhex("a00600a92870"), "84:B6E7 name commit"),
+    (0x023923, bytes.fromhex("c90400b003"), "84:B923 next cell limit"),
+    (0x02393F, bytes.fromhex("ad22700aaaa900fa9d2870"), "84:B93F erase letter"),
+    (0x02396D, bytes.fromhex("e00400f036"), "84:B96D full name"),
+    (0x023976, bytes.fromhex("0aaa68"), "84:B976 letter index"),
+    (0x02398F, bytes.fromhex("c90400d006"), "84:B98F cursor hide"),
+    (0x02399A, bytes.fromhex("ad22700a0a0a"), "84:B99A cursor position"),
 )
 
 

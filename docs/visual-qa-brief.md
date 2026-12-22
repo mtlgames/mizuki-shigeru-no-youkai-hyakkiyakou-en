@@ -47,8 +47,11 @@ Standing non-bugs, `ok`:
 - battle yokai nameplates (main strings 024-06B: `ev_battle*`, `view_01`, `view_02`) are padded with leading spaces up to
   the plate's 15-byte limit (`tools/nameplates.py`), so shorter names end a few px short of the gauge's right end;
 - default player names are full ("Yukinko", "Kappa", "Hitotsume", "Karakasa"): a short form ("Yuki", "Kapa", "Hito",
-  "Kasa") in a scene is an issue. Names a player types are capped at 4 letters by the engine. This covers every place a
-  player name appears (confirm, status, battle, dialogue, ending, high scores);
+  "Kasa") in a scene is an issue. Names a player types can have up to 7 letters (D14; `stress_full` uses "MWMWMWM" and
+  "Shigeru") and must show whole too. This covers every place a player name appears (confirm, status, battle, dialogue,
+  ending, high scores);
+- numbers of different lengths stacked in one column (HP, spirit power, prices) may end up to 2 px apart per missing
+  digit: accepted by the user (D15);
 - Left-aligned window text (menu labels, status headers, name-entry prompt, "Allies N", "LV:N", "Assists: N",
   "Items for Sale", "Back", "Human / CPU", confirm panels): the game's window printer left-aligns every window
   starting at x0+16/24px; proportional VWF English naturally leaves extra space on the right compared to fixed-width

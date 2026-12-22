@@ -18,7 +18,7 @@ You need your own dump of the Japanese game, unheadered (.sfc), with exactly thi
 Play it in an emulator or on hardware that runs 2 MiB LoROM games.
 ## Notes
 
-- Player names you type are capped at 4 characters by the original game. Default names are shown in full.
+- Player names you type can have up to 7 characters (4 in the original game).
 - Report bugs at https://github.com/mtlgames/mizuki-shigeru-no-youkai-hyakkiyakou-en/issues
 - Do not share patched ROMs.
 

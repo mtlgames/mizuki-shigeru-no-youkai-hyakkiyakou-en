@@ -32,6 +32,7 @@ VIEWER = TOOLS / "debug" / "viewer.lua"
 TABLE_VIEWER = TOOLS / "debug" / "table_viewer.lua"
 STAFF_CAP = TOOLS / "debug" / "staff_capture.lua"
 INTRO_CAP = TOOLS / "debug" / "intro_capture.lua"
+NAME_CAP = TOOLS / "debug" / "name_capture.lua"
 HOUR_CAP = TOOLS / "debug" / "hour_capture.lua"
 STRESS_LUA = TOOLS / "debug" / "stress_tour.lua"
 SCENES_TSV = TOOLS / "debug" / "scenes.tsv"
@@ -152,6 +153,33 @@ def make_jobs(rom, out_dir, raw_dir, use_cover, skip_viewer, skip_stress):
         return 0
     if use_cover:    # the hook address exists only in the English build, not in the JP reference tour
         jobs["gfx_intro"] = (run_intro, intro_hash, 6700)
+
+    # 2c. A 7-letter typed name (D14): entry screen, setup confirm, and the high-score table of the stress save
+    names_sav = SAVES / "stress_full.srm"
+    names_hash = sha256_files(rom, WARP, NAME_CAP, names_sav, EMU, SHEET)
+    def run_names():
+        rdir = raw_dir / "long_names"
+        if rdir.exists():
+            shutil.rmtree(rdir)
+        (rdir / "scores").mkdir(parents=True, exist_ok=True)
+        rc = pool.run_cmd(PY + [str(EMU), str(rom), "--out", str(rdir), "--script", str(WARP), "--script", str(NAME_CAP),
+                                "--var", "SCENE='name_entry'", "--var", "NOSTOP=1", "--frames", "5000"]
+                          + cover_args(use_cover), rdir / "runner.log", timeout=360)
+        if rc:
+            return rc
+        if "NAME_DONE" not in (rdir / "log.txt").read_text(encoding="utf8"):
+            return 2
+        rc = pool.run_cmd(PY + [str(EMU), str(rom), "--out", str(rdir / "scores"), "--sav", str(names_sav),
+                                "--script", str(WARP), "--var", "SCENE='highscore'", "--var", "NOSTOP=1",
+                                "--frames", "1100"]     # reached at 708, the fifth row is printed by 920
+                          + cover_args(use_cover), rdir / "runner2.log", timeout=360)
+        if rc:
+            return rc
+        run_sheet([rdir / "name_1.png", rdir / "name_2.png", rdir / "scores" / "final.png"],
+                  out_dir / "long_names" / "sheet.png", cols=2, max_tiles=4, zoom=2)
+        return 0
+    if not skip_stress:
+        jobs["long_names"] = (run_names, names_hash, 7000)
 
     # 3. G10 Hour banners: all 12 hours (individual cold boots, combined into gfx_hours/sheet*.png after pool)
     hour_hash = sha256_files(rom, WARP, HOUR_CAP, EMU, SHEET)
