@@ -37,6 +37,13 @@ F3/F4/F5/F6/F7/F9: insert WRAM string $7F:9E28/9E14/9E00/9DEC/A36A/7028 (player 
 F8 nn: insert WRAM string $7F:9F50+nn*8 (1 arg). FA: x += 4 px. FB: next row. FE: two rows (normal newline).
 FC: three rows. FD: wait for button / next page. FF: end.
 
+English build only (unused in the original; `tools/vwf.asm` `name_codes`, hooks `$82:9FE3` and `$82:A57E`): E4-E7 print
+the full default name Yukinko/Kappa/Hitotsume/Karakasa from `$BD:8800`; E8 moves x to the score column (52 px) in main
+message 013, plus 2 px per leading space of the 9-cell score at `$7F:9E00` (spaces are 4 px, digits 6), so scores are
+right-aligned. The engine copies only 4 name bytes at about 30 sites, into the slots `$7F:9F50 + 8*n`, battery saves and
+the high-score records, so a default name is stored as one code + FF. Typed names stay letters, 4 at most. A save made
+on an earlier build keeps the short names it stored.
+
 ## Main message table (verified: reader $82:A34D, also $82:9DB2)
 - 0x207 16-bit pointers at $82:A7AC (file 0x127AC), all into bank $82; text 0x12BBA-0x14B75. Dump:
   `python -X utf8 tools/msgdump.py` -> work/msgdump.tsv.
@@ -111,7 +118,8 @@ The boot credit lines (株式会社ケイエスエス, 株式会社水木プロ)
 shows the text on BG3 2bpp with tiles from asset 0x238):
 - Glyph tiles: asset 0x238 (`$9F:8000`, 8 KiB 2bpp, loaded to VRAM `$6000` at f46-50), hand-placed vertical glyphs.
 - Maps (raw words, copied by `$80:E4A5` into the `$7F:2220` map buffer, width/height in `$4C/$4E`, `$A120` added to
-  each word): `$A6:81D4` 4x28 (KSS credit), `$A6:82B4` 4x28 (Mizuki Pro credit), `$A6:8394` 32x28 (prologue).
+  each word): `$A6:81D4` 4x28 (KSS credit), `$A6:82B4` 4x28 (Mizuki Pro credit), `$A6:8394` 32x28 (prologue page 1;
+  14 more pages follow at stride `$700`, shown when Start is not pressed: `graphics.md` G14).
 - English plan (phase 5): render each page offline in a proportional font into its own tile sheet and map
   (`platform-snes.md`, pre-built screen-map text); the pages are horizontal-friendly full-screen maps.
 

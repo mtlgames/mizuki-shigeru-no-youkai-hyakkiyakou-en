@@ -173,7 +173,7 @@ def boot(rom, assets, t):
     Credits: BG1 4bpp tiles of asset 0x237 (shared with the KSS logo map at $A6:8000, whose tiles are kept), maps
     4x28 at x=14 (`$80:AAE7`, `$80:AB31`: LDA #imm / STA $48,$4A,$4C,$4E). English: a 32x2 map at y=13 (128 bytes,
     inside the original 224-byte map) and the x/y/w/h operands patched. Ink indices 1-3 as the original glyphs.
-    Prologue: BG3 2bpp asset 0x238 (only these pages use it), 32x28 map `$A6:8394` rewritten in place.
+    Prologue and intro story: see intro_pages(). Asset 0x238 (their shared Japanese glyph sheet) becomes blank.
     """
     p = Patch()
     a6 = lorom(0xA6, 0)
@@ -192,17 +192,54 @@ def boot(rom, assets, t):
         p.previews.append((key[0], pad(old, 256, 224, 14 * 8, 0), cv, CREDIT4))
     p.assets[0x237] = sheet.data()
 
-    orig = assets[0x238]
-    sheet = Sheet(bytes(len(orig)), 2)
-    cv = canvas(256, 224)
-    draw(cv, t[("G4", "title")], 128, 76, center=True)
-    draw(cv, t[("G4", "line1")], 128, 100, center=True)
-    draw(cv, t[("G4", "line2")], 128, 116, center=True)
-    off = lorom(0xA6, 0x8394)
-    p.rom.append((off, sheet.map(cv, 0x2000)))
-    p.previews.append(("G4", map_canvas(orig, rom[off:off + 0x700], 32, 28), cv, GREY4))
-    p.assets[0x238] = sheet.data()
+    intro_pages(p, rom, assets[0x238], t)
+    p.assets[0x238] = bytes(len(assets[0x238]))
     return p
+
+
+# The story the game plays when nobody presses Start: 15 full-screen BG3 pages (prologue G4 + G14), 32x28 raw-word
+# maps $A6:8394 + n*$700, each copied by its own `JSL $80E4A5` in the boot code. Code offset of each `LDA #map`:
+INTRO_MAP, INTRO_MAP_SIZE = 0x8394, 0x700
+INTRO_CODE = (0x2B7B, 0x2C7D, 0x2D0D, 0x2E55, 0x2EDB, 0x2F3C, 0x2F9D, 0x2FFE, 0x30D2, 0x3133, 0x3194, 0x31F5, 0x329C,
+              0x3361, 0x3400)
+INTRO_HOOK = 0xBD8400       # tools/vwf.asm intro_page: uploads the page's tiles, then does the $80:E4A5 map copy
+INTRO_BANK = 0x1F8000       # $BF:8000: 15 x (map address, tile address, tile bytes) words, then the raw 2bpp tiles
+INTRO_TILE_MAX = 0x0C00     # the NMI's VRAM queue stops a frame's transfers at this size ($80:8EC9)
+
+
+def intro_text(t):
+    """[(speaker, line, ..)] per page; G4 is page 1, G14 pages 2-15."""
+    return [tuple(t[("G4", k)] for k in ("title", "line1", "line2"))] + [
+        tuple(t[("G14", f"p{n:02d}")].split("/")) for n in range(2, len(INTRO_CODE) + 1)]
+
+
+def intro_pages(p, rom, orig, t):
+    """All pages share one 512-tile sheet in the original; English needs ~3x that, so each page brings its own tiles."""
+    table, tiles = b"", b""
+    base = (INTRO_BANK & 0x7FFF | 0x8000) + 6 * len(INTRO_CODE)
+    for n, (code, lines) in enumerate(zip(INTRO_CODE, intro_text(t), strict=True)):
+        addr = INTRO_MAP + n * INTRO_MAP_SIZE
+        want = b"\xa9" + struct.pack("<H", addr) + b"\x85\x70\xa9\xa6\x00\x85\x72"
+        call = code + 0x23
+        if rom[code:code + len(want)] != want or rom[call:call + 4] != b"\x22\xa5\xe4\x80":
+            raise ValueError(f"intro page {n + 1}: unexpected code at {code:#x}")
+        cv = canvas(256, 224)
+        for line, y in zip(lines, (76, 100, 116)):
+            draw(cv, line, 128, y, center=True)
+        sheet = Sheet(bytes(0x2000), 2)
+        off = lorom(0xA6, addr)
+        p.rom.append((off, sheet.map(cv, 0x2000)))
+        used = sheet.data()[16:16 * len(sheet.index)]    # tile 0 stays the blank one already in VRAM
+        if len(used) >= INTRO_TILE_MAX:
+            raise ValueError(f"intro page {n + 1}: {len(used)} tile bytes, max {INTRO_TILE_MAX}")
+        table += struct.pack("<3H", addr, base + len(tiles), len(used))
+        tiles += used
+        p.rom.append((call + 1, INTRO_HOOK.to_bytes(3, "little")))
+        name = "G4" if n == 0 else f"G14_p{n + 1:02d}"
+        p.previews.append((name, map_canvas(orig, rom[off:off + INTRO_MAP_SIZE], 32, 28), cv, GREY4))
+    if len(table) + len(tiles) > 0x8000:
+        raise ValueError(f"intro tiles: {len(table) + len(tiles):#x} bytes do not fit bank $BF")
+    p.rom.append((INTRO_BANK, table + tiles))
 
 
 GREY16 = [(i * 17, i * 17, i * 17) for i in range(16)]
@@ -613,8 +650,9 @@ def apply(rom, patch, relocate=None, put=None):
     return bytes(out)
 
 
-# banks $B2-$B3 and $BE-$BF of the 2 MiB image (marker: B0-B1 text pools, B4-BB:8000-BFFF font, BC-BD VWF)
-GFX_POOL = ((0x190000, 0x1A0000), (0x1F0000, 0x200000))
+# banks $B2-$B3 and $BE of the 2 MiB image (marker: B0-B1 text pools, B4-BB:8000-BFFF font, BC-BD VWF; $BF:
+# intro_pages)
+GFX_POOL = ((0x190000, 0x1A0000), (0x1F0000, 0x1F8000))
 
 
 def pool_relocator(pool=GFX_POOL, put=None):

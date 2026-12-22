@@ -121,7 +121,7 @@ MAIN_TABLE = "82:A7AC"
 GENERATED = {0x74, 0x75, 0x76, *range(0x82, 0xCA)}
 _INFO = {}
 _VARS = None
-VAR_PX = {"P": 24, "Y": 88, "I": 96, "L": 54, "N": 36, "T": 18, "A": 180, "D": 12}  # tools/vars.tsv kinds; widest value
+VAR_PX = {"P": 48, "Y": 88, "I": 96, "L": 54, "N": 36, "T": 18, "A": 180, "D": 12}  # tools/vars.tsv kinds; widest value
 VAR_DEFAULT = 96
 
 
@@ -149,7 +149,7 @@ def info(entry):
         return _INFO[key]
     import marker
     limits = marker.boxes()
-    res = {"group": "scores", "px": 24, "lines": 1, "bytes": 4} if entry.get("status") == "fixed" else None
+    res = {"group": "scores", "px": 52, "lines": 1, "bytes": None} if entry.get("status") == "fixed" else None
     for slot in entry.get("slots", []):
         t, i = slot["table"], slot["index"]
         if t == MAIN_TABLE and i in marker.BUFFER:
@@ -410,7 +410,7 @@ def problems(entry, en, terms):
     padded = [TOKEN.sub(lambda m: " " if m[0] in PADS else m[0], t) for t in (jp, en)]
     # PADS count only as leading: a centring pad code; trailing pads of a fixed-width field are the build's job
     for side, cut, (j, e) in (("leading", str.lstrip, padded), ("trailing", str.rstrip, (jp, en))):
-        if entry.get("status") == "fixed":  # 80: a 4-byte field the English fills whole
+        if entry.get("status") == "fixed":  # 80: a default player name, stored as one code
             break
         cap = (info(entry) or {}).get("bytes")
         if side == "leading" and cap and nbytes(en) >= cap:  # a full field has no byte left for the pad

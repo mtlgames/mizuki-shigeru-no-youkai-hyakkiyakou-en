@@ -31,6 +31,7 @@ WARP = TOOLS / "debug" / "warp.lua"
 VIEWER = TOOLS / "debug" / "viewer.lua"
 TABLE_VIEWER = TOOLS / "debug" / "table_viewer.lua"
 STAFF_CAP = TOOLS / "debug" / "staff_capture.lua"
+INTRO_CAP = TOOLS / "debug" / "intro_capture.lua"
 HOUR_CAP = TOOLS / "debug" / "hour_capture.lua"
 STRESS_LUA = TOOLS / "debug" / "stress_tour.lua"
 SCENES_TSV = TOOLS / "debug" / "scenes.tsv"
@@ -131,6 +132,26 @@ def make_jobs(rom, out_dir, raw_dir, use_cover, skip_viewer, skip_stress):
         run_sheet(pages, out_dir / "gfx_staff" / "sheet.png", cols=2, max_tiles=6, zoom=2)
         return 0
     jobs["gfx_staff"] = (run_staff, staff_hash, 26000)
+
+    # 2b. G4/G14 intro story: all 15 pages in one cold boot with no input (every other route presses Start past it)
+    intro_hash = sha256_files(rom, INTRO_CAP, EMU, SHEET)
+    def run_intro():
+        rdir = raw_dir / "gfx_intro"
+        if rdir.exists():
+            shutil.rmtree(rdir)
+        rdir.mkdir(parents=True, exist_ok=True)
+        cmd = PY + [str(EMU), str(rom), "--out", str(rdir),
+                    "--script", str(INTRO_CAP), "--frames", "6700"] + cover_args(use_cover)
+        rc = pool.run_cmd(cmd, rdir / "runner.log", timeout=600)
+        if rc:
+            return rc
+        pages = sorted(rdir.glob("intro_p*.png"))
+        if len(pages) != 15:
+            return 2
+        run_sheet(pages, out_dir / "gfx_intro" / "sheet.png", cols=2, max_tiles=6, zoom=2)
+        return 0
+    if use_cover:    # the hook address exists only in the English build, not in the JP reference tour
+        jobs["gfx_intro"] = (run_intro, intro_hash, 6700)
 
     # 3. G10 Hour banners: all 12 hours (individual cold boots, combined into gfx_hours/sheet*.png after pool)
     hour_hash = sha256_files(rom, WARP, HOUR_CAP, EMU, SHEET)

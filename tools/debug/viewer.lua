@@ -32,6 +32,12 @@ local function seed_buffers()
   write_str(0x7F9F58, { 0xD1, 0x69, 0x74, 0x6F, 0xFF })  -- {str8:01} Hito
   write_str(0x7F9F60, { 0xD4, 0x61, 0x70, 0x61, 0xFF })  -- {str8:02} Kapa
   write_str(0x7F9F68, { 0xD4, 0x61, 0x73, 0x61, 0xFF })  -- {str8:03} Kasa
+  -- English build ($BD:8800 = the default-name strings, tools/insert.py): the full default names, one code each.
+  if emu.read(0xBD8800, mem) == 0x08 and emu.read(0xBD8801, mem) == 0x88 then
+    write_str(0x7F7028, { 0xE6, 0xFF })                  -- Hitotsume, the widest
+    write_str(0x7F9F50 + 8 * 0x3A, { 0xE6, 0xFF })       -- {str8:3A} of 82:013A14
+    for p = 0, 3 do write_str(0x7F9F50 + 8 * p, { 0xE4 + p, 0xFF }) end
+  end
 end
 local function find_ret(sp, lo, hi, bank)
   for i = 1, 32 do

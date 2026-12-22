@@ -44,8 +44,10 @@ Standing non-bugs, `ok`:
   pictograms per D11;
 - G10 hour banners ("Hour of the Rat" .. "Hour of the Boar", two-line layout with 2x animal name) and G13 results
   signs ("ALLIES", "SPIRIT / POWER" stacked capitals): intentional layouts per D11;
-- 4-byte default player names ("Yuki", "Kapa", "Hito", "Kasa"): the engine caps every player name in RAM ($7F:9F50)
-  at 4 bytes (matching 4 Japanese kana), so empty-input defaults at $84:B7CD use these 4-letter names everywhere a
+- battle yokai nameplates (main strings 024-06B: `ev_battle*`, `view_01`, `view_02`) are padded with leading spaces up to
+  the plate's 15-byte limit (`tools/nameplates.py`), so shorter names end a few px short of the gauge's right end;
+- default player names are full ("Yukinko", "Kappa", "Hitotsume", "Karakasa"): a short form ("Yuki", "Kapa", "Hito",
+  "Kasa") in a scene is an issue. Names a player types are capped at 4 letters by the engine. This covers every place a
   player name appears (confirm, status, battle, dialogue, ending, high scores);
 - Left-aligned window text (menu labels, status headers, name-entry prompt, "Allies N", "LV:N", "Assists: N",
   "Items for Sale", "Back", "Human / CPU", confirm panels): the game's window printer left-aligns every window
@@ -60,7 +62,7 @@ Standing non-bugs, `ok`:
   `This round's goal yokai is / "{str_9E28}".`, `The player with the most ... is / {str_7028}!`): these keep room
   for the widest 15-char yokai name (`Hitotsume-nyudo`) without overflowing the 192px box;
 - String-viewer (`view_*`) sheets show raw script entries inside the 192px opening advisor box with clean short
-  placeholders ("Yuki", "Hito", "Kapa", "Kasa", "100") in `{str_*}` buffers; only check for overflow, clipping,
+  placeholders ("Yuki", "Hito", "100", or a full default name) in `{str_*}` buffers; only check for overflow, clipping,
   garbled glyphs, Japanese text, or wrong glossary terms;
 - Randomized starting goal yokai and prefecture (`opening`, `board_status`): the game randomly rolls the initial
   goal yokai and prefecture at new-game start using frame-sensitive RNG, so EN and JP tours naturally show different

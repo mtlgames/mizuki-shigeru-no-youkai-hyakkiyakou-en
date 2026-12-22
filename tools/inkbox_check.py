@@ -29,6 +29,9 @@ CHECKS = [
     ("G11 shop sell plates", "ev_shop_sell/final.png",
      [(40, 18, 48, 12), (160, 18, 48, 12), (144, 114, 80, 12)], {"ink": (255, 255, 255), "diff": 10, "tol": 2}),
 ]
+for _p in range(2, 16):    # white ink only: pages 5-12 sit on dimmed artwork
+    CHECKS.append((f"G14 intro_p{_p:02d}", f"gfx_intro/intro_p{_p:02d}.png",
+                   [(0, 72, 256, 64)], {"ink": (240, 240, 248), "diff": 40, "tol": 2}))
 for _p in range(1, 11):
     CHECKS.append((f"G9 staff_p{_p:02d}", f"gfx_staff/staff_p{_p:02d}.png",
                    [(0, 0, 256, 224)], {"bg": (0, 0, 0), "tol": 2}))

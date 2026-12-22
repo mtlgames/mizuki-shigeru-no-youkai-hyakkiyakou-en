@@ -8,12 +8,12 @@ Verifies on the current build/hyakkiyakou_en.sfc:
 2. Visual-QA gate (`qa_gate.py check work/qa/manifest.tsv work/qa/verdicts`): 0 missing, 0 issue, 0 changed,
    0 stale against the current build SHA-1.
 3. Runtime text coverage (`textcover.py work/qa/cover build/strings.tsv --mask 0x7FFFFF`): 951/951 strings shown.
-4. Centring check (`tools/inkbox_check.py`): all 28 centred graphics/plates/banners (G2-G4, G6, G9 p1-10,
-   G10 h00-11, G11 buy/sell plates) pass `inkbox.py`.
+4. Centring check (`tools/inkbox_check.py`): all 42 centred graphics/plates/banners (G2-G4, G6, G9 p1-10,
+   G10 h00-11, G11 buy/sell plates, G14 p02-15) pass `inkbox.py`.
 5. Stress saves (`work/saves/stress_*.srm`): checksums valid (`tools/debug/save.py check`) and their menu +
    zoomed crop sheets are present in `work/qa/manifest.tsv`.
 6. Cold-boot graphics proofs: every redrawn row in `gfx/rows.tsv` (G2, G3, G4, G6, G9 p01-10, G10 h00-11,
-   G11 buy/sell/elements, G13) has its cold-boot shot on disk under `work/qa/cover/`.
+   G11 buy/sell/elements, G13, G14 p02-15) has its cold-boot shot on disk under `work/qa/cover/`.
 7. `qa_gate.py scope work/qa/manifest.tsv` lists 0 scenes to re-tour.
 """
 import subprocess
@@ -67,6 +67,7 @@ def check_gfx_proofs():
         "boot_credit_kss/final.png",       # G2
         "boot_credit_mizuki/final.png",    # G3
         "boot_prologue/final.png",         # G4
+        *[f"gfx_intro/intro_p{p:02d}.png" for p in range(1, 16)],   # G4 + G14 p02-15
         "title/final.png",                 # G6 (and G5)
         "ev_shop_buy/final.png",           # G11 Wares / Price / Spirit Power
         "ev_shop_sell/final.png",          # G11 Items / Price / Spirit Power

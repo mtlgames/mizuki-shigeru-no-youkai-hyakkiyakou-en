@@ -15,7 +15,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | `text.md` | encoding, font, control codes, message and name tables, credits, reader traces | verified with extraction tests and emulator probes, including the party-only tables in phase 5 |
 | `compression.md` | asset directory `$8C:8000`, compression format, decoders, identity repack (`tools/romimg.py`) | verified (font byte-exact, 619/619 assets round-trip, identity build byte-identical) |
 | `freespace.md` | free-space candidates, expansion plan | candidates only, not trap-tested |
-| `graphics.md` | graphics-text survey G1-G13 | phase 5 traced staff, hour banner, shop labels, battle text and results backdrop |
+| `graphics.md` | graphics-text survey G1-G14 | phase 5 traced staff, hour banner, shop labels, battle text and results backdrop |
 | `debug.md` | game flow (tasks), RAM, input waits, landing events, board maps, battery save, the debug tool | verified (phase 2 scenes and save checks) |
 
 Recon tools: `tools/assets.py`, `tools/kss.py`, `tools/romimg.py`, `tools/tablescan.py`, `tools/ptrfind.py`, `tools/freespace.py`,

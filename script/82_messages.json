@@ -8950,7 +8950,7 @@
    "off": "01485A",
    "len": 30,
    "jp": "ＨＰ  {str_9E28}→{str_9DEC}{nl}攻撃力 {str_9E14}→{str_A36A}{nl}防御力 {str_9E00}→{str_7028}{end}",
-   "en": "HP      {str_9E28} -> {str_9DEC}{nl}Attack  {str_9E14} -> {str_A36A}{nl}Defense {str_9E00} -> {str_7028}{end}",
+   "en": "HP        {str_9E28} -> {str_9DEC}{nl}Attack   {str_9E14} -> {str_A36A}{nl}Defense {str_9E00} -> {str_7028}{end}",
    "slots": [
     {
      "table": "82:A7AC",
@@ -9001,7 +9001,7 @@
    "off": "0148A1",
    "len": 54,
    "jp": "ＨＰ  {str_9E28}→{str_9DEC}{nl}攻撃力 {str_9E14}→{str_A36A}{nl}防御力 {str_9E00}→{str_7028}{wait}お守りを買うかい？{nl}  かう{nl}  かわない{end}",
-   "en": "HP      {str_9E28} -> {str_9DEC}{nl}Attack  {str_9E14} -> {str_A36A}{nl}Defense {str_9E00} -> {str_7028}{wait}Gonna buy the charm?{nl}      Buy{nl}      Don't buy{end}",
+   "en": "HP        {str_9E28} -> {str_9DEC}{nl}Attack   {str_9E14} -> {str_A36A}{nl}Defense {str_9E00} -> {str_7028}{wait}Gonna buy the charm?{nl}      Buy{nl}      Don't buy{end}",
    "slots": [
     {
      "table": "82:A7AC",

@@ -1,5 +1,5 @@
 # What each {str_...} variable draws, per entry (read from context; batches.py VAR_PX gives the widest value).
-# Kinds: P player name 24px (4 keys), Y yokai name 88px, I item/charm name with icon 96px, L place 54px,
+# Kinds: P player name 48px of ink (Hitotsume, the widest default; 4 typed keys are 24px), Y yokai name 88px, I item/charm name with icon 96px, L place 54px,
 # N number 36px (6 digits), T stat 18px (3 digits, $84:AEF2 clamped 999), D count 12px (1-2 digits), A attack name 180px. A variable not listed here counts 96px.
 # id	variables	main id / note
 82:0173FF	{str_7028}=Y	V0C who recovered

@@ -16,7 +16,7 @@ helps most.
 | Dialogue / story | Translated |
 | Menus, items, skills, system messages | Translated |
 | Title screen, logos, graphics with text | Translated (hour banners, shop plates, staff roll, results signs redrawn) |
-| Name entry | Translated (Latin keyboard; player names are capped at 4 characters by the game) |
+| Name entry | Translated (Latin keyboard; names you type are capped at 4 characters by the game, default names are full) |
 | Songs, voiced lines | None in the game |
 
 Known issues: none known / see [Issues](../../issues).

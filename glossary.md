@@ -9,7 +9,7 @@ Widths: pixels in the phase-5 font (`python -X utf8 tools/batches.py fit "text" 
   Japanese names (Mizuki's own convention in English editions); the yokai detail page adds a short English gloss.
 - Credits: English (D3). Graphics text: all translated except the title logo (D5).
 - Abbreviations: full terms; engine work first (D4). Flagged last-resort abbreviations: the two shared board
-  squares (Ishi/Fuku, Kaga/Toku: 9-byte place field) and the 4-letter default high-score names (4-byte field).
+  squares (Ishi/Fuku, Kaga/Toku: 9-byte place field). Default player names are always full (D13).
 - Register: a light, playful board-game host. Enma speaks like an old king (archaic, gruff: "thou" no, "ye" no;
   "Hmph.", "Well done, my subject."). Shopkeeper: breezy merchant ("Welcome, welcome!", "What'll it be?").
 
@@ -26,10 +26,10 @@ Widths: pixels in the phase-5 font (`python -X utf8 tools/batches.py fit "text" 
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
 | 閻魔 | Enma | | King of Hell, gathers the yokai to choose their new ruler. 閻魔さま -> Enma-sama | Emma, Yama, Enma-dai-o |
-| ゆきんこ | Yukinko | | player character (snow child); 4-byte default player & high-score name "Yuki" | |
-| かっぱ | Kappa | | player character; 4-byte default player & high-score name "Kapa" | |
-| ひとつめ | Hitotsume | | player character (one-eyed boy); 4-byte default player & high-score name "Hito" | |
-| からかさ | Karakasa | | player character (umbrella yokai); 4-byte default player & high-score name "Kasa" | |
+| ゆきんこ | Yukinko | | player character (snow child); also the default player & high-score name | |
+| かっぱ | Kappa | | player character; also the default player & high-score name | |
+| ひとつめ | Hitotsume | | player character (one-eyed boy); also the default player & high-score name | |
+| からかさ | Karakasa | | player character (umbrella yokai); also the default player & high-score name | |
 | 君主 | ruler | | the yokai throne the players compete for; 君主のざ -> the ruler's throne | king |
 | 妖怪のおさ | chief of all yokai | | | |
 | ライバル | rival | | the other players | |

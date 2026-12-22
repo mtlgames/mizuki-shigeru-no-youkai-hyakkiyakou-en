@@ -11,4 +11,5 @@ G9	redrawn	staff	asset 0x213 rebuilt from blank + ten maps in place (D1 order, D
 G10	redrawn	hours	whole 16x4-tile banner per hour asset at $7E:8000 (operand $82:905E), 0x220 one skip; all 12 hour banners verified in cold boots (gfx_hour_00..11) and inkbox.py, text box after banner unchanged
 G11	redrawn	shop	plates: Wares/Price/Items 6 tiles, Spirit Power 10 tiles (shared caps, shop map + copy); ev_shop_buy, ev_shop_sell (Items plate with inventory), and ev_battle_elements (all 4 element pictograms, $81:81E3 / msg 0x0ED) verified in cold boots
 G12	script	-	battle and results text comes from the script and player names
+G14	redrawn	boot	intro story pages 2-15 (plays when Start is not pressed; missed in the phase-1 survey, human QA 001): per-page tiles in $BF, hook intro_page; cold boot boot_intro checked
 G13	redrawn	signs	ALLIES and SPIRIT|POWER stacked capitals on the 0x24B signs; ending_results cold boot (fading in) checked

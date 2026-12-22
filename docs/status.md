@@ -2,6 +2,21 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
+- **Human QA round 1 (2026-12-22):** reports 001 and 002 (`work/qa/human/`) fixed, waiting for the user's check.
+  - 001: with no input at boot the game plays 15 story pages; pages 2-15 were missed by the phase-1 survey (every tour
+    pressed Start) and turned to garbage when their shared tile sheet was redrawn. All 15 are English now
+    (`docs/re/graphics.md` G14, tour job `gfx_intro`).
+  - 002: default names are full (Yukinko, Kappa, Hitotsume, Karakasa) through one-byte name codes (`docs/re/text.md`,
+    D13). Names a player types are still 4 letters at most; an old save keeps the short names it stored.
+  - Found by the visual QA of that build and fixed: scores right-aligned, `Assists` clear of its window border, charm
+    shop stat values in one column.
+  - Build SHA-1 `0e77e8c5907bd0f5ef3f6a88ea0ff6eec01b04ef`. Full re-tour 114/114, text coverage 951/951, centring 42/42,
+    phase 6 and marker checks pass (marker SHA-1 `fcac7f584a9df362b63801009dff71fad7a94465`), stress saves load. Every sheet
+    that changed was reviewed by `translate-retro-game:visual-qa` agents (one pass). This replaces the phase-8 waiver.
+    The counts in the older notes below are from the phase-8 build.
+  - Open question for the user: typed names could go up to 7 letters (8-byte slots) with more engine work.
+  - **The v1.0 zip in `release/` predates all of this: rebuild it with `tools/release.py` before publishing.**
+  - `recon_check.py` fails on a stale string ("Not yet reached" left `docs/re/graphics.md` in phase 5, `1103e92`).
 - **Phase:** 9. Release - built and verified 2026-12-21, NOT published (never run `gh release create` without the user).
   `python -X utf8 tools/release.py --version 1.0` exits 0 -> `release/Hyakkiyakou_EN_v1.0.zip` (BPS patch + patch_README.md;
   patch re-applied byte-identical, `patchaudit` found no original data; build SHA-1 changed from the phase-8 one).
@@ -9,8 +24,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
     now takes `max_lit` (relocated streams use short literal ops and a split first run; `tools/gfx.py`). All 639 packed assets
     decode byte-identical at the same addresses as the phase-8 build, so the pixels are unchanged.
   - Because the build hash changed, the visual-QA manifest was waived for it (`qa_gate.py waive`, reason recorded in the manifest)
-    instead of re-touring 113 jobs; `phase8_check.py` therefore reports FAILED until a re-tour + `init --build`. If graphics
-    change again, re-tour (`qa_gate.py scope`). Phase 8's earlier details follow.
+    instead of re-touring 113 jobs (superseded by the 2026-12-22 re-tour above). Phase 8's earlier details follow.
 - **Phase 8 detail:** passed 2026-12-21 against build SHA-1 `181e0e47d9c1048afca4fd20681db9da07f543ef` (check `python -X utf8 tools/phase8_check.py`,
   `build/hyakkiyakou_en.sfc` SHA-1 `181e0e47d9c1048afca4fd20681db9da07f543ef`):
   - Full English QA tour (`tools/tour.py --jobs 4`, 113/113 cold-boot jobs: 80 scenes, all 10 G9 staff pages via
@@ -44,7 +58,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
     5. `name_entry_daku` page 3 missing `Select` label before `>`: enabled `"Select>"` on all 3 keyboard pages in
        `tools/marker.py` (`x=219 <= 232`).
     6. Glossary fixes: `82:013AA2` `"the best in Japan"` and `82:013C57` `"chief of all yokai"` (`09_enma_goals_and_results`
-       re-reviewed `ok` by codex); documented 4-byte player-name cap (`Yuki`/`Kapa`/`Hito`/`Kasa`) in `glossary.md`.
+       re-reviewed `ok` by codex); documented the 4-byte player-name cap (default names since replaced by full ones, D13).
     7. Resolved remaining watch items: proved `82:014886` (slot `1EF`) dead across banks `$80-$8B` (`docs/polish.md`);
        traced G11 element pictograms to object type `0x15` (`$80:95AF/$95EC`, msg `0x0ED`) and added
        `ev_battle_elements`; stocked `ev_shop_sell` to verify `Items` plate; fixed `warp.lua` `PARTY` domain byte
@@ -151,7 +165,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `scene_states.py --sav-cases` (3/3 stress saves load), `ocr_jp.py` (0 leftover Japanese across 113 final frames),
   `phase6_check.py`, and `marker_check.py` (38 cold boots, 53 groups). Does not yet cover Phase 9 agent playtesting
   or `docs/polish.md` resolution.
-- **Open bugs:** none.
+- **Open bugs:** one, cosmetic: numbers the game pads with spaces drift left 2 px per missing digit (space 4 px, digit
+  6 px), so on the ally detail page "51000" ends 2 px left of the "102000" below it (`stress_full/crops_2`, verdict
+  `issue`; also shop prices and board status, where nothing sits below to compare). Old, not from the human QA fixes.
+  It keeps `qa_gate.py check` and `phase8_check.py` red: fix it for all padded numbers (then re-tour) or have the
+  user accept it. Only the score rows are corrected so far (code E8).
 - **Waiting on the user:** keyboard input in the Mesen GUI not confirmed (unattended run; headless input works via
   selfcheck). Not blocking. D11 graphics layout defaults (hour banners, wide Spirit Power plate, element
   pictograms, stacked sign capitals) are agent choices; say if you want any of them done differently.

@@ -30,6 +30,21 @@ assert pc() <= $84A82B
 org $84A82B
 confirm_days_done:
 
+; Glyph fetch of both text loops: codes $E4-$E8 are ours, everything else goes on as before.
+org $829FE3
+    jml name_buffered
+    nop
+assert pc() <= $829FE8
+org $829FE8
+bufferedGlyph:
+
+org $82A57E
+    jml name_timed
+    nop
+assert pc() <= $82A583
+org $82A583
+timedGlyph:
+
 org $82A02F
     jsl stamp
     jmp.w bufferedNext
@@ -232,3 +247,116 @@ sfx_day:
 sfx_days:
     db $00, $64, $61, $79, $73, $FF  ; " days"
 assert pc() <= $BD8200
+
+; Codes $E4-$E7: a default player's whole name from ROM. The engine's name fields hold 4 characters, so the
+; default names are one such code each (tools/insert.py writes the strings at player_names). $E8: move to the
+; score column, whatever the name's width. A 16-bit; the nested print is the same call as code F8's ($82:A427).
+!player_names = $BD8800         ; 4 bank-$BD pointers, then the strings
+!score_column = $0034           ; 52 px: Hitotsume is 49
+
+macro name_codes(print, loop, glyph)
+    lda [$80]
+    and #$00FF
+    cmp #$00E4
+    bcc ?glyph
+    cmp #$00E8
+    beq ?column
+    bcs ?glyph
+    sta $48
+    inc $80
+    lda.w $7BBA
+    pha
+    lda $80
+    pha
+    lda $82
+    pha
+    lda $48
+    sec
+    sbc #$00E4
+    asl
+    phx
+    tax
+    lda.l !player_names,x
+    plx
+    sta $80
+    lda #$00BD
+    sta $82
+    jsl <print>
+    pla
+    sta $82
+    pla
+    sta $80
+    pla
+    sta.w $7BBA
+    jml <loop>
+?column:
+    inc $80
+    lda #!score_column
+    sta.w $D818
+    phx                         ; the score string is 9 cells, padded with 4px spaces; digits are 6px:
+    ldx #$0000                  ; 2px more per leading space keeps the last digits in one column
+?pad:
+    lda.w $9E00,x
+    and #$00FF
+    bne ?padded
+    inc.w $D818
+    inc.w $D818
+    inx
+    cpx #$0008
+    bcc ?pad
+?padded:
+    plx
+    jml <loop>
+?glyph:
+    jml <glyph>
+endmacro
+
+org $BD8200
+name_buffered:
+    %name_codes($829DA1, bufferedLoop, bufferedGlyph)
+name_timed:
+    %name_codes($82A329, timedLoop, timedGlyph)
+assert pc() <= $BD8400
+
+; Intro story pages: tools/gfx.py intro_pages() points their 15 `JSL $80E4A5` map copies here. Queue the page's own
+; tiles for the next VBlank (the previous page has faded out), then copy the map as before.
+!intro_pages = $BF8000          ; 15 x (map address, tile address, tile bytes)
+org $BD8400
+intro_page:
+    pha
+    phx
+    lda $50
+    pha
+    lda $52
+    pha
+    ldx #$0000
+.find
+    lda.l !intro_pages,x
+    cmp $70
+    beq .found
+    txa
+    clc
+    adc #$0006
+    tax
+    cpx #$005A
+    bcc .find
+    bra .done
+.found
+    lda.l !intro_pages+2,x
+    sta $74
+    lda #$00BF
+    sta $76
+    lda.l !intro_pages+4,x
+    sta $50
+    lda #$6008                  ; tile 1 of the BG3 sheet; tile 0 stays blank
+    sta $52
+    jsl $808FB9
+.done
+    pla
+    sta $52
+    pla
+    sta $50
+    plx
+    pla
+    jml $80E4A5
+assert pc() <= $BD8800

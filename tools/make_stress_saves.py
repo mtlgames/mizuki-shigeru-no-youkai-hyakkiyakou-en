@@ -5,7 +5,7 @@
 1. Boots the English ROM with SCENE='saved_game' once to produce the game-written base save
    `work/saves/base_en_file1.srm` (never starts from zeros).
 2. Builds three stress saves under `work/saves/` from that base:
-   - stress_widest.srm : widest 4-char names (WWWW/MMMM), 12 widest allies (all 4 elements, scrollable list),
+   - stress_widest.srm : widest default names (Hitotsume/Karakasa), 12 widest allies (all 4 elements, scrollable list),
                          widest equipped charm (Kuninomiyatsuko) + 6 widest items (full 7-slot bag),
                          max-digit Spirit Power (99999), 98 days left, widest goal (Kaga/Toku), Japan area 4.
    - stress_min.srm    : 1-letter names (A/I), 0 Spirit Power, 1 ally (Ryu), 1 day left (singular grammar).
@@ -24,6 +24,7 @@ TOOLS = ROOT / "tools"
 sys.path.append(str(TOOLS))
 sys.path.append(str(TOOLS / "debug"))
 
+import insert  # noqa: E402
 import latin  # noqa: E402
 import save as save_mod  # noqa: E402
 import save_layout as L  # noqa: E402
@@ -66,8 +67,8 @@ def set_extra8(buf, base, addr, val):
 
 
 def set_player_name(buf, base, player, name):
-    """Write a 1..4 char English name into $7F:9F50 + 8*player, terminated by $FF."""
-    raw = latin.encode(name)
+    """Write a default name (its one-byte code) or 1..4 typed letters into $7F:9F50 + 8*player, terminated by $FF."""
+    raw = insert.default_name_words(name)[:1] if name in insert.DEFAULT_NAMES else latin.encode(name)
     assert 1 <= len(raw) <= 4, f"bad player name {name!r}"
     off = base + L.NAMES_OFF + 8 + 8 * player  # $7F:9F50 + 8*player
     padded = raw + b"\xff" * (6 - len(raw)) + b"\x00\x00"
@@ -126,8 +127,8 @@ def make_all(rom, fresh=False):
     put16(d, base + L.player_offset(0, "area"), 4)
     put16(d, base + L.player_offset(0, "x"), 10)
     put16(d, base + L.player_offset(0, "y"), 2)
-    set_player_name(d, base, 0, "WWWW")
-    set_player_name(d, base, 1, "MMMM")
+    set_player_name(d, base, 0, "Hitotsume")
+    set_player_name(d, base, 1, "Karakasa")
     set_extra32(d, base, 0x7F9E44, 99999)
     set_bag(d, base, 0, 15, [17, 1, 7, 2, 31, 17])  # Kuninomiyatsuko + 6 widest items (7 total)
     # 12 widest yokai across all 4 elements with widest domain prefectures (Kaga/Toku 0xA4, Yamanashi 0xA2, etc.)
@@ -166,8 +167,8 @@ def make_all(rom, fresh=False):
     put16(d, base + L.player_offset(0, "area"), 0)
     put16(d, base + L.player_offset(0, "x"), 5)
     put16(d, base + L.player_offset(0, "y"), 3)
-    set_player_name(d, base, 0, "Yuki")
-    set_player_name(d, base, 1, "Kapa")
+    set_player_name(d, base, 0, "Yukinko")
+    set_player_name(d, base, 1, "Kappa")
     set_extra32(d, base, 0x7F9E44, 12345)
     set_bag(d, base, 0, 28, [31, 6, 11, 20, 25, 39])  # Yomotsushikome + 6 items
     for yid, dom in [(15, 0x00), (60, 0x21), (28, 0x42), (24, 0x63)]:

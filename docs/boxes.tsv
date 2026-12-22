@@ -12,7 +12,7 @@ file	px	72	work/qa/marker/file_select/final.png	3 lines. 24 x96.
 save	px	168	work/qa/marker/continue_empty/final.png	2 lines. 22 x48.
 chosen_file	px	72	work/qa/marker/confirm/final.png	1 line. 3B-3D x96.
 player	px	48	work/qa/marker/confirm/final.png	2 lines. 28-39.
-scores	px	24	work/qa/marker/highscore/final.png	1 line. Four single-byte glyphs per record.
+scores	px	52	work/qa/marker/highscore/final.png	1 line. A default name (one code) before the score column at 52 px.
 board	px	48	work/qa/marker/board_menu/final.png	5 lines. 07 x24.
 party	px	40	work/qa/marker/party_effect/final.png	3 lines. 08 x96, count frame at x136.
 ofuda	px	40	work/qa/marker/ofuda_use/final.png	2 lines. 09 x96, win 0B shifted right to x136 so Discard clears the border.

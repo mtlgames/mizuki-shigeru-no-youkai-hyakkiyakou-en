@@ -368,10 +368,11 @@ def check_reached_strings(orig, built, slots):
 
         if (is_main and i in marker.BUFFER) or entry["jp"] == "{end}":
             counts["verbatim"] += 1
-            want = orig[off:off + entry["len"]]
+            want = insert.verbatim(entry, i if is_main else None, orig)
             if raw != want:
                 errs.append(f"{table}[{i:03X}] ({eid}) verbatim mismatch: got {raw.hex()}, want {want.hex()}")
-            decoded_jp, _ = jp_tbl.decode(raw, 0)
+            # the score-column code is ours; the original font had a glyph there
+            decoded_jp, _ = jp_tbl.decode(raw.replace(bytes((insert.SCORE_COLUMN,)), b"\x00"), 0)
             if JP_CHAR.search(decoded_jp):
                 errs.append(f"{table}[{i:03X}] ({eid}) verbatim entry contains Japanese: {decoded_jp!r}")
         elif group == "grid":
@@ -407,7 +408,7 @@ def check_reached_strings(orig, built, slots):
         if entry.get("status") == "fixed":
             fixed_count += 1
             off = int(entry["off"], 16)
-            want = latin.encode(entry["en"]).ljust(4, b"\x00")
+            want = insert.name_field(entry["en"])
             got = built[off:off + 4]
             if got != want:
                 errs.append(f"fixed {entry['id']} @{off:06X}: got {got.hex()}, want {want.hex()}")
@@ -421,7 +422,7 @@ def check_reached_strings(orig, built, slots):
     # Check inline empty-input default names ($84:B7CD).
     for idx, name in enumerate(insert.DEFAULT_NAMES):
         start = 0x237CD + 8 * idx
-        want = latin.encode(name)
+        want = insert.default_name_words(name)
         got = bytes(built[start + 2 * k] for k in range(4))
         if got != want:
             errs.append(f"inline default name {idx} @{start:06X}: got {got.hex()}, want {want.hex()}")

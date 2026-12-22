@@ -64,7 +64,7 @@ calls as the command that makes it. Buttons per system: `play.py --help`.
   There are no story chapters: "every chapter" means the title/setup flow, name entry, the board menu and its
   sub-menus (party, ofuda, settings, look around, status), each event type, the month/day report, and the ending
   (yokai roll, staff roll, results). Confirm is usually A, cancel B; the board menu opens with a button you must
-  find on the first board screen (try X, Y, Start, A on the board). Player names are capped at 4 characters.
+  find on the first board screen (try X, Y, Start, A on the board). Names you type are capped at 4 letters.
 - The saves in `work/saves/` (`base_en_file1.srm`, `edit_japan.srm`, `edit_lasthour.srm`, stress saves) skip setup
   and the opening; use them to reach late-game screens and the ending. Don't report the stress saves'
   deliberately extreme values (widest names, full inventories) as bugs unless text is clipped or garbled.

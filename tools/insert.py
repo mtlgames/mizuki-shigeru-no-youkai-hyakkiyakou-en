@@ -41,7 +41,13 @@ CODES = {
     "<icon_BF>": b"\xbf",
 }
 COPY_LIMITS = {"place": 10, "detail": 50, "element": 18, "ally": 16}
-DEFAULT_NAMES = ("Yuki", "Kapa", "Hito", "Kasa")
+# Default player names. The game's name fields hold 4 characters, so each full name is one code, $E4 + index, that the
+# text engine prints from ROM (tools/vwf.asm name_codes). Names a player types stay letters, 4 at most.
+DEFAULT_NAMES = ("Yukinko", "Kappa", "Hitotsume", "Karakasa")
+NAME_CODE = 0xE4
+PLAYER_NAMES_OFF = 0x1E8800     # $BD8800, player_names in tools/vwf.asm
+SCORE_COLUMN = 0xE8             # code: move to the score column of a "name score" row
+SCORE_ROW = 0x013               # main message {str_9DEC} {str_9E00}: high scores, interim and final results
 BANK_PATCHES = (
     (0x82, 0xB0, (
         0x1AD1, 0x1B93, 0x1C0F, 0x8AB7,
@@ -61,6 +67,8 @@ HOOK_SIGNATURES = (
     (0x009A96, bytes.fromhex("a9c29a8570a9"), "81:9A96 menu cursor ptr"),
     (0x00E4C6, bytes.fromhex("ad6ca38d6fa3"), "81:E4C6 status days left"),
     (0x00E8FB, bytes.fromhex("ad6ca38d6fa3"), "81:E8FB moves left"),
+    (0x011FE3, bytes.fromhex("a78029ff000a0a"), "82:9FE3 buffered glyph fetch"),
+    (0x01257E, bytes.fromhex("a78029ff000a0a"), "82:A57E timed glyph fetch"),
     (0x01202F, bytes.fromhex("ad18d8290700d0"), "82:A02F buffered stamp"),
     (0x0120F5, bytes.fromhex("e680ad18d81869"), "82:A0F5 buffered advance"),
     (0x0125C0, bytes.fromhex("ad18d8290700d0"), "82:A5C0 timed stamp"),
@@ -118,14 +126,14 @@ def bearings(px):
 def encode_en(text, group=None):
     """Encode an English script string into game bytes (Latin VWF codes + stock F3-FF / BE-BF codes)."""
     if group == "level":
-        # Window 5F straddles two frames (left 60px, 8px divider, right 68px). Pad to exact x=68 so the
-        # right half ("Assists: N") starts cleanly inside the right frame and leaves the divider blank.
+        # Window 5F straddles two frames (left 60px, 8px divider, right 68px). Pad to exact x=72 so the
+        # right half ("Assists: N") starts 4px inside the right frame (x=68) and leaves the divider blank.
         body = text[:-5] if text.endswith("{end}") else text
         left, right = body.split("  ", 1)
         # {str_9E28} is a single 1-digit level ($81:8932 ORA #$FFC0), 6px wide.
         left_px = sum(6 if p == "{str_9E28}" else latin.width(p)
                       for p in re.split(f"({TOKEN.pattern})", left) if p)
-        pad = 68 - left_px
+        pad = 72 - left_px
         assert pad >= 8, f"level left half too wide ({left_px}px): {text!r}"
         return encode_en(left) + bearings(pad) + encode_en(right) + (b"\xff" if text.endswith("{end}") else b"")
 
@@ -144,6 +152,34 @@ def encode_en(text, group=None):
     if group == "element":
         assert len(out) >= 4 and out[3] == 0xC0, f"element byte 3 must be '0' (0xC0): {text!r}"
     return bytes(out)
+
+
+def name_field(name):
+    """A default name as the 4-byte field of a high-score record (NUL-padded)."""
+    return bytes((NAME_CODE + DEFAULT_NAMES.index(name), 0, 0, 0))
+
+
+def default_name_words(name):
+    """A default name as the four words the name-entry screen copies when nothing was typed (low bytes only)."""
+    return bytes((NAME_CODE + DEFAULT_NAMES.index(name), 0xFF, 0xFF, 0xFF))
+
+
+def verbatim(entry, index, orig):
+    """Bytes of a main message kept as in the original; the score row's space becomes the score-column code."""
+    off = int(entry["off"], 16)
+    data = orig[off:off + entry["len"]]
+    if index == SCORE_ROW:
+        assert data == b"\xf6\x00\xf5\xff", f"unexpected score row {data.hex()}"
+        data = bytes((0xF6, SCORE_COLUMN, 0xF5, 0xFF))
+    return data
+
+
+def install_player_names(rom, wlog):
+    table, strings = b"", b""
+    for name in DEFAULT_NAMES:
+        table += struct.pack("<H", 0x8800 + 2 * len(DEFAULT_NAMES) + len(strings))
+        strings += latin.encode(name) + b"\xff"
+    wlog.put(rom, PLAYER_NAMES_OFF, table + strings, "data:player_names")
 
 
 def install_font(rom, wlog):
@@ -234,9 +270,10 @@ def insert(image, export_path=None, slots_path=None, writes_path=None, strings_p
     wlog.put(rom, 0x115A6, b"\xff\xff", "data:win27_init_ffff")
 
     # Empty-input default names (inline 16-bit words at $84:B7CD).
+    install_player_names(rom, wlog)
     for i, name in enumerate(DEFAULT_NAMES):
         start = 0x237CD + 8 * i
-        for k, b in enumerate(latin.encode(name)):
+        for k, b in enumerate(default_name_words(name)):
             wlog.put(rom, start + 2 * k, bytes((b,)), f"data:default_name_{i}_{k}")
 
     # Text insertion across every script/*.json entry.
@@ -252,8 +289,7 @@ def insert(image, export_path=None, slots_path=None, writes_path=None, strings_p
     for entry in marker.script():
         off = int(entry["off"], 16)
         if entry.get("status") == "fixed":
-            raw = latin.encode(entry["en"]).ljust(4, b"\x00")
-            assert len(raw) == 4, f"{entry['id']} fixed name > 4 bytes: {entry['en']!r}"
+            raw = name_field(entry["en"])
             wlog.put(rom, off, raw, f"text:fixed:{entry['id']}")
             report.append(f"{entry['id']}\tscores\t{entry['jp']}\t{entry['en']}")
             string_rows.append(f"{entry['id']}\t{0x800000 | 0x8000 | (off & 0x7FFF):06X}")
@@ -276,7 +312,7 @@ def insert(image, export_path=None, slots_path=None, writes_path=None, strings_p
 
             group = marker.group_for(table, i)
             if (not bank and i in marker.BUFFER) or entry["jp"] == "{end}":
-                data = orig[off:off + entry["len"]]
+                data = verbatim(entry, None if bank else i, orig)
             elif group == "grid":
                 page = i - 0x74
                 kb_buf = bytearray(rom)

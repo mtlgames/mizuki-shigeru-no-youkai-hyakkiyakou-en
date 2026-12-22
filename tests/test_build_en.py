@@ -3,6 +3,7 @@ pointer exactness, leftover-Japanese scan, assets, gfx bounds, and negative regr
 
 Builds into a module-scoped temporary directory; never trusts build/*.sfc.
 """
+import json
 import struct
 import sys
 from pathlib import Path
@@ -38,6 +39,8 @@ HOOK_SPECS = (
     (0x009A96, 0x009A9C, ((0x009A6B, False, False),)),             # 81:9A96 menu cursor ptr
     (0x00E4C6, 0x00E4CC, ((0x00E481, False, False),)),             # 81:E4C6 status days left
     (0x00E8FB, 0x00E901, ((0x00E8EE, False, False), (0x00E91D, False, False))),  # 81:E8FB moves left
+    (0x011FE3, 0x011FE8, ((0x011DCA, False, False),)),             # 82:9FE3 buffered glyph fetch
+    (0x01257E, 0x012583, ((0x012365, False, False),)),             # 82:A57E timed glyph fetch
     (0x01202F, 0x012036, ((0x011DCA, False, False),)),             # 82:A02F buffered stamp
     (0x0120F5, 0x0120FC, ((0x011DCA, False, False),)),             # 82:A0F5 buffered advance
     (0x0125C0, 0x0125C7, ((0x012365, False, False),)),             # 82:A5C0 timed stamp
@@ -300,14 +303,15 @@ def test_branch_target_checker_catches_far_end_jump(built):
     # targeting hook interior 0x012757 ($82:A757).
     tampered = bytearray(built["orig"])
     tampered[0x013759:0x01375C] = bytes((0x4C, 0x57, 0xA7))  # JMP $A757
-    hits = find_swallowed_branch_targets(bytes(tampered), (HOOK_SPECS[6],))
+    spec = {lo: (lo, hi, entries) for lo, hi, entries in HOOK_SPECS}
+    hits = find_swallowed_branch_targets(bytes(tampered), (spec[0x012755],))
     assert any("012757" in h and "013759" in h for h in hits), f"missed far-end jump: {hits}"
 
     # Negative regression 2: relative branch from inside verified $82:A0F5 routine targeting hook interior 0x0120F6.
     tampered2 = bytearray(built["orig"])
     # $82:A0E5 is `LDY #$0000` (3 bytes); replace with `BRA $A0F6` (80 0F, +0x0F from A0E7 -> A0F6).
     tampered2[0x0120E5:0x0120E7] = bytes((0x80, 0x0F))
-    hits2 = find_swallowed_branch_targets(bytes(tampered2), (HOOK_SPECS[4],))
+    hits2 = find_swallowed_branch_targets(bytes(tampered2), (spec[0x0120F5],))
     assert any("0120F6" in h and "0120E5" in h for h in hits2), f"missed routine interior branch: {hits2}"
 
 
@@ -461,6 +465,58 @@ def test_kss_ops_fit_vram_staging_buffer(built):
                 p += 2
             elif t == 4:
                 p += 1
+
+
+def test_intro_story_pages_draw_their_english(built):
+    """Every $A6 text map the boot code copies goes through intro_page, and its map + own tiles give the English page
+    (human QA 001: 14 pages kept their Japanese maps on a sheet redrawn for page 1 only)."""
+    img, orig = built["image"], built["orig"]
+    call = b"\x22\xa5\xe4\x80"
+    copies = set()
+    for code in range(0x2A00, 0x3500):    # LDA #map / STA $70 / LDA #$00A6 .. STA $50 (layer 3 = BG3 text) / JSL
+        if orig[code] == 0xA9 and orig[code + 3:code + 10] == b"\x85\x70\xa9\xa6\x00\x85\x72":
+            if orig[code + 0x1E:code + 0x27] == b"\xa9\x03\x00\x85\x50" + call:
+                copies.add(code)
+    assert copies == set(gfx.INTRO_CODE)
+    pages = gfx.intro_text(gfx.text())
+    assert len(pages) == 15 and all(pages)
+    for n, (code, lines) in enumerate(zip(gfx.INTRO_CODE, pages, strict=True)):
+        assert img[code + 0x23:code + 0x27] == b"\x22\x00\x84\xbd"
+        addr, src, size = struct.unpack_from("<3H", img, gfx.INTRO_BANK + 6 * n)
+        assert addr == struct.unpack_from("<H", img, code + 1)[0]
+        tiles = bytes(16) + img[gfx.INTRO_BANK + (src & 0x7FFF):][:size]
+        off = gfx.lorom(0xA6, addr)
+        want = gfx.canvas(256, 224)
+        for line, y in zip(lines, (76, 100, 116)):
+            gfx.draw(want, line, 128, y, center=True)
+        assert gfx.map_canvas(tiles, img[off:off + 0x700], 32, 28) == want, f"page {n + 1}"
+
+
+def test_default_names_are_full_names_in_every_copy(built):
+    """Human QA 002: the 4-byte name fields hold one code, $E4 + n, that prints the whole name from $BD:8800."""
+    img = built["image"]
+    names = []
+    for n in range(4):
+        ptr, = struct.unpack_from("<H", img, 0x1E8800 + 2 * n)
+        start = 0x1E8000 + (ptr & 0x7FFF)
+        names.append(img[start:img.index(b"\xff", start)])
+        assert [img[0x237CD + 8 * n + 2 * k] for k in range(4)] == [0xE4 + n, 0xFF, 0xFF, 0xFF]
+    assert names == [latin.encode(s) for s in ("Yukinko", "Kappa", "Hitotsume", "Karakasa")]
+    scores = [img[0x2EE + 16 * r:0x2EE + 16 * r + 4] for r in range(5)]
+    assert scores == [bytes((c, 0, 0, 0)) for c in (0xE4, 0xE5, 0xE6, 0xE7, 0xE4)]
+    # no letter, icon or translated string may use the codes for anything else
+    assert not set(range(0xE4, 0xE9)) & (set(latin.CODES.values()) | set(latin.BITMAP))
+    # the score column clears the widest name
+    assert max(sum(latin.WIDTH[c] for c in s) for s in names) < 52
+
+
+def test_stat_comparison_values_start_in_one_column():
+    """The charm shop's HP / Attack / Defense rows pad their labels to one x in the proportional font."""
+    entries = json.loads((ROOT / "script/82_messages.json").read_text(encoding="utf8"))["entries"]
+    en = {e["id"]: e["en"] for e in entries}
+    for key in ("82:01485A", "82:0148A1"):
+        labels = [row.split("{str_")[0] for row in en[key].split("{wait}")[0].split("{nl}")[:3]]
+        assert {latin.width(s) for s in labels} == {44}, f"{key}: {labels}"
 
 
 def test_dash_glyph_0xbd_and_win0b_shift(built):
