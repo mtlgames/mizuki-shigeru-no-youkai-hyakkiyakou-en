@@ -2,7 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Human QA round 1 (2026-12-22):** reports 001 and 002 (`work/qa/human/`) fixed, waiting for the user's check.
+- **Human QA round 1 (2026-12-22):** reports 001 and 002 (`work/qa/human/`) fixed; the user verified both on
+  2026-12-24 (build `f9ff6588`), no open reports.
   - 001: with no input at boot the game plays 15 story pages; pages 2-15 were missed by the phase-1 survey (every tour
     pressed Start) and turned to garbage when their shared tile sheet was redrawn. All 15 are English now
     (`docs/re/graphics.md` G14, tour job `gfx_intro`).
@@ -16,9 +17,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
     phase 6 and marker checks pass (marker SHA-1 `4dd99ff2a742fc7c2283461c0575ffde91d71bab`), stress saves load. Every sheet
     that changed was reviewed by `translate-retro-game:visual-qa` agents (one pass). This replaces the phase-8 waiver.
     The counts in the older notes below are from the phase-8 build.
-  - **The v1.0 zip in `release/` predates all of this: rebuild it with `tools/release.py` before publishing.**
   - `recon_check.py` fails on a stale string ("Not yet reached" left `docs/re/graphics.md` in phase 5, `1103e92`).
-- **Phase:** 9. Release - built and verified 2026-12-21, NOT published (never run `gh release create` without the user).
+- **Phase:** 9. Release - v1.0 published 2026-12-24 at the user's request (tag `v1.0`, build `f9ff6588`), after three agent
+  playtests (findings and rulings: `docs/bugs.md`). Local build, tour and emulator files were then removed with
+  `tools/clean.py`; run the build and `fetch_emu.py` again before new work. Later versions need the user's word too.
   `python -X utf8 tools/release.py --version 1.0` exits 0 -> `release/Hyakkiyakou_EN_v1.0.zip` (BPS patch + patch_README.md;
   patch re-applied byte-identical, `patchaudit` found no original data; build SHA-1 changed from the phase-8 one).
   - Release-time fix: the BPS carried one 64-byte run of original data (relocated asset stream at `$B3:8000`). `kss.compress`
@@ -152,10 +154,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   pools in B0/B1, three Latin input grids, and per-slot tags. Layouts, hooks and exceptions in
   `docs/re/marker.md`. Ten extra debug scenes (78 now), corrected staff/results warps. The marker tour
   stores cold-boot proofs and measured lines under `work/qa/marker/`. The old phase 2 states aren't updated.
-- **Next (phase 9):** finish polish items in `docs/polish.md` (fix or waive each `- [ ]` line), run agent
-  playtesters on the release candidate (`play.py`, recording any findings/rulings in `docs/bugs.md`), verify
-  README placeholders and base ROM hashes, update `docs/screenshots/` if needed, and run
-  `python -X utf8 tools/release.py --version <X.Y>` (never publish or run `gh release create` without the user).
+- **Next:** nothing planned. Watch player reports (`gh issue list --label bug`); the cosmetic points left out of v1.0 are in
+  `docs/bugs.md`.
 - **Coverage:** `phase8_check.py` covers `phase7_check.py` (deterministic build, lint, nameplates, `check_boxes.py`,
   `gfx.py check` rectcover, `jp_scan.py`, `romdiff.py` writes + allowed ranges, 23 pytest tests, boot `--smoke`),
   `qa_gate.py check` (169/169 2-pass codex visual-QA sheets on the exact current build SHA-1, 0 stale),
@@ -164,9 +164,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   cold-boot graphics proofs (G2-G4, G6, G9 p1-10, G10 h00-11, G11 buy/sell/elements, G13), and `qa_gate.py scope`
   (0 scenes to re-tour). Separately verified on the same build: `freeze.py` (15/15 interactive EN savestates),
   `scene_states.py --sav-cases` (3/3 stress saves load), `ocr_jp.py` (0 leftover Japanese across 113 final frames),
-  `phase6_check.py`, and `marker_check.py` (38 cold boots, 53 groups). Does not yet cover Phase 9 agent playtesting
-  or `docs/polish.md` resolution.
-- **Open bugs:** none. (Padded numbers drift 2 px left per missing digit, e.g. "51000" over "102000" on the ally detail
+  `phase6_check.py`, and `marker_check.py` (38 cold boots, 53 groups).
+- **Open bugs:** none from the translation; the original's freeze at an all-zero finish stays (`docs/bugs.md`). (Padded numbers drift 2 px left per missing digit, e.g. "51000" over "102000" on the ally detail
   page: accepted by the user, D15. Only the score rows are corrected, code E8; a score of 0 on the results screen
   still ends 6 px left.)
 - **Waiting on the user:** keyboard input in the Mesen GUI not confirmed (unattended run; headless input works via

@@ -15,11 +15,13 @@ helps most.
 |---|---|
 | Dialogue / story | Translated |
 | Menus, items, skills, system messages | Translated |
-| Title screen, logos, graphics with text | Translated (hour banners, shop plates, staff roll, results signs redrawn) |
+| Graphics with text | Translated (intro story, hour banners, shop plates, staff roll, results signs redrawn); the title logo stays Japanese |
 | Name entry | Translated (Latin keyboard; names you type can have up to 7 characters, 4 in the original) |
 | Songs, voiced lines | None in the game |
 
-Known issues: none known / see [Issues](../../issues).
+Known issues: if every player ends the game with 0 Spirit Power, the final results screen freezes. The Japanese game has
+the same bug; reset the console or emulator. Small cosmetic points are in `docs/bugs.md`; see also
+[Issues](../../issues).
 
 ## What's here
 
