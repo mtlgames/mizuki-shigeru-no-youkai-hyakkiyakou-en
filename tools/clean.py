@@ -64,9 +64,20 @@ def candidates(repo):
         if "__pycache__" in dirs:
             picked.append(Path(dirpath, "__pycache__"))
         dirs[:] = [d for d in dirs if d != "__pycache__" and Path(dirpath, d) not in skip]
-    return [p for p in picked if p.exists()
-            and git(repo, "check-ignore", "-q", str(p)).returncode == 0
-            and not git(repo, "ls-files", "--", str(p)).stdout]
+    # one git call each for all paths: a git process per path took minutes with hundreds of them
+    rel = {p.relative_to(repo).as_posix(): p for p in picked if p.exists()}
+    r = subprocess.run(["git", "-C", str(repo), "check-ignore", "-z", "--stdin"], capture_output=True,
+                       input="\0".join(rel).encode("utf-8"))
+    if r.returncode not in (0, 1):  # 1: none ignored
+        raise SystemExit(f"{repo}: git check-ignore failed: {r.stderr.decode('utf-8', 'replace')}")
+    ignored = set(r.stdout.decode("utf-8").split("\0"))
+    files = subprocess.run(["git", "-C", str(repo), "ls-files", "-z"], capture_output=True, check=True).stdout
+    tracked = set()  # every tracked file and each folder above it
+    for f in files.decode("utf-8").split("\0"):
+        while f and f not in tracked:
+            tracked.add(f)
+            f = f.rpartition("/")[0]
+    return [p for name, p in rel.items() if name in ignored and name not in tracked]
 
 
 def size(p):
