@@ -17,7 +17,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 KEEP = ("states", "saves", "tl", "exe", "qa/verdicts", "qa/story", "qa/review", "qa/plog2", "qa/manifest.tsv",
-        "qa/manifest.tsv.build", "qa/manifest.tsv.waive", "qa/human")  # qa/human: the user's reports, accepted frames
+        "qa/manifest.tsv.build", "qa/manifest.tsv.waive", "qa/human",  # the user's reports, accepted frames
+        "review")  # batch reviews that phase6_check.py reads
 SAVES = {".sav", ".srm", ".state", ".mss", ".sstate", ".ppst", *(f".ds{i}" for i in range(10))}  # as in .gitignore
 
 
@@ -35,7 +36,7 @@ def is_emulator(d):
 def kept(repo):
     """Paths under work/ that can't be rebuilt: QA gate records, the print log textcover reads, translator batches,
     the decrypted EBOOT, and the tour sheets each manifest hashes."""
-    keep = {repo / "work" / k for k in KEEP}
+    keep = {repo / "work" / k for k in KEEP} | set((repo / "work/qa/cover").glob("*/log.txt"))
     for m in (repo / "work/qa").rglob("manifest.tsv"):
         keep |= {repo / ln.split("\t")[1] for ln in m.read_text(encoding="utf-8").splitlines() if "\t" in ln}
     return {p.resolve() for p in keep}
